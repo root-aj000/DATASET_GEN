@@ -716,14 +716,36 @@ def get_latest_dataset() -> Optional[str]:
 #  MAIN & COMMANDS
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+# Global verbose flag - set by -v/--verbose
+VERBOSE = True
+
+def is_verbose() -> bool:
+    """Check if verbose mode is enabled."""
+    return VERBOSE
+
 def main():
     """Main entry point."""
-    if len(sys.argv) < 2:
+    global VERBOSE
+    
+    # Parse global flags first
+    args = sys.argv[1:]
+    clean_args = []
+    for arg in args:
+        if arg in ("-v", "--verbose"):
+            VERBOSE = True
+        else:
+            clean_args.append(arg)
+    
+    # Show verbose status early
+    if VERBOSE:
+        print(" [VERBOSE MODE ENABLED]", flush=True)
+    
+    if not clean_args:
         show_help([])
         return
 
-    cmd = sys.argv[1].lower()
-    args = sys.argv[2:]
+    cmd = clean_args[0].lower()
+    args = clean_args[1:]
 
     commands = {
         "run": cmd_run,

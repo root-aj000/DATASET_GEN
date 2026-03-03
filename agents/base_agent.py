@@ -401,15 +401,29 @@ class BaseAgent:
         self.task = task
         self.verbose = verbose
 
-        # Shared client and parser
-        self.client = APIClient(verbose=False)  # Client has own verbose
-        self.parser = JSONParser(verbose=False)
+        # Check for global VERBOSE flag from CLI at runtime
+        # Import from main module to check global verbose state
+        try:
+            from main import is_verbose
+            cli_verbose = is_verbose()
+        except ImportError:
+            cli_verbose = False
+
+        # Use CLI verbose if set, otherwise use instance verbose
+        final_verbose = cli_verbose or verbose
+        
+        # Shared client and parser - verbose controlled by CLI -v flag
+        self.client = APIClient(verbose=final_verbose)
+        self.parser = JSONParser(verbose=final_verbose)
 
         # Display manager
         self.display = DisplayManager(verbose=verbose) if DISPLAY_AVAILABLE else None
 
         # Deduplication tracking
         self._used_values: Set[str] = set()
+        
+        # Shared dedup set for parallel execution (thread-safe)
+        self._shared_dedup: Optional['SharedDeduplicationSet'] = None
 
         if self.verbose:
             self._log_init()
@@ -420,7 +434,11 @@ class BaseAgent:
             if self.display:
                 self.display.log(msg)
             else:
-                print(f"    {msg}")
+                print(f" {msg}")
+
+    def set_shared_dedup(self, dedup: Optional['SharedDeduplicationSet']):
+        """Set shared deduplication set for parallel execution."""
+        self._shared_dedup = dedup
 
     def _log_init(self):
         """Log initialization."""
@@ -672,7 +690,16 @@ class BaseAgent:
             return True
 
         primary_val = values.get(self.task.primary_column, "")
-        return primary_val not in self._used_values
+        
+        # Use shared dedup if available (parallel mode)
+        if self._shared_dedup is not None:
+            return self._shared_dedup.try_add(primary_val)
+        
+        # Fallback to local dedup (sequential mode)
+        if primary_val in self._used_values:
+            return False
+        self._used_values.add(primary_val)
+        return True
 
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
     #  VALIDATION HELPERS

@@ -27,3 +27,7 @@ python main.py validate generated_datasets/dataset.csv
 
 # List available tasks
 python main.py tasks
+
+
+pkill -f "python -m gui.main" || true; sleep 1; lsof -ti :8550 | xargs kill -9 2>/dev/null || true
+python -m gui.main 

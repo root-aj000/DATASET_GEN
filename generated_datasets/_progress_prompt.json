@@ -1,0 +1,12 @@
+{
+  "task_name": "prompt",
+  "completed_batches": 10,
+  "total_batches": 108,
+  "completed_rows": 270,
+  "total_rows": 3240,
+  "batch_size": 30,
+  "model": "openai/gpt-oss-120b",
+  "profile": "oss-120",
+  "last_saved": "2026-03-03 14:46:22",
+  "primary_column": "prompt"
+}

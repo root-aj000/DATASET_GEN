@@ -329,10 +329,14 @@ import time
 import pandas as pd
 from datetime import datetime
 from typing import List, Dict, Optional
+import threading
 
 from config import (
     OUTPUT_DIR, TOTAL_ROWS, TEXT_BATCH_SIZE,
     DELAY_BETWEEN_BATCHES, MODEL_NAME, ACTIVE_PROFILE,
+    MAX_WORKERS, TEXT_BATCH_MAX_RETRIES, TEXT_BATCH_RETRY_DELAY,
+    ENABLE_MULTITHREADING, ENABLE_RATE_LIMITING,
+    API_RATE_LIMIT_MAX_CALLS, API_RATE_LIMIT_TIME_WINDOW,
 )
 from core.skeleton import build_skeleton, verify_skeleton
 from core.validator import validate_dataset, print_full_report
@@ -340,6 +344,8 @@ from agents.base_agent import BaseAgent
 from agents.task_config import TaskConfig, TaskRegistry
 from pipeline.progress import ProgressManager
 from pipeline.display import DisplayManager, RICH_AVAILABLE
+from pipeline.threading import ThreadPoolBatchProcessor, SharedDeduplicationSet, RateLimiter
+from pipeline.thread_safe_progress import ThreadSafeProgressManager
 
 try:
     from rich.progress import Progress
@@ -612,8 +618,11 @@ class DatasetPipeline:
     ) -> pd.DataFrame:
         """Resume task from saved progress."""
 
-        # Check if actually complete
-        if progress.get("completed_batches", 0) >= progress.get("total_batches", 0):
+        total_batches = progress.get("total_batches", 0)
+        completed_batches = progress.get("completed_batches", 0)
+
+        # Check if actually complete according to progress.json
+        if completed_batches >= total_batches:
             self.display.success(f"Task already complete according to progress file")
             progress_mgr.cleanup()
 
@@ -623,6 +632,7 @@ class DatasetPipeline:
             else:
                 return self._fresh_task(task, progress_mgr, None, seed)
 
+        # Prompt for resume or fresh start
         choice = self.display.resume_prompt(progress)
 
         if choice == "F":
@@ -630,7 +640,7 @@ class DatasetPipeline:
             progress_mgr.cleanup()
             return self._fresh_task(task, progress_mgr, None, seed)
 
-        # Load progress
+        # Load progress CSV
         df = progress_mgr.load_dataframe()
         if df is None:
             self.display.error("Could not load progress CSV")
@@ -644,9 +654,9 @@ class DatasetPipeline:
 
         self.display.file_loaded(progress_mgr.progress_csv, len(df), len(df.columns))
 
-        # Resume
-        start_batch = progress["completed_batches"]
-        self.display.info(f"Resuming from batch {start_batch + 1}")
+        # Resume from where we left off
+        start_batch = completed_batches
+        self.display.info(f"Resuming from batch {start_batch + 1} (completed {completed_batches}/{total_batches})")
 
         t0 = time.time()
         filled_df = self._run_batched(task, df, progress_mgr, start_batch=start_batch)
@@ -680,11 +690,11 @@ class DatasetPipeline:
         progress_mgr: ProgressManager,
         start_batch: int = 0,
     ) -> pd.DataFrame:
-        """Run task in batches with progress bar."""
+        """Run task in batches with progress bar using thread pool."""
 
         all_rows = df.to_dict("records")
         total = len(all_rows)
-        n_batches = -(-total // TEXT_BATCH_SIZE)
+        total_batches = -(-total // TEXT_BATCH_SIZE)
 
         # Check if already complete
         already_complete = all(
@@ -695,197 +705,86 @@ class DatasetPipeline:
             self.display.success(f"All {total} rows already filled — nothing to do")
             return df
 
-        # Create agent
-        agent = BaseAgent(task, verbose=False)
-
-        # Load existing values for deduplication
+        # Create shared deduplication set for thread-safe dedup
+        shared_dedup = None
         if task.deduplicate:
+            shared_dedup = SharedDeduplicationSet()
+            # Load existing values into shared dedup
             if task.primary_column in df.columns:
                 existing = df[task.primary_column].fillna("").astype(str).tolist()
-                agent.load_existing_values(existing)
-                self.display.info(f"Loaded {len(agent._used_values)} existing values for dedup")
+                for val in existing:
+                    if val:
+                        shared_dedup._used.add(val)
+                self.display.info(f"Loaded {len(shared_dedup._used)} existing values for dedup")
 
-        filled_rows = all_rows.copy()
+        # Create rate limiter for API protection
+        rate_limiter = None
+        if ENABLE_RATE_LIMITING:
+            rate_limiter = RateLimiter(
+                max_calls=API_RATE_LIMIT_MAX_CALLS,
+                time_window=API_RATE_LIMIT_TIME_WINDOW,
+            )
+            self.display.info(f"Rate limiting: {API_RATE_LIMIT_MAX_CALLS} calls per {API_RATE_LIMIT_TIME_WINDOW}s")
 
-        # Count already completed
-        already_completed_rows = sum(
-            1 for r in all_rows
-            if self._is_row_filled(r, task.primary_column, task.min_length)
+        # Track completed batches for progress saving
+        # Initialize with already-completed batches when resuming
+        completed_batch_indices: set = set()
+        for i in range(start_batch):
+            completed_batch_indices.add(i)
+        results_lock = threading.Lock()
+        
+        # Copy all_rows to track progress (this will be updated as batches complete)
+        progress_rows = list(all_rows)  # Shallow copy
+
+        # Create thread pool processor
+        processor = ThreadPoolBatchProcessor(
+            task=task,
+            max_workers=MAX_WORKERS,
+            max_retries=TEXT_BATCH_MAX_RETRIES,
+            retry_delay=TEXT_BATCH_RETRY_DELAY,
+            shared_dedup=shared_dedup,
+            rate_limiter=rate_limiter,
         )
 
-        if RICH_AVAILABLE:
-            return self._run_with_rich_progress(
-                task, agent, all_rows, filled_rows,
-                start_batch, n_batches, total, progress_mgr, df,
-                already_completed_rows
-            )
-        else:
-            return self._run_with_basic_progress(
-                task, agent, all_rows, filled_rows,
-                start_batch, n_batches, total, progress_mgr, df
-            )
-
-    def _run_with_rich_progress(
-        self,
-        task: TaskConfig,
-        agent: BaseAgent,
-        all_rows: List[Dict],
-        filled_rows: List[Dict],
-        start_batch: int,
-        n_batches: int,
-        total: int,
-        progress_mgr: ProgressManager,
-        original_df: pd.DataFrame,
-        already_completed_rows: int = 0,
-    ) -> pd.DataFrame:
-        """Run with rich progress bar."""
-
-        progress = self.display.create_progress()
-        batches_skipped = 0
-
-        with progress:
-            overall = progress.add_task(
-                "[cyan]Overall Progress",
-                total=total,
-                completed=already_completed_rows,
-            )
-
-            batch_task = progress.add_task(
-                "[yellow]Current Batch",
-                total=TEXT_BATCH_SIZE,
-                completed=0,
-            )
-
-            for b in range(start_batch, n_batches):
-                batch_start = b * TEXT_BATCH_SIZE
-                batch_end = min(batch_start + TEXT_BATCH_SIZE, total)
-                batch_rows = all_rows[batch_start:batch_end]
-                batch_size = len(batch_rows)
-
-                # Check if batch done
-                batch_done = all(
-                    self._is_row_filled(r, task.primary_column, task.min_length)
-                    for r in batch_rows
-                )
-
-                if batch_done:
-                    batches_skipped += 1
-                    continue
-
-                # Reset batch progress
-                progress.reset(batch_task, total=batch_size, completed=0)
-                progress.update(batch_task, description=f"[yellow]Batch {b+1}/{n_batches}")
-
-                t_batch = time.time()
-                result = agent.generate(batch_rows, batch_label=f"b{b+1:03d}")
-                elapsed_batch = time.time() - t_batch
-
-                # Update filled_rows
-                for i, row in enumerate(result):
-                    filled_rows[batch_start + i] = row
-
-                # Update progress
-                new_filled = sum(
-                    1 for r in result
-                    if self._is_row_filled(r, task.primary_column, task.min_length)
-                )
-                progress.update(batch_task, completed=batch_size)
-                progress.update(overall, advance=new_filled)
-
-                # Count total filled
-                filled_count = sum(
-                    1 for r in filled_rows
-                    if self._is_row_filled(r, task.primary_column, task.min_length)
-                )
-
-                # Save progress
-                progress_df = pd.DataFrame(filled_rows)
+        # Process all batches with progress callback
+        def progress_callback(batch_idx: int, result_rows: List[Dict]):
+            """Callback for batch completion - saves progress asynchronously."""
+            print(f"DEBUG: progress_callback called for batch {batch_idx} with {len(result_rows)} rows", flush=True)
+            try:
+                # Update progress_rows with completed batch results
+                batch_start = batch_idx * TEXT_BATCH_SIZE
+                for i, row in enumerate(result_rows):
+                    if batch_start + i < len(progress_rows):
+                        progress_rows[batch_start + i] = row
+        
+                # Track completed batch
+                with results_lock:
+                    completed_batch_indices.add(batch_idx)
+                    completed_batches = len(completed_batch_indices)
+        
+                # Save progress with full DataFrame
+                progress_df = pd.DataFrame(progress_rows)
                 progress_mgr.save(
                     progress_df,
-                    completed_batches=b + 1,
-                    total_batches=n_batches,
+                    completed_batches=completed_batches,
+                    total_batches=total_batches,
                     primary_column=task.primary_column,
                     min_length=task.min_length,
                 )
+                print(f"DEBUG: progress saved for batch {batch_idx}", flush=True)
+            except Exception as e:
+                print(f"DEBUG: Error in progress_callback: {e}", flush=True)
 
-                # Display
-                self.display.batch_summary(
-                    batch_num=b + 1,
-                    total_batches=n_batches,
-                    batch_size=batch_size,
-                    elapsed=elapsed_batch,
-                    filled_total=filled_count,
-                    total_rows=total,
-                )
+        # Process all batches - results are accumulated in filled_rows
+        filled_rows = processor.process_all(
+            all_rows=all_rows,
+            batch_size=TEXT_BATCH_SIZE,
+            progress_callback=progress_callback if ENABLE_MULTITHREADING else None,
+            start_batch=start_batch,
+        )
 
-                if b < n_batches - 1:
-                    time.sleep(DELAY_BETWEEN_BATCHES)
-
-        if batches_skipped > 0:
-            self.display.info(f"Skipped {batches_skipped} already-complete batches")
-
-        return self._build_final_df(filled_rows, original_df, task)
-
-    def _run_with_basic_progress(
-        self,
-        task: TaskConfig,
-        agent: BaseAgent,
-        all_rows: List[Dict],
-        filled_rows: List[Dict],
-        start_batch: int,
-        n_batches: int,
-        total: int,
-        progress_mgr: ProgressManager,
-        original_df: pd.DataFrame,
-    ) -> pd.DataFrame:
-        """Run with basic progress (no rich)."""
-
-        self.display.info(f"Processing {total:,} rows in {n_batches} batches")
-
-        for b in range(start_batch, n_batches):
-            batch_start = b * TEXT_BATCH_SIZE
-            batch_end = min(batch_start + TEXT_BATCH_SIZE, total)
-            batch_rows = all_rows[batch_start:batch_end]
-            batch_size = len(batch_rows)
-
-            # Check if batch done
-            batch_done = all(
-                self._is_row_filled(r, task.primary_column, task.min_length)
-                for r in batch_rows
-            )
-            if batch_done:
-                continue
-
-            pct = (batch_end / total) * 100
-            bar_width = 40
-            filled_width = int(bar_width * batch_end / total)
-            bar = "█" * filled_width + "░" * (bar_width - filled_width)
-
-            print(f"\r  [{bar}] {pct:5.1f}% | Batch {b+1}/{n_batches}", end="", flush=True)
-
-            t_batch = time.time()
-            result = agent.generate(batch_rows, batch_label=f"b{b+1:03d}")
-            elapsed_batch = time.time() - t_batch
-
-            for i, row in enumerate(result):
-                filled_rows[batch_start + i] = row
-
-            progress_df = pd.DataFrame(filled_rows)
-            progress_mgr.save(
-                progress_df,
-                completed_batches=b + 1,
-                total_batches=n_batches,
-                primary_column=task.primary_column,
-                min_length=task.min_length,
-            )
-
-            print(f" ✓ {elapsed_batch:.1f}s")
-
-            if b < n_batches - 1:
-                time.sleep(DELAY_BETWEEN_BATCHES)
-
-        print()
-        return self._build_final_df(filled_rows, original_df, task)
+        # Build final DataFrame
+        return self._build_final_df(filled_rows, df, task)
 
     def _build_final_df(
         self,
