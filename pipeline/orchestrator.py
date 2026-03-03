@@ -19,6 +19,9 @@
 # from agents.task_config import TaskConfig, TaskRegistry
 # from pipeline.progress import ProgressManager
 
+# Import verbose utilities
+from utils_verbose import debug, is_verbose, DebugTimer
+
 
 # class DatasetPipeline:
 #     """
@@ -557,19 +560,31 @@ class DatasetPipeline:
         seed: int,
     ) -> pd.DataFrame:
         """Run task from scratch."""
+        v = self.verbose or is_verbose()
+        
+        if v:
+            debug(f"_fresh_task: starting task={task.name}, input_csv={input_csv}, seed={seed}")
 
         # Get or build skeleton
         if input_csv and os.path.exists(input_csv):
             self.display.info(f"Loading: {input_csv}")
+            if v:
+                debug(f"_fresh_task: loading CSV file: {input_csv}")
             df = pd.read_csv(input_csv)
             self.display.file_loaded(input_csv, len(df), len(df.columns))
+            if v:
+                debug(f"_fresh_task: loaded {len(df)} rows")
 
             # Double-check completion after loading
             if self._is_task_complete(df, task):
                 self.display.success(f"Task already complete!")
+                if v:
+                    debug(f"_fresh_task: task already complete, returning")
                 return df
         else:
             self.display.subheader(f"Building skeleton ({TOTAL_ROWS:,} rows)")
+            if v:
+                debug(f"_fresh_task: building skeleton with seed={seed}")
 
             with self.display.spinner("Building skeleton"):
                 df = build_skeleton(seed=seed)
@@ -578,25 +593,45 @@ class DatasetPipeline:
             if errs:
                 for e in errs:
                     self.display.error(e)
+                if v:
+                    debug(f"_fresh_task: skeleton verification failed: {errs}")
                 return pd.DataFrame()
 
             self.display.success(f"Skeleton verified: {len(df):,} rows")
+            if v:
+                debug(f"_fresh_task: skeleton built with {len(df)} rows")
 
         # Count already filled
         already_filled = self._count_filled(df, task)
         if already_filled > 0:
             self.display.info(f"Found {already_filled}/{len(df)} rows already filled")
+            if v:
+                debug(f"_fresh_task: {already_filled} rows already filled")
 
         # Run task
-        t0 = time.time()
-        filled_df = self._run_batched(task, df, progress_mgr, start_batch=0)
-        elapsed = time.time() - t0
+        if v:
+            debug(f"_fresh_task: starting _run_batched for task {task.name}")
+        
+        with DebugTimer(f"_fresh_task: {task.name}", verbose=v):
+            t0 = time.time()
+            filled_df = self._run_batched(task, df, progress_mgr, start_batch=0)
+            elapsed = time.time() - t0
+
+        if v:
+            debug(f"_fresh_task: _run_batched completed in {elapsed:.2f}s")
 
         filled_count = self._count_filled(filled_df, task)
+        if v:
+            debug(f"_fresh_task: filled {filled_count}/{len(filled_df)} rows")
 
         # Save
         filepath = self._save_final(filled_df, task.name)
+        if v:
+            debug(f"_fresh_task: saved to {filepath}")
+        
         progress_mgr.cleanup()
+        if v:
+            debug(f"_fresh_task: cleaned up progress files")
 
         # Display completion
         self.display.task_complete(
@@ -749,7 +784,11 @@ class DatasetPipeline:
         # Process all batches with progress callback
         def progress_callback(batch_idx: int, result_rows: List[Dict]):
             """Callback for batch completion - saves progress asynchronously."""
-            print(f"DEBUG: progress_callback called for batch {batch_idx} with {len(result_rows)} rows", flush=True)
+            v = verbose or is_verbose()
+            
+            if v:
+                debug(f"progress_callback: batch {batch_idx} completed with {len(result_rows)} rows")
+            
             try:
                 # Update progress_rows with completed batch results
                 batch_start = batch_idx * TEXT_BATCH_SIZE
@@ -771,9 +810,13 @@ class DatasetPipeline:
                     primary_column=task.primary_column,
                     min_length=task.min_length,
                 )
-                print(f"DEBUG: progress saved for batch {batch_idx}", flush=True)
+                
+                if v:
+                    debug(f"progress_callback: saved progress for batch {batch_idx}, total completed: {completed_batches}/{total_batches}")
+                    
             except Exception as e:
-                print(f"DEBUG: Error in progress_callback: {e}", flush=True)
+                if v:
+                    debug(f"progress_callback: ERROR saving progress for batch {batch_idx}: {e}")
 
         # Process all batches - results are accumulated in filled_rows
         filled_rows = processor.process_all(

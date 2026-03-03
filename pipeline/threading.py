@@ -8,6 +8,7 @@ This module provides thread-safe batch processing with:
 - Graceful shutdown support
 - Shared deduplication across threads
 - Rate limiting for API protection
+- Verbose debugging support
 """
 
 import threading
@@ -18,6 +19,9 @@ from typing import List, Dict, Tuple, Optional, Callable, Set
 
 from agents.task_config import TaskConfig
 from agents.base_agent import BaseAgent
+
+# Import verbose utilities
+from utils_verbose import debug, debug_input, debug_output, DebugTimer, is_verbose
 
 
 @dataclass(frozen=True)
@@ -279,17 +283,25 @@ class ThreadPoolBatchProcessor:
         Returns:
             All processed rows in correct order
         """
+        # Verbose debug: starting batch processing
+        if self.verbose or is_verbose():
+            debug(f"process_all: starting with {len(all_rows)} rows, batch_size={batch_size}, start_batch={start_batch}")
+            debug(f"process_all: max_workers={self.max_workers}, max_retries={self.max_retries}")
+
         self._progress_callback = progress_callback
 
         # Create immutable batches
         all_batches = self._create_batches(all_rows, batch_size)
         
+        if self.verbose or is_verbose():
+            debug(f"process_all: created {len(all_batches)} batches")
+
         # Skip already-completed batches
         batches_to_process = all_batches[start_batch:] if start_batch > 0 else all_batches
 
         # Initialize result collector with already-completed batches
         collector = ResultCollector()
-        
+
         # Add already-completed batches to collector (no-op, just for tracking)
         for i in range(start_batch):
             if i < len(all_batches):
@@ -302,19 +314,29 @@ class ThreadPoolBatchProcessor:
                     retry_count=0,
                 ))
 
+        if self.verbose or is_verbose():
+            debug(f"process_all: processing {len(batches_to_process)} batches ({start_batch} already completed)")
+
         # Process remaining batches in thread pool
-        self._process_batches(batches_to_process, collector)
+        with DebugTimer("batch_processing", verbose=self.verbose):
+            self._process_batches(batches_to_process, collector)
 
         # Report remaining failures
         if collector.has_errors():
             errors = collector.get_errors()
             self._report_errors(errors)
-            # Fail if more than 50% of batches failed
-            if len(errors) > len(all_batches) * 0.5:
-                raise Exception(f"{len(errors)} batches failed after {self.max_retries} retries")
+        
+        # Fail if more than 50% of batches failed
+        if len(errors) > len(all_batches) * 0.5:
+            raise Exception(f"{len(errors)} batches failed after {self.max_retries} retries")
 
         # Get merged rows in correct order
-        return collector.get_merged_rows()
+        result = collector.get_merged_rows()
+        
+        if self.verbose or is_verbose():
+            debug(f"process_all: completed, returning {len(result)} rows")
+        
+        return result
     
     def _create_batches(self, all_rows: List[Dict], batch_size: int) -> List[Batch]:
         """Create immutable batches with explicit indices."""
@@ -338,20 +360,30 @@ class ThreadPoolBatchProcessor:
     def _process_batches(self, batches: List[Batch], collector: ResultCollector):
         """Process a list of batches in parallel."""
         
+        v = self.verbose or is_verbose()
+
         total_batches = len(batches)
         completed = 0
         total_rows = sum(batch.end_idx - batch.start_idx for batch in batches)
         processed_rows = 0
 
+        if v:
+            debug(f"_process_batches: starting with {total_batches} batches, {total_rows} total rows")
+
         with ThreadPoolExecutor(max_workers=self.max_workers) as executor:
             # Check cancellation before submitting
             if self._cancel_event.is_set():
+                if v:
+                    debug("_process_batches: cancellation requested, exiting early")
                 return
 
-            future_to_batch = {
-                executor.submit(self._process_single_batch, batch): batch
-                for batch in batches
-            }
+            # Submit all batches to thread pool
+            future_to_batch = {}
+            for batch in batches:
+                future = executor.submit(self._process_single_batch, batch)
+                future_to_batch[future] = batch
+                if v:
+                    debug(f"_process_batches: submitted batch {batch.batch_idx} to thread pool")
 
             for future in as_completed(future_to_batch):
                 # Check cancellation during iteration
@@ -359,6 +391,8 @@ class ThreadPoolBatchProcessor:
                     # Cancel remaining futures
                     for f in future_to_batch:
                         f.cancel()
+                    if v:
+                        debug("_process_batches: cancellation requested, cancelling remaining futures")
                     break
 
                 batch = future_to_batch[future]
@@ -368,13 +402,16 @@ class ThreadPoolBatchProcessor:
                     collector.add_result(result)
                     completed += 1
                     processed_rows += batch.end_idx - batch.start_idx
-        
-                    if self._progress_callback and result.error is None:
-                        print(f"DEBUG threading: calling callback for batch {result.batch_idx}", flush=True)
-                        self._progress_callback(result.batch_idx, result.rows)
-                    elif result.error:
-                        print(f"DEBUG threading: batch {batch.batch_idx} had error: {result.error}", flush=True)
-                    
+
+                    if result.error is None:
+                        if v:
+                            debug(f"_process_batches: batch {result.batch_idx} completed successfully with {len(result.rows)} rows")
+                        if self._progress_callback:
+                            self._progress_callback(result.batch_idx, result.rows)
+                    else:
+                        if v:
+                            debug(f"_process_batches: batch {batch.batch_idx} FAILED: {result.error}")
+
                     # Display progress bar
                     pct = (processed_rows / total_rows) * 100
                     bar_width = 40
@@ -384,53 +421,70 @@ class ThreadPoolBatchProcessor:
 
                 except TimeoutError:
                     collector.add_error(batch.batch_idx, Exception("Timeout after 300s"))
+                    if v:
+                        debug(f"_process_batches: batch {batch.batch_idx} timed out after 300s")
                 except Exception as e:
                     collector.add_error(batch.batch_idx, e)
-        
-        print()  # Newline after progress
+                    if v:
+                        debug(f"_process_batches: batch {batch.batch_idx} exception: {e}")
+
+        if v:
+            debug(f"_process_batches: completed {completed}/{total_batches} batches")
+
+        print() # Newline after progress
     
     def _process_single_batch(self, batch: Batch) -> BatchResult:
         """
         Process a single batch with retries.
-        
+
         This method runs in a worker thread.
         Each call creates a new agent instance (isolation).
         """
         thread_id = threading.get_ident()
-        
-        if self.verbose:
-            print(f"[Thread-{thread_id}] Processing batch {batch.batch_idx}")
-        
+        v = self.verbose or is_verbose()
+
+        if v:
+            debug(f"_process_single_batch: starting batch {batch.batch_idx} (rows {batch.start_idx}-{batch.end_idx})")
+
         # Check cancellation at start
         if self._cancel_event.is_set():
+            if v:
+                debug(f"_process_single_batch: batch {batch.batch_idx} cancelled before processing")
             return BatchResult(
                 batch_idx=batch.batch_idx,
-                rows=batch.rows,  # Return original (unfilled)
+                rows=batch.rows, # Return original (unfilled)
                 error=Exception("Cancelled"),
                 retry_count=0,
             )
-        
+
         last_error = None
-        
+
         for attempt in range(self.max_retries):
             # Check cancellation before each retry
             if self._cancel_event.is_set():
+                if v:
+                    debug(f"_process_single_batch: batch {batch.batch_idx} cancelled before attempt {attempt}")
                 return BatchResult(
                     batch_idx=batch.batch_idx,
                     rows=batch.rows,
                     error=Exception("Cancelled"),
                     retry_count=attempt,
                 )
-            
+
             try:
                 # Apply rate limit before API call
                 if self.rate_limiter:
+                    if v:
+                        debug(f"_process_single_batch: batch {batch.batch_idx} waiting for rate limiter (attempt {attempt + 1})")
                     self.rate_limiter.wait_if_needed()
-    
+
+                if v:
+                    debug(f"_process_single_batch: batch {batch.batch_idx} creating agent for attempt {attempt + 1}")
+
                 # Create NEW agent for THIS batch (isolation)
                 # Verbose is handled inside BaseAgent via global VERBOSE from main.py
                 agent = BaseAgent(self.task, verbose=False)
-                
+
                 # Inject shared dedup if available
                 if self.shared_dedup:
                     agent.set_shared_dedup(self.shared_dedup)

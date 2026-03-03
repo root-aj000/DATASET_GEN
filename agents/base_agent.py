@@ -377,6 +377,9 @@ from core.client import APIClient
 from core.parser import JSONParser
 from agents.task_config import TaskConfig
 
+# Import verbose utilities
+from utils_verbose import debug, is_verbose
+
 # Try to import display
 try:
     from pipeline.display import DisplayManager

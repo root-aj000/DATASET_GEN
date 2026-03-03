@@ -2,10 +2,11 @@
 """
 Unified API client for all agents.
 Supports:
-  - Chat Completions API (client.chat.completions.create)
-  - Responses API (client.responses.create)
-  - Streaming
-  - Model-specific Thinking/Reasoning modes
+- Chat Completions API (client.chat.completions.create)
+- Responses API (client.responses.create)
+- Streaming
+- Model-specific Thinking/Reasoning modes
+- Verbose debugging
 """
 
 import os
@@ -34,7 +35,12 @@ from config import (
     LOG_RESPONSES,
     LOG_DIR,
     ACTIVE_PROFILE,
+
 )
+
+# Import verbose utilities
+from utils_verbose import debug, debug_input, debug_output, is_verbose
+
 from utils import get_retry_session
 
 if USE_OPENAI_SDK:
@@ -115,6 +121,12 @@ class APIClient:
         Returns:
             Response content or None on failure
         """
+        v = self.verbose or is_verbose()
+        
+        if v:
+            prompt_preview = prompt[:100] + "..." if len(prompt) > 100 else prompt
+            debug(f"APIClient.call: api_call #{self._api_calls + 1}, type={api_type or API_TYPE}, temp={temperature or TEMPERATURE}, prompt_len={len(prompt)}")
+        
         self._api_calls += 1
         temp = temperature if temperature is not None else TEMPERATURE
         final_api_type = api_type or API_TYPE
@@ -128,7 +140,9 @@ class APIClient:
 
         # Try fallback if primary fails
         if content is None and API_TYPE_FALLBACK:
-            self._log(f"        ⟳ Trying fallback API: {API_TYPE_FALLBACK}")
+            self._log(f" ⟳ Trying fallback API: {API_TYPE_FALLBACK}")
+            if v:
+                debug(f"APIClient.call: primary API failed, trying fallback: {API_TYPE_FALLBACK}")
             if API_TYPE_FALLBACK == "responses":
                 content = self._call_responses_api(prompt, system, temp, final_extra_body)
             else:
@@ -139,6 +153,13 @@ class APIClient:
             log_path = os.path.join(LOG_DIR, f"{log_label}.txt")
             with open(log_path, "w", encoding="utf-8") as f:
                 f.write(content)
+        
+        if v:
+            if content:
+                content_preview = content[:100] + "..." if len(content) > 100 else content
+                debug(f"APIClient.call: success, response_len={len(content)}")
+            else:
+                debug(f"APIClient.call: FAILED (returned None)")
 
         return content
 

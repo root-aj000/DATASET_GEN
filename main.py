@@ -713,29 +713,36 @@ def get_latest_dataset() -> Optional[str]:
 
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-#  MAIN & COMMANDS
+# MAIN & COMMANDS
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+# Import verbose utility for centralized debugging
+from utils_verbose import set_verbose, is_verbose as _is_verbose_utility, enable_verbose
+
 # Global verbose flag - set by -v/--verbose
-VERBOSE = True
+VERBOSE = True  # Default True for backward compatibility with existing behavior
 
 def is_verbose() -> bool:
-    """Check if verbose mode is enabled."""
-    return VERBOSE
+    """Check if verbose mode is enabled.
+    
+    Checks both the local VERBOSE flag and the centralized verbose utility.
+    """
+    return VERBOSE or _is_verbose_utility()
 
 def main():
     """Main entry point."""
     global VERBOSE
-    
+
     # Parse global flags first
     args = sys.argv[1:]
     clean_args = []
     for arg in args:
         if arg in ("-v", "--verbose"):
             VERBOSE = True
+            enable_verbose()  # Also enable the centralized verbose utility
         else:
             clean_args.append(arg)
-    
+
     # Show verbose status early
     if VERBOSE:
         print(" [VERBOSE MODE ENABLED]", flush=True)
