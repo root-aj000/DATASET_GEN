@@ -409,8 +409,11 @@ class BaseAgent:
         try:
             from main import is_verbose
             cli_verbose = is_verbose()
-        except ImportError:
+        except (ImportError, AttributeError, Exception) as e:
+            # Log the issue but don't fail - verbose is optional
             cli_verbose = False
+            if verbose:
+                print(f" Warning: Could not import is_verbose from main: {e}")
 
         # Use CLI verbose if set, otherwise use instance verbose
         final_verbose = cli_verbose or verbose
@@ -457,6 +460,9 @@ class BaseAgent:
     #  MAIN ENTRY POINT
     # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+    # Maximum variations to try for single generation (Phase 4)
+    MAX_VARIATIONS: int = 6
+
     def generate(
         self,
         rows: List[Dict],
@@ -465,6 +471,12 @@ class BaseAgent:
         """
         Generate values for all output columns.
         """
+        # Input validation
+        if not rows:
+            return []
+        if not all(isinstance(row, dict) for row in rows):
+            raise ValueError("All rows must be dictionaries")
+        
         total = len(rows)
         result = [row.copy() for row in rows]
 
@@ -602,14 +614,19 @@ class BaseAgent:
 
         return []
 
+    # Maximum variations to try for single generation (Phase 4)
+    MAX_VARIATIONS: int = 6
+
     def _single_generate(self, row: Dict, label: str) -> Optional[Dict[str, str]]:
         """Generate single row with variations."""
         if not self.task.single_prompt_builder:
             return None
 
-        for variation in range(6):
-            temp_override = self.task.temperature or TEMPERATURE
-            temp = min(temp_override + (variation * 0.15), 1.0)
+        for variation in range(self.MAX_VARIATIONS):
+            # Fix: Use base temperature from config as starting point for variations
+            # This ensures each variation has a different temperature (0.0 to 0.75 above base)
+            base_temp = TEMPERATURE
+            temp = min(base_temp + (variation * 0.15), 1.0)
 
             prompt = self.task.single_prompt_builder(row, variation)
 
@@ -672,10 +689,15 @@ class BaseAgent:
 
     def _extract_values(self, item: Dict) -> Dict[str, str]:
         """Extract output column values from parsed item."""
-        return {
-            col: JSONParser.clean_text(str(item.get(col, "")))
-            for col in self.task.output_columns
-        }
+        result = {}
+        for col in self.task.output_columns:
+            val = item.get(col)
+            # Fix: Handle None values explicitly - don't convert to "None" string
+            if val is None:
+                result[col] = ""
+            else:
+                result[col] = JSONParser.clean_text(str(val))
+        return result
 
     def _apply_values(self, row: Dict, values: Dict[str, str]):
         """Apply values to row and track for deduplication."""

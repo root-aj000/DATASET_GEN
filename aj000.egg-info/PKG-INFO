@@ -1,0 +1,169 @@
+Metadata-Version: 2.4
+Name: aj000
+Version: 0.1.0
+Summary: Dataset generation pipeline with AI-powered task orchestration
+Author: Dataset Gen Team
+License: MIT
+Project-URL: Homepage, https://github.com/root-aj000/DATASET_GEN
+Project-URL: Repository, https://github.com/root-aj000/DATASET_GEN
+Keywords: dataset,generation,ai,pipeline,nvidia,openai
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: annotated-types>=0.7.0
+Requires-Dist: anyio>=4.12.0
+Requires-Dist: certifi>=2026.2.25
+Requires-Dist: charset-normalizer>=3.4.0
+Requires-Dist: distro>=1.9.0
+Requires-Dist: h11>=0.16.0
+Requires-Dist: httpcore>=1.0.9
+Requires-Dist: httpx>=0.28.0
+Requires-Dist: idna>=3.11
+Requires-Dist: iniconfig>=2.3.0
+Requires-Dist: jiter>=0.13.0
+Requires-Dist: markdown-it-py>=4.0.0
+Requires-Dist: mdurl>=0.1.2
+Requires-Dist: numpy>=2.4.0
+Requires-Dist: openai>=2.24.0
+Requires-Dist: packaging>=26.0
+Requires-Dist: pandas>=3.0.0
+Requires-Dist: pluggy>=1.6.0
+Requires-Dist: pydantic>=2.12.0
+Requires-Dist: pydantic-core>=2.41.0
+Requires-Dist: pygments>=2.19.0
+Requires-Dist: pytest>=9.0.0
+Requires-Dist: python-dateutil>=2.9.0
+Requires-Dist: requests>=2.32.0
+Requires-Dist: rich>=14.3.0
+Requires-Dist: six>=1.17.0
+Requires-Dist: sniffio>=1.3.0
+Requires-Dist: tqdm>=4.67.0
+Requires-Dist: typing-inspection>=0.4.0
+Requires-Dist: typing-extensions>=4.15.0
+Requires-Dist: urllib3>=2.6.0
+Requires-Dist: flet>=0.20.0
+Requires-Dist: fastapi>=0.109.0
+Requires-Dist: uvicorn[standard]>=0.27.0
+Requires-Dist: python-multipart>=0.0.6
+Provides-Extra: dev
+Requires-Dist: pytest>=9.0.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.1.0; extra == "dev"
+
+project/
+├── config.py                    # (keep as-is, minor cleanup)
+├── utils.py                     # (keep as-is)
+├── main.py                      # Simplified CLI
+│
+├── core/
+│   ├── __init__.py
+│   ├── client.py                # Single API client (extracted)
+│   ├── parser.py                # JSON parser (5 strategies, parameterized)
+│   ├── skeleton.py              # (moved from root)
+│   └── validator.py             # (moved from root)
+│
+├── agents/
+│   ├── __init__.py
+│   ├── base_agent.py            # Generic 5-phase engine
+│   ├── task_config.py           # TaskConfig dataclass
+│   └── tasks/
+│       ├── __init__.py
+│       ├── text_task.py         # text + keywords
+│       ├── img_desc_task.py     # img_desc
+│       ├── cta_task.py          # monetary_mention + call_to_action
+│       └── audience_task.py     # target_audience
+│
+├── pipeline/
+│   ├── __init__.py
+│   ├── orchestrator.py          # Unified DatasetPipeline
+│   ├── progress.py              # ProgressManager (save/load/resume)
+│   └── display.py               # Rich progress display
+│
+└── generated_datasets/
+
+
+
+How to Add a NEW Task (Example: headline)
+Create agents/tasks/headline_task.py:
+
+Python
+
+# agents/tasks/headline_task.py
+from agents.task_config import TaskConfig
+
+SYSTEM_PROMPT = """You write ad headlines..."""
+
+def build_batch_prompt(rows):
+    # ... your prompt logic
+    pass
+
+def build_single_prompt(row, variation=0):
+    pass
+
+def build_fallback(row):
+    return {
+        "headline": f"Best {row['object_detected']}",
+        "subheadline": f"Shop {row['theme']} now",
+    }
+
+HEADLINE_TASK = TaskConfig(
+    name="headline",
+    output_columns=["headline", "subheadline"],  # ← Any column names
+    primary_column="headline",
+    min_length=5,
+    system_prompt=SYSTEM_PROMPT,
+    batch_prompt_builder=build_batch_prompt,
+    single_prompt_builder=build_single_prompt,
+    fallback_builder=build_fallback,
+)
+Then in agents/tasks/__init__.py:
+
+Python
+
+from .headline_task import HEADLINE_TASK
+TaskRegistry.register(HEADLINE_TASK)
+Done. Now you can run:
+
+Bash
+
+python main.py run headline dataset.csv
+
+
+
+
+
+# Build skeleton only
+python main.py skeleton
+
+# Run single task
+python main.py run text
+python main.py run img_desc
+python main.py run cta
+python main.py run audience
+
+# Run task on existing CSV
+python main.py run audience dataset.csv
+
+# Full pipeline (all tasks in sequence)
+python main.py generate
+
+# Full pipeline, ignore saved progress
+python main.py generate --fresh
+
+# Check progress
+python main.py status
+
+# Clean up progress files
+python main.py clean
+
+# Validate a dataset
+python main.py validate generated_datasets/dataset.csv
+
+# List available tasks
+python main.py tasks

@@ -321,11 +321,12 @@ class ThreadPoolBatchProcessor:
         with DebugTimer("batch_processing", verbose=self.verbose):
             self._process_batches(batches_to_process, collector)
 
-        # Report remaining failures
+        # Report remaining failures and check if too many failed
+        errors = []
         if collector.has_errors():
             errors = collector.get_errors()
             self._report_errors(errors)
-        
+    
         # Fail if more than 50% of batches failed
         if len(errors) > len(all_batches) * 0.5:
             raise Exception(f"{len(errors)} batches failed after {self.max_retries} retries")
@@ -412,11 +413,12 @@ class ThreadPoolBatchProcessor:
                         if v:
                             debug(f"_process_batches: batch {batch.batch_idx} FAILED: {result.error}")
 
-                    # Display progress bar
+                    # Display progress bar - only update from main thread
                     pct = (processed_rows / total_rows) * 100
                     bar_width = 40
                     filled_width = int(bar_width * processed_rows / total_rows)
                     bar = "█" * filled_width + "░" * (bar_width - filled_width)
+                    # Use flush=True and \r to overwrite the same line
                     print(f"\r [{bar}] {pct:5.1f}% | Batch {completed}/{total_batches}", end="", flush=True)
 
                 except TimeoutError:
@@ -495,8 +497,9 @@ class ThreadPoolBatchProcessor:
                     batch_label=f"batch{batch.batch_idx:03d}",
                 )
                 
+                # Always log batch completion (but without thread info to keep output clean)
                 if self.verbose:
-                    print(f"[Thread-{thread_id}] Completed batch {batch.batch_idx}")
+                    debug(f"Completed batch {batch.batch_idx}")
                 
                 # Success - return immediately
                 return BatchResult(
@@ -509,7 +512,7 @@ class ThreadPoolBatchProcessor:
             except Exception as e:
                 last_error = e
                 if self.verbose:
-                    print(f"[Thread-{thread_id}] ERROR in batch {batch.batch_idx}: {e}")
+                    debug(f"ERROR in batch {batch.batch_idx}: {e}")
                 if attempt < self.max_retries - 1:
                     # Exponential backoff
                     wait_time = self.retry_delay * (2 ** attempt)

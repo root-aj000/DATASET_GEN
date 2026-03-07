@@ -720,7 +720,7 @@ def get_latest_dataset() -> Optional[str]:
 from utils_verbose import set_verbose, is_verbose as _is_verbose_utility, enable_verbose
 
 # Global verbose flag - set by -v/--verbose
-VERBOSE = True  # Default True for backward compatibility with existing behavior
+VERBOSE = False  # Default False for cleaner output
 
 def is_verbose() -> bool:
     """Check if verbose mode is enabled.
@@ -819,7 +819,7 @@ def cmd_run(args: List[str]):
 
     from pipeline.orchestrator import DatasetPipeline
 
-    pipeline = DatasetPipeline()
+    pipeline = DatasetPipeline(verbose=VERBOSE)
     df = pipeline.run_task(task_name, input_csv=input_csv, force_restart=force_restart)
 
     if df.empty:
@@ -1027,6 +1027,128 @@ CSV RESOLUTION:
         display.console.print(Panel(Markdown(help_text), title="📖 Help", border_style="blue"))
     else:
         print(help_text)
+
+# def show_help(args: List[str] = None):
+#     """Show help."""
+#     if RICH_AVAILABLE:
+#         from rich.table import Table
+#         from rich.panel import Panel
+#         from rich.text import Text
+#         from rich import box
+        
+#         # Title
+#         display.console.print()
+#         display.console.print(
+#             Panel(
+#                 "[bold cyan]Dataset Generator[/bold cyan] — Production Pipeline",
+#                 border_style="blue",
+#                 padding=(0, 2),
+#             )
+#         )
+        
+#         # Usage
+#         display.console.print("\n[bold yellow]USAGE:[/bold yellow]")
+#         display.console.print("    [green]aj[/green] <command> [args]")
+#         display.console.print("    [green]python main.py[/green] <command> [args]\n")
+        
+#         # Commands Table
+#         cmd_table = Table(
+#             title="[bold yellow]COMMANDS[/bold yellow]",
+#             box=box.SIMPLE,
+#             show_header=True,
+#             header_style="bold white",
+#             title_justify="left",
+#             padding=(0, 2),
+#         )
+#         cmd_table.add_column("Command", style="green", width=25)
+#         cmd_table.add_column("Description", style="white")
+        
+#         commands = [
+#             ("run <task> [csv]", "Run single task"),
+#             ("run <task> --latest", "Run task on most recent dataset"),
+#             ("generate [csv]", "Run full pipeline"),
+#             ("generate --fresh", "Full pipeline, ignore progress"),
+#             ("skeleton", "Build skeleton only"),
+#             ("validate [csv]", "Validate dataset"),
+#             ("status", "Show progress"),
+#             ("list / ls", "List available CSV files"),
+#             ("clean", "Remove progress files"),
+#             ("tasks", "List available tasks"),
+#             ("help", "Show this help"),
+#         ]
+        
+#         for cmd, desc in commands:
+#             cmd_table.add_row(cmd, desc)
+        
+#         display.console.print(cmd_table)
+        
+#         # Examples Table
+#         display.console.print("\n[bold yellow]EXAMPLES:[/bold yellow]")
+        
+#         examples = [
+#             ("aj run text", "Interactive CSV selection"),
+#             ("aj run text dataset.csv", "Specify CSV"),
+#             ("aj run audience 01.csv", "Just filename (auto-find)"),
+#             ("aj run cta --latest", "Use most recent dataset"),
+#             ("aj generate", "Full pipeline"),
+#             ("aj generate skeleton.csv", "Start from skeleton"),
+#             ("aj list", "Show available CSVs"),
+#             ("aj validate", "Validate (interactive select)"),
+#         ]
+        
+#         for cmd, desc in examples:
+#             display.console.print(f"    [green]{cmd:<35}[/green] [dim]# {desc}[/dim]")
+        
+#         # CSV Resolution
+#         display.console.print("\n[bold yellow]CSV RESOLUTION:[/bold yellow]")
+#         display.console.print("    The system searches for CSV files in:")
+#         display.console.print("    [cyan]1.[/cyan] Exact path provided")
+#         display.console.print("    [cyan]2.[/cyan] generated_datasets/ directory")
+#         display.console.print("    [cyan]3.[/cyan] Current working directory")
+#         display.console.print("\n    [dim]You can provide just the filename without path.[/dim]\n")
+        
+#     else:
+#         # Fallback plain text
+#         help_text = """
+# Dataset Generator — Production Pipeline
+
+# USAGE:
+#     aj <command> [args]
+#     python main.py <command> [args]
+
+# COMMANDS:
+#     run <task> [csv]         Run single task
+#     run <task> --latest      Run task on most recent dataset
+#     generate [csv]           Run full pipeline
+#     generate --fresh         Full pipeline, ignore progress
+#     skeleton                 Build skeleton only
+#     validate [csv]           Validate dataset
+#     status                   Show progress
+#     list / ls                List available CSV files
+#     clean                    Remove progress files
+#     tasks                    List available tasks
+#     help                     Show this help
+
+# EXAMPLES:
+#     aj run text                      # Interactive CSV selection
+#     aj run text dataset.csv          # Specify CSV
+#     aj run audience 01.csv           # Just filename (auto-find)
+#     aj run cta --latest              # Use most recent dataset
+#     aj generate                      # Full pipeline
+#     aj generate skeleton.csv         # Start from skeleton
+#     aj list                          # Show available CSVs
+#     aj validate                      # Validate (interactive select)
+
+# CSV RESOLUTION:
+#     The system searches for CSV files in:
+#     1. Exact path provided
+#     2. generated_datasets/ directory
+#     3. Current working directory
+    
+#     You can provide just the filename without path.
+# """
+#         print(help_text)
+
 
 
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

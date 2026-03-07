@@ -614,7 +614,7 @@ class DatasetPipeline:
         
         with DebugTimer(f"_fresh_task: {task.name}", verbose=v):
             t0 = time.time()
-            filled_df = self._run_batched(task, df, progress_mgr, start_batch=0)
+            filled_df = self._run_batched(task, df, progress_mgr, start_batch=0, verbose=v)
             elapsed = time.time() - t0
 
         if v:
@@ -652,7 +652,8 @@ class DatasetPipeline:
         seed: int,
     ) -> pd.DataFrame:
         """Resume task from saved progress."""
-
+        verbose = self.verbose or is_verbose()
+    
         total_batches = progress.get("total_batches", 0)
         completed_batches = progress.get("completed_batches", 0)
 
@@ -694,7 +695,7 @@ class DatasetPipeline:
         self.display.info(f"Resuming from batch {start_batch + 1} (completed {completed_batches}/{total_batches})")
 
         t0 = time.time()
-        filled_df = self._run_batched(task, df, progress_mgr, start_batch=start_batch)
+        filled_df = self._run_batched(task, df, progress_mgr, start_batch=start_batch, verbose=verbose)
         elapsed = time.time() - t0
 
         filled_count = self._count_filled(filled_df, task)
@@ -724,6 +725,7 @@ class DatasetPipeline:
         df: pd.DataFrame,
         progress_mgr: ProgressManager,
         start_batch: int = 0,
+        verbose: bool = False,
     ) -> pd.DataFrame:
         """Run task in batches with progress bar using thread pool."""
 
@@ -779,12 +781,13 @@ class DatasetPipeline:
             retry_delay=TEXT_BATCH_RETRY_DELAY,
             shared_dedup=shared_dedup,
             rate_limiter=rate_limiter,
+            verbose=verbose,
         )
 
         # Process all batches with progress callback
         def progress_callback(batch_idx: int, result_rows: List[Dict]):
             """Callback for batch completion - saves progress asynchronously."""
-            v = verbose or is_verbose()
+            v = verbose
             
             if v:
                 debug(f"progress_callback: batch {batch_idx} completed with {len(result_rows)} rows")

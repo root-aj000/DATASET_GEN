@@ -1,3 +1,10 @@
 {
-    "markdown.validate.enabled": false
+    "markdown.validate.enabled": false,
+    "python-envs.pythonProjects": [
+        {
+            "path": "utils_verbose.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
 }
