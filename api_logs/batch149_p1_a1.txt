@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused atmospheric ambient light, subtle gradient, professional side lighting, deep shadows, polished corporate feel, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean professional blue studio wall, gradient from dark to light, balanced exposure, dramatic high-contrast side lighting, sharp shadows, sleek executive ambience, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "minimalist soft blue cyclorama, pastel flat tone, evenly diffused ambient light, symmetrical soft lighting, pristine exposure, refined catalog look, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "clean professional blue wall, linear gradient dark to light, balanced soft lighting, pristine uniform exposure, warm highlights, contemporary high-end backdrop, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "clean white studio wall, subtle gradient dark to light, balanced soft lighting, pristine exposure, timeless elegant ambience, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "clean professional blue wall, soft gradient dark-light, balanced exposure, uniform soft lighting, refined corporate vibe, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "clean professional blue wall, soft gradient, balanced exposure, symmetrical lighting, polished executive feel, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean green studio wall, gradient dark to light, balanced exposure, soft symmetrical lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "clean white studio wall, gradient dark to light, balanced exposure, soft symmetrical lighting, classic commercial elegance, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "minimalist soft green backdrop, pastel tone, diffused atmospheric light, subtle gradient, balanced soft lighting, upscale minimalist feel, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean green studio wall, gradient dark to light, balanced exposure, soft symmetrical lighting, timeless elegant backdrop, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium green cyclorama, seamless wall-to-floor, subtle central spotlight, balanced soft lighting, refined corporate environment, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium blue cyclorama, seamless wall-to-floor, subtle central spotlight, balanced soft lighting, refined corporate environment, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium blue cyclorama, seamless wall-to-floor, subtle central spotlight, balanced soft lighting, upscale elegant presentation, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "minimalist soft grey backdrop, pastel tone, diffused ambient light, soft gradient, subtle mysterious light transitions, gentle shadows, quiet refined look, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "clean blue studio wall, gradient dark to light, balanced soft lighting, industrial texture nuance, edgy dramatic shadows, professional spotlight, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean grey studio wall, gradient dark to light, balanced soft lighting, subtle mysterious light transitions, artistic shadow play, polished finish, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean blue studio wall, gradient dark to light, balanced soft lighting, modern vibrant palette, youthful studio polish, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused ambient light, balanced soft lighting, sophisticated premium feel, subtle mysterious shadows, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "clean grey studio wall, gradient dark to light, balanced soft lighting, timeless elegant atmosphere, polished professional backdrop, empty center space for product placement"
+  }
+]

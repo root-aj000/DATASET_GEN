@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, subtle shadow transitions, cool muted tones, balanced natural illumination, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody blue vignette, subtle shadow transitions, cool muted hues, balanced natural illumination, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody red vignette, subtle shadow transitions, cool muted tones, balanced natural illumination, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody orange vignette, subtle shadow transitions, cool muted hues, balanced natural illumination, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, soft gradient fade, cool muted palette, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody grey vignette, subtle shadow transitions, cool muted tones, balanced soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, subtle shadow transitions, refined muted palette, clean balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody purple vignette, subtle shadow transitions, cool muted hues, balanced soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, soft gentle contrast, subtle shadow transitions, cool muted tones, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, soft gentle contrast, subtle shadow transitions, cool muted palette, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, subtle shadow transitions, cool muted tones, balanced natural illumination, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, subtle shadow transitions, refined muted palette, clean balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, subtle mysterious light transitions, subtle shadow contrasts, cool muted tones, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, central soft spotlight, low‑key moody lighting, soft gentle contrast, subtle shadow transitions, cool muted palette, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, central soft spotlight, natural balanced color grading, even white‑balanced studio light, low‑key moody lighting, subtle shadow transitions, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, central soft spotlight, natural balanced color grading, even white‑balanced studio light, low‑key moody lighting, subtle shadow transitions, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, central soft spotlight, natural balanced color grading, even white‑balanced studio light, low‑key moody lighting, subtle shadow transitions, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, low‑key moody lighting, subtle shadow transitions, natural balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, central soft spotlight, passive flat lighting, low‑key moody ambiance, subtle shadow transitions, natural balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, central soft spotlight, subtle mysterious light transitions, low‑key moody lighting, subtle shadow transitions, natural balanced illumination, empty center space for product placement"
+  }
+]

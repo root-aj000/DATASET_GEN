@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "soft black seamless cyclorama, subtle pastel flat tone, diffused ambient light, dramatic high‑contrast side lighting, deep sharp shadows, cinematic low‑key glow, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "solid red cyclorama, smooth seamless wall, subtle central spotlight, high‑contrast side lighting, deep shadows, low‑key cinematic glow, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "solid brown cyclorama, seamless wall‑to‑floor, subtle central spotlight, dramatic brown side lighting, deep shadows, cinematic low‑key atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "solid orange cyclorama, seamless wall, subtle central spotlight, dramatic orange side lighting, deep shadows, low‑key cinematic feel, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "solid red cyclorama, smooth seamless wall, subtle central spotlight, bold red side lighting, deep shadows, cinematic low‑key backdrop, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "solid red cyclorama, seamless wall, subtle spotlight, dramatic red side lighting, deep shadows, cinematic low‑key mood, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "solid orange cyclorama, seamless wall, subtle spotlight, dramatic orange side lighting, deep shadows, low‑key cinematic ambiance, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "solid red cyclorama, seamless wall, subtle spotlight, dramatic red side lighting, deep shadows, low‑key studio style, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "professional red wall, soft gradient dark to light, balanced exposure, gentle side lighting, subtle shadows, cinematic low‑key backdrop, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "solid black cyclorama, seamless wall, subtle central spotlight, bold black side lighting, sharp shadows, cinematic low‑key atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "solid black cyclorama, seamless wall, subtle central spotlight, balanced side lighting, soft shadows, cinematic low‑key backdrop, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "solid black cyclorama, seamless wall, subtle central spotlight, dramatic black side lighting, deep shadows, cinematic low‑key tone, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "solid orange cyclorama, seamless wall, subtle spotlight, dramatic orange side lighting, deep shadows, cinematic low‑key background, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "professional black wall, soft gradient dark to light, gentle exposure, balanced side lighting, soft shadows, cinematic low‑key ambiance, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "solid black cyclorama, seamless wall, subtle spotlight, balanced side lighting, soft shadows, cinematic low‑key finish, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "professional black wall, soft gradient dark to light, gentle exposure, balanced side lighting, subtle shadows, cinematic low‑key vibe, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "solid black cyclorama, seamless wall, subtle spotlight, balanced side lighting, soft shadows, cinematic low‑key look, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "solid orange cyclorama, seamless wall, subtle spotlight, dramatic orange side lighting, deep shadows, cinematic low‑key style, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "soft black backdrop, pastel flat tone, diffused ambient light, dramatic black side lighting, deep shadows, cinematic low‑key glow, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "soft red backdrop, pastel flat tone, diffused ambient light, dramatic red side lighting, deep shadows, cinematic low‑key atmosphere, empty center space for product placement"
+  }
+]

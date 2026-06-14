@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium black studio cyclorama, seamless wall-to-floor, subtle central spotlight, dramatic high-contrast lighting, stark side light, deep shadows, muted cool tones, cinematic low-key glow, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium brown studio cyclorama, seamless wall-to-floor, subtle central spotlight, dramatic high-contrast lighting, stark side light, deep shadows, muted cool tones, cinematic low-key glow, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "black studio wall with soft gradient from dark to light, balanced exposure, subtle central spotlight, high-contrast shadows, cool moody highlights, cinematic low-key ambiance, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium black cyclorama, seamless wall-to-floor, crisp bold contrast, defined central spotlight, stark side lighting, deep shadows, muted dramatic tones, cinematic low-key background, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium red studio cyclorama, seamless wall-to-floor, subtle central spotlight, passive flat lighting, muted cool highlights, dramatic high-contrast shadows, cinematic low-key atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium red cyclorama, seamless wall-to-floor, subtle central spotlight, passive flat lighting, cool moody highlights, deep dramatic shadows, traditional conservative aesthetic, cinematic low-key background, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium black cyclorama, seamless wall-to-floor, soft gentle contrast, balanced light transition, subtle central spotlight, deep shadows, muted dramatic tones, cinematic low-key style, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "red studio wall with soft gradient dark to light, balanced exposure, subtle central spotlight, dramatic high-contrast shadows, cool moody highlights, cinematic low-key vibe, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium red cyclorama, seamless wall-to-floor, crisp bold contrast, defined central spotlight, stark side lighting, deep shadows, muted dramatic tones, cinematic low-key background, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium black cyclorama, seamless wall-to-floor, passive flat lighting, subtle central spotlight, balanced light, soft shadows, muted cool tones, cinematic low-key atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "grey studio wall with soft gradient dark to light, balanced exposure, central spotlight, clean reliable lighting, even white balance, subtle shadows, cinematic low-key background, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "soft pastel blue studio backdrop, diffused ambient lighting, subtle flat tone, uncluttered, gentle illumination, calm cool ambiance, cinematic low-key feel, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, balanced soft lighting, clean reliable exposure, muted cool tones, cinematic low-key atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "soft pastel black studio backdrop, diffused ambient light, subtle flat tone, uncluttered, balanced illumination, muted sophisticated ambiance, cinematic low-key backdrop, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "soft pastel white studio backdrop, diffused ambient lighting, crisp bold contrast, defined central spotlight, clean professional exposure, subtle balanced tones, cinematic low-key feel, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "brown studio wall with soft gradient dark to light, balanced exposure, crisp bold contrast, central spotlight, clean professional lighting, subtle shadows, cinematic low-key backdrop, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "white studio wall with soft gradient dark to light, balanced exposure, crisp bold contrast, central spotlight, clean professional lighting, subtle shadows, cinematic low-key vibe, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "blue studio wall with soft gradient dark to light, balanced exposure, crisp bold contrast, central spotlight, clean professional lighting, subtle shadows, cinematic low-key atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "brown studio wall with soft gradient dark to light, balanced exposure, crisp bold contrast, central spotlight, elegant professional lighting, refined subtle tones, cinematic low-key background, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "blue studio wall with soft gradient dark to light, balanced exposure, soft gentle contrast, comfortable light transition, central spotlight, subtle illumination, cinematic low-key feel, empty center space for product placement"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "soft pastel blue cyclorama, diffused atmospheric ambient light, seamless matte wall, gentle uniform exposure, subtle linear light reflection, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "smooth grey studio wall, soft gradient from dark to light, balanced exposure, uniform matte finish, subtle linear light reflection, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "soft blue studio wall, gradual dark-to-light gradient, balanced exposure, sleek matte surface, subtle light reflection, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "clean white studio wall, gentle dark-to-light gradient, balanced exposure, ultra-smooth matte finish, subtle light reflection, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "soft blue pastel cyclorama, diffused ambient light, seamless matte surface, uniform exposure, subtle light transition, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "soft blue studio wall, soft linear gradient from dark to light, balanced exposure, sleek matte surface, subtle light reflection, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "solid black studio wall, soft linear gradient from dark to light, balanced exposure, smooth matte finish, subtle light reflection, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "solid orange cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "solid orange cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "solid white cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "solid purple cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "solid white cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "soft blue studio wall, soft linear gradient from dark to light, balanced exposure, sleek matte surface, subtle light reflection, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth matte surface, balanced lighting, professional polish, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "soft blue studio wall, soft linear gradient from dark to light, balanced exposure, sleek matte surface, subtle light reflection, professional polish, empty center space for product placement"
+  }
+]

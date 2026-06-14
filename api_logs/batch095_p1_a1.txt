@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, dramatic high‑contrast orange tones, strong side lighting, deep sharp shadows, soft gradient glow, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, high‑contrast black tones, directional side lighting, crisp shadows, muted cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, dark black tones, stark side light, deep shadows, understated cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, high‑contrast black tones, balanced side lighting, soft shadows, gentle light transition, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, dramatic black tones, directional side light, crisp shadows, classic cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, high‑contrast black tones, side lighting, deep shadows, refined cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, bold black tones, strong side light, sharp shadows, understated cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, dramatic black tones, directional side lighting, deep shadows, muted cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, high‑contrast black tones, side lighting, crisp shadows, subtle cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "clean professional black wall, smooth gradient from dark to light, balanced exposure, subtle central spotlight, dramatic black tones, side lighting, deep shadows, cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "minimalist soft black backdrop, pastel flat tone, diffused ambient light, subtle central spotlight, dark tones, side lighting, gentle shadows, muted cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean professional black wall, smooth dark‑to‑light gradient, balanced exposure, precise central spotlight, dramatic black tones, side lighting, sharp shadows, cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, high‑contrast orange tones, strong side lighting, deep shadows, muted cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, dramatic orange tones, directional side light, crisp shadows, refined cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, high‑contrast black tones, soft side lighting, gentle shadows, balanced light transition, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, dramatic red tones, strong side lighting, deep shadows, muted cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, high‑contrast red tones, directional side light, crisp shadows, subtle cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional orange wall, smooth dark‑to‑light gradient, balanced exposure, subtle central spotlight, dramatic orange tones, side lighting, deep shadows, cool highlights, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, bold orange tones, strong side lighting, soft shadows, vibrant youthful glow, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, dramatic black tones, directional side lighting, crisp shadows, cool muted highlights, empty center space for product placement"
+  }
+]

@@ -1,0 +1,811 @@
+image_path,text,theme,theme_num,sentiment,sentiment_num,emotion,emotion_num,dominant_colour,dominant_colour_num,attention_score,attention_score_num,trust_safety,trust_safety_num,target_audience,target_audience_num,predicted_ctr,predicted_ctr_num,likelihood_shares,likelihood_shares_num,keywords,monetary_mention,call_to_action,object_detected
+sample_0001.jpg,,Food,0,Positive,0,Joy,0,White,4,High,0,Safe,0,35-44,2,High,0,High,0,,25% off,Order Now,Pizza
+sample_0002.jpg,,Food,0,Positive,0,Joy,0,White,4,High,0,Safe,0,35-44,2,High,0,Low,2,,None,Learn More,Pizza
+sample_0003.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Low,2,Safe,0,35-44,2,High,0,High,0,,30% off,Learn More,Pizza
+sample_0004.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,45-54,3,Medium,1,Medium,1,,$10 off,Sign Up,Pizza
+sample_0005.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,None,Apply Now,Pizza
+sample_0006.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,35-44,2,High,0,High,0,,25% off,Buy Now,Pizza
+sample_0007.jpg,,Food,0,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,65+,5,High,0,Low,2,,50% off,Get Started,Pizza
+sample_0008.jpg,,Food,0,Negative,1,Anger,1,Black,1,Low,2,Unsafe,2,55-64,4,Low,2,Low,2,,$99,None,Pizza
+sample_0009.jpg,,Food,0,Positive,0,Trust,2,Orange,8,Low,2,Safe,0,25-34,1,High,0,High,0,,$299,Shop Now,Pizza
+sample_0010.jpg,,Food,0,Positive,0,Trust,2,White,4,High,0,Safe,0,35-44,2,Low,2,Medium,1,,30% off,Apply Now,Pizza
+sample_0011.jpg,,Food,0,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,35-44,2,High,0,High,0,,25% off,Apply Now,Pizza
+sample_0012.jpg,,Food,0,Positive,0,Trust,2,Green,3,Medium,1,Safe,0,25-34,1,High,0,High,0,,$29.99,Subscribe,Pizza
+sample_0013.jpg,,Food,0,Neutral,2,Trust,2,Green,3,Medium,1,Unsafe,2,45-54,3,High,0,Low,2,,30% off,Buy Now,Pizza
+sample_0014.jpg,,Food,0,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,35-44,2,Medium,1,High,0,,$199,Learn More,Pizza
+sample_0015.jpg,,Food,0,Negative,1,Fear,4,Grey,5,Medium,1,Unsafe,2,25-34,1,Low,2,High,0,,25% off,None,Pizza
+sample_0016.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Questionable,1,25-34,1,High,0,High,0,,$99,Try Now,Burger
+sample_0017.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Low,2,Questionable,1,18-24,0,High,0,High,0,,15% off,Subscribe,Burger
+sample_0018.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,None,Subscribe,Burger
+sample_0019.jpg,,Food,0,Positive,0,Joy,0,Brown,7,High,0,Safe,0,25-34,1,High,0,High,0,,None,Book Now,Burger
+sample_0020.jpg,,Food,0,Positive,0,Joy,0,Red,0,Medium,1,Unsafe,2,25-34,1,High,0,High,0,,50% off,Sign Up,Burger
+sample_0021.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Medium,1,Safe,0,45-54,3,Low,2,High,0,,50% off,Sign Up,Burger
+sample_0022.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,$5 off,Shop Now,Burger
+sample_0023.jpg,,Food,0,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,25-34,1,High,0,High,0,,None,None,Burger
+sample_0024.jpg,,Food,0,Positive,0,Trust,2,Orange,8,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,$29.99,Shop Now,Burger
+sample_0025.jpg,,Food,0,Positive,0,Trust,2,Orange,8,Low,2,Questionable,1,35-44,2,Medium,1,High,0,,$499,Book Now,Burger
+sample_0026.jpg,,Food,0,Positive,0,Trust,2,Orange,8,High,0,Safe,0,25-34,1,High,0,Medium,1,,$299,Sign Up,Burger
+sample_0027.jpg,,Food,0,Positive,0,Trust,2,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,$899,Learn More,Burger
+sample_0028.jpg,,Food,0,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,35-44,2,Low,2,Medium,1,,None,Learn More,Burger
+sample_0029.jpg,,Food,0,Neutral,2,Trust,2,Brown,7,Low,2,Questionable,1,45-54,3,Low,2,Medium,1,,$499,Subscribe,Burger
+sample_0030.jpg,,Food,0,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,Low,2,Medium,1,,15% off,None,Burger
+sample_0031.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Questionable,1,35-44,2,High,0,Medium,1,,None,Shop Now,Coffee
+sample_0032.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Medium,1,Unsafe,2,45-54,3,High,0,High,0,,$899,Book Now,Coffee
+sample_0033.jpg,,Food,0,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,45-54,3,High,0,High,0,,50% off,Try Now,Coffee
+sample_0034.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,$5 off,Try Now,Coffee
+sample_0035.jpg,,Food,0,Positive,0,Joy,0,White,4,High,0,Safe,0,45-54,3,High,0,High,0,,25% off,Learn More,Coffee
+sample_0036.jpg,,Food,0,Positive,0,Joy,0,Yellow,6,Low,2,Safe,0,45-54,3,High,0,Medium,1,,25% off,Get Started,Coffee
+sample_0037.jpg,,Food,0,Positive,0,Joy,0,White,4,High,0,Safe,0,25-34,1,High,0,High,0,,50% off,Shop Now,Coffee
+sample_0038.jpg,,Food,0,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,35-44,2,Medium,1,High,0,,$49.99,Learn More,Coffee
+sample_0039.jpg,,Food,0,Positive,0,Trust,2,Blue,2,Low,2,Safe,0,55-64,4,High,0,High,0,,$29.99,Order Now,Coffee
+sample_0040.jpg,,Food,0,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,35-44,2,High,0,Medium,1,,$14.99,Book Now,Coffee
+sample_0041.jpg,,Food,0,Positive,0,Trust,2,Green,3,Medium,1,Safe,0,45-54,3,Medium,1,High,0,,$10 off,Sign Up,Coffee
+sample_0042.jpg,,Food,0,Positive,0,Trust,2,Brown,7,Medium,1,Safe,0,25-34,1,Medium,1,High,0,,$5 off,Learn More,Coffee
+sample_0043.jpg,,Food,0,Neutral,2,Trust,2,Green,3,Low,2,Questionable,1,35-44,2,High,0,High,0,,$29.99,Sign Up,Coffee
+sample_0044.jpg,,Food,0,Neutral,2,Trust,2,Green,3,High,0,Safe,0,35-44,2,High,0,Medium,1,,$49.99,Sign Up,Coffee
+sample_0045.jpg,,Food,0,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,25-34,1,Low,2,Medium,1,,None,Apply Now,Coffee
+sample_0046.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Low,2,Safe,0,35-44,2,High,0,High,0,,None,Apply Now,Cake
+sample_0047.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,25-34,1,High,0,Low,2,,$99,Apply Now,Cake
+sample_0048.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,30% off,Order Now,Cake
+sample_0049.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,45-54,3,High,0,High,0,,$99,Subscribe,Cake
+sample_0050.jpg,,Food,0,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,35-44,2,High,0,High,0,,50% off,Subscribe,Cake
+sample_0051.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Questionable,1,25-34,1,High,0,High,0,,$99,Try Now,Cake
+sample_0052.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Medium,1,Safe,0,25-34,1,High,0,High,0,,$5 off,Apply Now,Cake
+sample_0053.jpg,,Food,0,Negative,1,Anger,1,Red,0,Medium,1,Unsafe,2,45-54,3,Low,2,Medium,1,,25% off,None,Cake
+sample_0054.jpg,,Food,0,Positive,0,Trust,2,White,4,Low,2,Safe,0,25-34,1,High,0,Low,2,,30% off,Sign Up,Cake
+sample_0055.jpg,,Food,0,Positive,0,Trust,2,White,4,Medium,1,Safe,0,18-24,0,High,0,High,0,,$14.99,Book Now,Cake
+sample_0056.jpg,,Food,0,Positive,0,Trust,2,Orange,8,Medium,1,Safe,0,35-44,2,Low,2,Low,2,,$10 off,Order Now,Cake
+sample_0057.jpg,,Food,0,Positive,0,Trust,2,White,4,High,0,Safe,0,25-34,1,High,0,Medium,1,,None,Try Now,Cake
+sample_0058.jpg,,Food,0,Neutral,2,Trust,2,Orange,8,High,0,Questionable,1,18-24,0,High,0,High,0,,15% off,Book Now,Cake
+sample_0059.jpg,,Food,0,Neutral,2,Trust,2,Grey,5,High,0,Questionable,1,35-44,2,Medium,1,High,0,,$49.99,Order Now,Cake
+sample_0060.jpg,,Food,0,Negative,1,Fear,4,Orange,8,High,0,Unsafe,2,18-24,0,Low,2,Medium,1,,$199,None,Cake
+sample_0061.jpg,,Food,0,Positive,0,Joy,0,White,4,High,0,Safe,0,35-44,2,High,0,High,0,,$499,Get Started,Apple
+sample_0062.jpg,,Food,0,Positive,0,Joy,0,Green,3,High,0,Safe,0,18-24,0,High,0,Medium,1,,$9.99,Order Now,Apple
+sample_0063.jpg,,Food,0,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,25-34,1,High,0,High,0,,$5 off,Learn More,Apple
+sample_0064.jpg,,Food,0,Positive,0,Joy,0,Green,3,Low,2,Safe,0,35-44,2,High,0,High,0,,10% off,Book Now,Apple
+sample_0065.jpg,,Food,0,Positive,0,Joy,0,White,4,High,0,Safe,0,25-34,1,High,0,High,0,,$499,Subscribe,Apple
+sample_0066.jpg,,Food,0,Positive,0,Joy,0,Green,3,High,0,Safe,0,25-34,1,Medium,1,High,0,,$299,Try Now,Apple
+sample_0067.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Medium,1,Safe,0,25-34,1,High,0,High,0,,None,Sign Up,Apple
+sample_0068.jpg,,Food,0,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$299,None,Apple
+sample_0069.jpg,,Food,0,Positive,0,Trust,2,Brown,7,High,0,Safe,0,35-44,2,High,0,High,0,,$9.99,Learn More,Apple
+sample_0070.jpg,,Food,0,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,35-44,2,Medium,1,Low,2,,$99,Try Now,Apple
+sample_0071.jpg,,Food,0,Positive,0,Trust,2,Orange,8,Medium,1,Safe,0,55-64,4,Low,2,Low,2,,None,Get Started,Apple
+sample_0072.jpg,,Food,0,Positive,0,Trust,2,Brown,7,Medium,1,Safe,0,25-34,1,High,0,Low,2,,50% off,Learn More,Apple
+sample_0073.jpg,,Food,0,Neutral,2,Trust,2,Orange,8,Low,2,Safe,0,35-44,2,High,0,Medium,1,,$499,Book Now,Apple
+sample_0074.jpg,,Food,0,Neutral,2,Trust,2,Orange,8,Medium,1,Questionable,1,45-54,3,Medium,1,Low,2,,$299,None,Apple
+sample_0075.jpg,,Food,0,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,35-44,2,Medium,1,Low,2,,None,Sign Up,Apple
+sample_0076.jpg,,Food,0,Positive,0,Joy,0,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,$199,Apply Now,Salad
+sample_0077.jpg,,Food,0,Positive,0,Joy,0,White,4,Medium,1,Safe,0,55-64,4,Low,2,Medium,1,,30% off,Apply Now,Salad
+sample_0078.jpg,,Food,0,Positive,0,Joy,0,Orange,8,Medium,1,Safe,0,35-44,2,High,0,Medium,1,,$10 off,Order Now,Salad
+sample_0079.jpg,,Food,0,Positive,0,Joy,0,Green,3,High,0,Safe,0,25-34,1,High,0,High,0,,$9.99,Book Now,Salad
+sample_0080.jpg,,Food,0,Positive,0,Joy,0,White,4,High,0,Safe,0,35-44,2,High,0,High,0,,$19.99,Buy Now,Salad
+sample_0081.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,35-44,2,Low,2,Medium,1,,None,Book Now,Salad
+sample_0082.jpg,,Food,0,Positive,0,Joy,0,Orange,8,High,0,Safe,0,35-44,2,High,0,High,0,,$99,Order Now,Salad
+sample_0083.jpg,,Food,0,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,50% off,Sign Up,Salad
+sample_0084.jpg,,Food,0,Positive,0,Trust,2,Orange,8,Medium,1,Safe,0,25-34,1,High,0,High,0,,$10 off,Subscribe,Salad
+sample_0085.jpg,,Food,0,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,25-34,1,High,0,High,0,,None,Book Now,Salad
+sample_0086.jpg,,Food,0,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,25-34,1,High,0,High,0,,15% off,Subscribe,Salad
+sample_0087.jpg,,Food,0,Positive,0,Trust,2,Orange,8,Medium,1,Safe,0,25-34,1,High,0,High,0,,$14.99,Get Started,Salad
+sample_0088.jpg,,Food,0,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,25-34,1,High,0,High,0,,30% off,Learn More,Salad
+sample_0089.jpg,,Food,0,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,25-34,1,High,0,High,0,,30% off,Learn More,Salad
+sample_0090.jpg,,Food,0,Negative,1,Fear,4,Orange,8,High,0,Questionable,1,45-54,3,Medium,1,Medium,1,,$5 off,Buy Now,Salad
+sample_0091.jpg,,Fashion,1,Positive,0,Joy,0,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,$10 off,Try Now,Dress
+sample_0092.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,None,Buy Now,Dress
+sample_0093.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,25-34,1,High,0,High,0,,10% off,Order Now,Dress
+sample_0094.jpg,,Fashion,1,Positive,0,Joy,0,White,4,Medium,1,Safe,0,35-44,2,Low,2,Low,2,,$29.99,Order Now,Dress
+sample_0095.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,Medium,1,Unsafe,2,25-34,1,High,0,High,0,,None,Learn More,Dress
+sample_0096.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,$9.99,Get Started,Dress
+sample_0097.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,Medium,1,Unsafe,2,35-44,2,Low,2,Low,2,,$299,None,Dress
+sample_0098.jpg,,Fashion,1,Negative,1,Anger,1,Red,0,High,0,Questionable,1,25-34,1,Low,2,Low,2,,20% off,Sign Up,Dress
+sample_0099.jpg,,Fashion,1,Positive,0,Trust,2,Black,1,Medium,1,Safe,0,18-24,0,High,0,High,0,,10% off,Apply Now,Dress
+sample_0100.jpg,,Fashion,1,Positive,0,Trust,2,Blue,2,Low,2,Safe,0,35-44,2,High,0,High,0,,$499,Sign Up,Dress
+sample_0101.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,$99,Book Now,Dress
+sample_0102.jpg,,Fashion,1,Positive,0,Excitement,3,White,4,High,0,Safe,0,18-24,0,Medium,1,High,0,,$29.99,Learn More,Dress
+sample_0103.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,10% off,Try Now,Dress
+sample_0104.jpg,,Fashion,1,Positive,0,Excitement,3,Green,3,High,0,Safe,0,18-24,0,High,0,High,0,,$5 off,Get Started,Dress
+sample_0105.jpg,,Fashion,1,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$14.99,Get Started,Dress
+sample_0106.jpg,,Fashion,1,Positive,0,Joy,0,Black,1,High,0,Safe,0,18-24,0,High,0,Low,2,,None,Sign Up,Watch
+sample_0107.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,15% off,Try Now,Watch
+sample_0108.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,18-24,0,Medium,1,Low,2,,15% off,Buy Now,Watch
+sample_0109.jpg,,Fashion,1,Positive,0,Joy,0,Green,3,High,0,Safe,0,25-34,1,Medium,1,Low,2,,$199,Get Started,Watch
+sample_0110.jpg,,Fashion,1,Positive,0,Joy,0,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,$199,Book Now,Watch
+sample_0111.jpg,,Fashion,1,Positive,0,Joy,0,White,4,Medium,1,Safe,0,18-24,0,Low,2,Low,2,,None,Order Now,Watch
+sample_0112.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,18-24,0,High,0,High,0,,30% off,None,Watch
+sample_0113.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,18-24,0,Medium,1,High,0,,20% off,None,Watch
+sample_0114.jpg,,Fashion,1,Positive,0,Trust,2,Blue,2,Low,2,Safe,0,55-64,4,High,0,High,0,,None,Try Now,Watch
+sample_0115.jpg,,Fashion,1,Positive,0,Trust,2,White,4,Medium,1,Questionable,1,18-24,0,High,0,High,0,,20% off,Learn More,Watch
+sample_0116.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Unsafe,2,18-24,0,High,0,High,0,,15% off,Get Started,Watch
+sample_0117.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,$9.99,Shop Now,Watch
+sample_0118.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,$19.99,Sign Up,Watch
+sample_0119.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,Medium,1,Safe,0,18-24,0,High,0,High,0,,None,Subscribe,Watch
+sample_0120.jpg,,Fashion,1,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,15% off,Sign Up,Watch
+sample_0121.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,$499,Learn More,Shoes
+sample_0122.jpg,,Fashion,1,Positive,0,Joy,0,Green,3,High,0,Safe,0,18-24,0,High,0,High,0,,$199,Shop Now,Shoes
+sample_0123.jpg,,Fashion,1,Positive,0,Joy,0,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,$299,Subscribe,Shoes
+sample_0124.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,None,Learn More,Shoes
+sample_0125.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,Low,2,,$299,Get Started,Shoes
+sample_0126.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,20% off,Subscribe,Shoes
+sample_0127.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,$199,None,Shoes
+sample_0128.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,25-34,1,Low,2,Medium,1,,30% off,Order Now,Shoes
+sample_0129.jpg,,Fashion,1,Positive,0,Trust,2,White,4,Medium,1,Safe,0,25-34,1,High,0,High,0,,$19.99,Get Started,Shoes
+sample_0130.jpg,,Fashion,1,Positive,0,Trust,2,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,10% off,Shop Now,Shoes
+sample_0131.jpg,,Fashion,1,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,$99,Sign Up,Shoes
+sample_0132.jpg,,Fashion,1,Positive,0,Excitement,3,Green,3,High,0,Safe,0,25-34,1,High,0,High,0,,$9.99,Learn More,Shoes
+sample_0133.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,Medium,1,High,0,,30% off,Subscribe,Shoes
+sample_0134.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,High,0,Low,2,,$899,Shop Now,Shoes
+sample_0135.jpg,,Fashion,1,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,$14.99,Order Now,Shoes
+sample_0136.jpg,,Fashion,1,Positive,0,Joy,0,Black,1,Medium,1,Safe,0,25-34,1,High,0,High,0,,None,Subscribe,Bag
+sample_0137.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,25-34,1,High,0,High,0,,$14.99,Sign Up,Bag
+sample_0138.jpg,,Fashion,1,Positive,0,Joy,0,Grey,5,Medium,1,Questionable,1,18-24,0,High,0,High,0,,$9.99,Shop Now,Bag
+sample_0139.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Questionable,1,18-24,0,High,0,High,0,,$10 off,Order Now,Bag
+sample_0140.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,15% off,Shop Now,Bag
+sample_0141.jpg,,Fashion,1,Positive,0,Joy,0,Green,3,High,0,Safe,0,18-24,0,High,0,Medium,1,,20% off,Book Now,Bag
+sample_0142.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,30% off,None,Bag
+sample_0143.jpg,,Fashion,1,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,18-24,0,Medium,1,High,0,,$19.99,None,Bag
+sample_0144.jpg,,Fashion,1,Positive,0,Trust,2,Black,1,Low,2,Safe,0,25-34,1,High,0,Medium,1,,$299,Get Started,Bag
+sample_0145.jpg,,Fashion,1,Positive,0,Trust,2,Grey,5,Medium,1,Safe,0,18-24,0,High,0,High,0,,$9.99,Buy Now,Bag
+sample_0146.jpg,,Fashion,1,Positive,0,Excitement,3,Red,0,High,0,Safe,0,18-24,0,High,0,High,0,,None,Apply Now,Bag
+sample_0147.jpg,,Fashion,1,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$499,Order Now,Bag
+sample_0148.jpg,,Fashion,1,Positive,0,Excitement,3,Orange,8,Medium,1,Safe,0,45-54,3,High,0,Medium,1,,$99,Apply Now,Bag
+sample_0149.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Unsafe,2,18-24,0,High,0,High,0,,$5 off,Learn More,Bag
+sample_0150.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,25% off,Order Now,Bag
+sample_0151.jpg,,Fashion,1,Positive,0,Joy,0,Green,3,High,0,Safe,0,18-24,0,High,0,High,0,,$10 off,Get Started,Hat
+sample_0152.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,None,Apply Now,Hat
+sample_0153.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,20% off,Learn More,Hat
+sample_0154.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,30% off,Buy Now,Hat
+sample_0155.jpg,,Fashion,1,Positive,0,Joy,0,Green,3,High,0,Safe,0,25-34,1,High,0,Medium,1,,10% off,Try Now,Hat
+sample_0156.jpg,,Fashion,1,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,25-34,1,High,0,Medium,1,,None,Order Now,Hat
+sample_0157.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,55-64,4,Low,2,Low,2,,25% off,None,Hat
+sample_0158.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Safe,0,18-24,0,Low,2,High,0,,$19.99,None,Hat
+sample_0159.jpg,,Fashion,1,Positive,0,Trust,2,White,4,Medium,1,Safe,0,35-44,2,High,0,High,0,,None,Order Now,Hat
+sample_0160.jpg,,Fashion,1,Positive,0,Trust,2,White,4,Medium,1,Safe,0,18-24,0,Low,2,Low,2,,$29.99,Order Now,Hat
+sample_0161.jpg,,Fashion,1,Positive,0,Excitement,3,Green,3,Medium,1,Safe,0,18-24,0,High,0,High,0,,30% off,Apply Now,Hat
+sample_0162.jpg,,Fashion,1,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,20% off,Book Now,Hat
+sample_0163.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,15% off,Try Now,Hat
+sample_0164.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,$499,Shop Now,Hat
+sample_0165.jpg,,Fashion,1,Positive,0,Excitement,3,White,4,High,0,Safe,0,25-34,1,High,0,High,0,,$299,Book Now,Hat
+sample_0166.jpg,,Fashion,1,Positive,0,Joy,0,Brown,7,High,0,Safe,0,45-54,3,Low,2,Low,2,,$10 off,Shop Now,Jacket
+sample_0167.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,50% off,Subscribe,Jacket
+sample_0168.jpg,,Fashion,1,Positive,0,Joy,0,Orange,8,High,0,Safe,0,18-24,0,High,0,Medium,1,,$99,Shop Now,Jacket
+sample_0169.jpg,,Fashion,1,Positive,0,Joy,0,Black,1,Medium,1,Questionable,1,35-44,2,High,0,High,0,,$299,Get Started,Jacket
+sample_0170.jpg,,Fashion,1,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,$10 off,Get Started,Jacket
+sample_0171.jpg,,Fashion,1,Positive,0,Joy,0,White,4,Low,2,Safe,0,25-34,1,High,0,Medium,1,,25% off,Get Started,Jacket
+sample_0172.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,35-44,2,High,0,High,0,,$5 off,None,Jacket
+sample_0173.jpg,,Fashion,1,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,$10 off,None,Jacket
+sample_0174.jpg,,Fashion,1,Positive,0,Trust,2,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,20% off,Apply Now,Jacket
+sample_0175.jpg,,Fashion,1,Positive,0,Trust,2,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,20% off,Apply Now,Jacket
+sample_0176.jpg,,Fashion,1,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$899,Subscribe,Jacket
+sample_0177.jpg,,Fashion,1,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,20% off,Try Now,Jacket
+sample_0178.jpg,,Fashion,1,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,$199,Shop Now,Jacket
+sample_0179.jpg,,Fashion,1,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,25% off,Shop Now,Jacket
+sample_0180.jpg,,Fashion,1,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,$10 off,Get Started,Jacket
+sample_0181.jpg,,Tech,2,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,25-34,1,Medium,1,Medium,1,,15% off,Shop Now,Phone
+sample_0182.jpg,,Tech,2,Negative,1,Anger,1,Blue,2,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$29.99,Sign Up,Phone
+sample_0183.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Unsafe,2,18-24,0,Medium,1,High,0,,$5 off,Buy Now,Phone
+sample_0184.jpg,,Tech,2,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,18-24,0,Low,2,Low,2,,$10 off,Try Now,Phone
+sample_0185.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,High,0,High,0,,$499,Subscribe,Phone
+sample_0186.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,18-24,0,High,0,High,0,,$199,Get Started,Phone
+sample_0187.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,High,0,Medium,1,,$49.99,Get Started,Phone
+sample_0188.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,25-34,1,Medium,1,High,0,,10% off,Book Now,Phone
+sample_0189.jpg,,Tech,2,Positive,0,Excitement,3,Purple,9,High,0,Unsafe,2,25-34,1,High,0,High,0,,None,Shop Now,Phone
+sample_0190.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,Medium,1,Safe,0,18-24,0,High,0,High,0,,$199,Order Now,Phone
+sample_0191.jpg,,Tech,2,Positive,0,Excitement,3,Red,0,High,0,Unsafe,2,18-24,0,High,0,High,0,,$5 off,Shop Now,Phone
+sample_0192.jpg,,Tech,2,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,18-24,0,Medium,1,Medium,1,,None,None,Phone
+sample_0193.jpg,,Tech,2,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,25-34,1,Low,2,High,0,,None,Buy Now,Phone
+sample_0194.jpg,,Tech,2,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,25-34,1,Low,2,High,0,,50% off,None,Phone
+sample_0195.jpg,,Tech,2,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,None,Shop Now,Phone
+sample_0196.jpg,,Tech,2,Negative,1,Anger,1,Blue,2,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,$9.99,None,Laptop
+sample_0197.jpg,,Tech,2,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,$29.99,Order Now,Laptop
+sample_0198.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Safe,0,18-24,0,Medium,1,High,0,,20% off,Sign Up,Laptop
+sample_0199.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,25-34,1,High,0,High,0,,30% off,Apply Now,Laptop
+sample_0200.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,Medium,1,Medium,1,,None,None,Laptop
+sample_0201.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,High,0,Safe,0,18-24,0,Medium,1,High,0,,$899,Shop Now,Laptop
+sample_0202.jpg,,Tech,2,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,25-34,1,High,0,Medium,1,,$99,Apply Now,Laptop
+sample_0203.jpg,,Tech,2,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,25-34,1,Low,2,Low,2,,$29.99,Try Now,Laptop
+sample_0204.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,Medium,1,Questionable,1,18-24,0,Low,2,Low,2,,None,Sign Up,Laptop
+sample_0205.jpg,,Tech,2,Positive,0,Excitement,3,Purple,9,High,0,Unsafe,2,18-24,0,High,0,High,0,,None,Try Now,Laptop
+sample_0206.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$199,Learn More,Laptop
+sample_0207.jpg,,Tech,2,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,18-24,0,High,0,High,0,,10% off,None,Laptop
+sample_0208.jpg,,Tech,2,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,25-34,1,High,0,High,0,,$10 off,None,Laptop
+sample_0209.jpg,,Tech,2,Negative,1,Fear,4,Purple,9,High,0,Unsafe,2,25-34,1,Low,2,High,0,,$29.99,Shop Now,Laptop
+sample_0210.jpg,,Tech,2,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,25-34,1,High,0,High,0,,$199,None,Laptop
+sample_0211.jpg,,Tech,2,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,$9.99,None,Camera
+sample_0212.jpg,,Tech,2,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,25-34,1,High,0,High,0,,25% off,None,Camera
+sample_0213.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Medium,1,Unsafe,2,18-24,0,High,0,High,0,,None,Apply Now,Camera
+sample_0214.jpg,,Tech,2,Neutral,2,Trust,2,Green,3,High,0,Questionable,1,18-24,0,Medium,1,Medium,1,,30% off,Shop Now,Camera
+sample_0215.jpg,,Tech,2,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,18-24,0,Low,2,Low,2,,30% off,Buy Now,Camera
+sample_0216.jpg,,Tech,2,Neutral,2,Trust,2,Grey,5,High,0,Questionable,1,18-24,0,Medium,1,Medium,1,,$199,None,Camera
+sample_0217.jpg,,Tech,2,Neutral,2,Trust,2,White,4,High,0,Questionable,1,25-34,1,Low,2,Low,2,,None,Sign Up,Camera
+sample_0218.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,Low,2,High,0,,50% off,Try Now,Camera
+sample_0219.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,Medium,1,Low,2,,None,Subscribe,Camera
+sample_0220.jpg,,Tech,2,Positive,0,Excitement,3,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,$10 off,Book Now,Camera
+sample_0221.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,Medium,1,High,0,,$899,Shop Now,Camera
+sample_0222.jpg,,Tech,2,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,35-44,2,High,0,High,0,,None,None,Camera
+sample_0223.jpg,,Tech,2,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,$899,None,Camera
+sample_0224.jpg,,Tech,2,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,25-34,1,Medium,1,Medium,1,,$9.99,Sign Up,Camera
+sample_0225.jpg,,Tech,2,Negative,1,Fear,4,Grey,5,High,0,Safe,0,25-34,1,Low,2,High,0,,15% off,Shop Now,Camera
+sample_0226.jpg,,Tech,2,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,35-44,2,Low,2,High,0,,$10 off,None,Headphones
+sample_0227.jpg,,Tech,2,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,$29.99,None,Headphones
+sample_0228.jpg,,Tech,2,Neutral,2,Trust,2,White,4,Low,2,Safe,0,25-34,1,High,0,High,0,,$19.99,Book Now,Headphones
+sample_0229.jpg,,Tech,2,Neutral,2,Trust,2,Brown,7,Low,2,Questionable,1,45-54,3,Low,2,High,0,,25% off,Learn More,Headphones
+sample_0230.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,25-34,1,High,0,High,0,,None,Order Now,Headphones
+sample_0231.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,High,0,High,0,,$10 off,Buy Now,Headphones
+sample_0232.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Safe,0,25-34,1,Medium,1,High,0,,$10 off,Get Started,Headphones
+sample_0233.jpg,,Tech,2,Neutral,2,Trust,2,Brown,7,Medium,1,Questionable,1,25-34,1,High,0,Medium,1,,20% off,Get Started,Headphones
+sample_0234.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$29.99,Order Now,Headphones
+sample_0235.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,Medium,1,Safe,0,18-24,0,High,0,High,0,,30% off,Try Now,Headphones
+sample_0236.jpg,,Tech,2,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$10 off,Apply Now,Headphones
+sample_0237.jpg,,Tech,2,Negative,1,Fear,4,Brown,7,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,$5 off,Buy Now,Headphones
+sample_0238.jpg,,Tech,2,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,High,0,Low,2,,25% off,Sign Up,Headphones
+sample_0239.jpg,,Tech,2,Negative,1,Fear,4,Red,0,Medium,1,Unsafe,2,45-54,3,Low,2,Medium,1,,$29.99,None,Headphones
+sample_0240.jpg,,Tech,2,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,30% off,None,Headphones
+sample_0241.jpg,,Tech,2,Negative,1,Anger,1,Blue,2,High,0,Unsafe,2,25-34,1,High,0,High,0,,15% off,None,TV
+sample_0242.jpg,,Tech,2,Negative,1,Anger,1,Blue,2,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,$49.99,None,TV
+sample_0243.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,High,0,High,0,,None,Learn More,TV
+sample_0244.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,25-34,1,High,0,High,0,,$199,Book Now,TV
+sample_0245.jpg,,Tech,2,Neutral,2,Trust,2,White,4,Low,2,Safe,0,25-34,1,Medium,1,Medium,1,,$499,Get Started,TV
+sample_0246.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Medium,1,Unsafe,2,35-44,2,High,0,High,0,,$99,Sign Up,TV
+sample_0247.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,High,0,Low,2,,15% off,Sign Up,TV
+sample_0248.jpg,,Tech,2,Neutral,2,Trust,2,Grey,5,High,0,Questionable,1,18-24,0,High,0,High,0,,None,Subscribe,TV
+sample_0249.jpg,,Tech,2,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,15% off,Sign Up,TV
+sample_0250.jpg,,Tech,2,Positive,0,Excitement,3,Red,0,High,0,Safe,0,18-24,0,High,0,High,0,,None,Subscribe,TV
+sample_0251.jpg,,Tech,2,Positive,0,Excitement,3,White,4,High,0,Safe,0,25-34,1,High,0,Medium,1,,$199,Try Now,TV
+sample_0252.jpg,,Tech,2,Negative,1,Fear,4,Black,1,High,0,Safe,0,25-34,1,Low,2,Low,2,,$99,None,TV
+sample_0253.jpg,,Tech,2,Negative,1,Fear,4,Brown,7,High,0,Questionable,1,18-24,0,Low,2,High,0,,$5 off,None,TV
+sample_0254.jpg,,Tech,2,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,18-24,0,Low,2,Medium,1,,$899,Learn More,TV
+sample_0255.jpg,,Tech,2,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,45-54,3,Low,2,Medium,1,,$299,None,TV
+sample_0256.jpg,,Tech,2,Negative,1,Anger,1,Blue,2,Medium,1,Unsafe,2,25-34,1,High,0,High,0,,20% off,Learn More,Robot
+sample_0257.jpg,,Tech,2,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$499,None,Robot
+sample_0258.jpg,,Tech,2,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,25-34,1,High,0,High,0,,$49.99,Sign Up,Robot
+sample_0259.jpg,,Tech,2,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,High,0,High,0,,None,Subscribe,Robot
+sample_0260.jpg,,Tech,2,Neutral,2,Trust,2,Black,1,Medium,1,Questionable,1,18-24,0,High,0,Low,2,,None,Sign Up,Robot
+sample_0261.jpg,,Tech,2,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,25-34,1,Medium,1,Medium,1,,$99,Subscribe,Robot
+sample_0262.jpg,,Tech,2,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,25-34,1,High,0,Medium,1,,10% off,Shop Now,Robot
+sample_0263.jpg,,Tech,2,Neutral,2,Trust,2,Grey,5,High,0,Questionable,1,18-24,0,High,0,High,0,,None,Get Started,Robot
+sample_0264.jpg,,Tech,2,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,50% off,Subscribe,Robot
+sample_0265.jpg,,Tech,2,Positive,0,Excitement,3,Purple,9,Medium,1,Safe,0,25-34,1,High,0,High,0,,$99,Buy Now,Robot
+sample_0266.jpg,,Tech,2,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,20% off,Shop Now,Robot
+sample_0267.jpg,,Tech,2,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,None,None,Robot
+sample_0268.jpg,,Tech,2,Negative,1,Fear,4,White,4,High,0,Safe,0,25-34,1,Low,2,Medium,1,,None,Book Now,Robot
+sample_0269.jpg,,Tech,2,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,$499,None,Robot
+sample_0270.jpg,,Tech,2,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,$5 off,Order Now,Robot
+sample_0271.jpg,,Automotive,3,Positive,0,Joy,0,Blue,2,Low,2,Safe,0,25-34,1,Low,2,High,0,,$899,Order Now,Car
+sample_0272.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,45-54,3,Medium,1,Low,2,,$10 off,None,Car
+sample_0273.jpg,,Automotive,3,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,45-54,3,High,0,High,0,,$19.99,None,Car
+sample_0274.jpg,,Automotive,3,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,45-54,3,High,0,High,0,,50% off,None,Car
+sample_0275.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Questionable,1,35-44,2,Low,2,Medium,1,,15% off,None,Car
+sample_0276.jpg,,Automotive,3,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,35-44,2,High,0,Medium,1,,$10 off,Shop Now,Car
+sample_0277.jpg,,Automotive,3,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,45-54,3,High,0,High,0,,None,Order Now,Car
+sample_0278.jpg,,Automotive,3,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,35-44,2,High,0,High,0,,50% off,Subscribe,Car
+sample_0279.jpg,,Automotive,3,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,35-44,2,High,0,High,0,,None,Subscribe,Car
+sample_0280.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,High,0,Safe,0,35-44,2,Medium,1,Medium,1,,None,Learn More,Car
+sample_0281.jpg,,Automotive,3,Positive,0,Excitement,3,Red,0,High,0,Safe,0,35-44,2,Medium,1,High,0,,$9.99,Buy Now,Car
+sample_0282.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,Medium,1,Safe,0,45-54,3,Low,2,Low,2,,$10 off,Sign Up,Car
+sample_0283.jpg,,Automotive,3,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,25-34,1,Medium,1,High,0,,$10 off,Subscribe,Car
+sample_0284.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Medium,1,,$10 off,None,Car
+sample_0285.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$5 off,None,Car
+sample_0286.jpg,,Automotive,3,Positive,0,Joy,0,Orange,8,Medium,1,Safe,0,45-54,3,High,0,Medium,1,,15% off,Buy Now,Truck
+sample_0287.jpg,,Automotive,3,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,55-64,4,Low,2,High,0,,50% off,Sign Up,Truck
+sample_0288.jpg,,Automotive,3,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$49.99,None,Truck
+sample_0289.jpg,,Automotive,3,Negative,1,Anger,1,Grey,5,High,0,Questionable,1,45-54,3,Medium,1,Medium,1,,$49.99,Sign Up,Truck
+sample_0290.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,55-64,4,Medium,1,Low,2,,15% off,None,Truck
+sample_0291.jpg,,Automotive,3,Neutral,2,Trust,2,Green,3,High,0,Safe,0,35-44,2,Medium,1,Medium,1,,$199,Learn More,Truck
+sample_0292.jpg,,Automotive,3,Neutral,2,Trust,2,Black,1,High,0,Questionable,1,45-54,3,High,0,High,0,,$9.99,Buy Now,Truck
+sample_0293.jpg,,Automotive,3,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,45-54,3,Medium,1,Medium,1,,15% off,Buy Now,Truck
+sample_0294.jpg,,Automotive,3,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,45-54,3,Medium,1,Medium,1,,None,Buy Now,Truck
+sample_0295.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,High,0,Safe,0,35-44,2,High,0,High,0,,20% off,Buy Now,Truck
+sample_0296.jpg,,Automotive,3,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$29.99,Get Started,Truck
+sample_0297.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,High,0,Safe,0,45-54,3,High,0,Low,2,,$99,Book Now,Truck
+sample_0298.jpg,,Automotive,3,Positive,0,Excitement,3,Red,0,High,0,Safe,0,18-24,0,High,0,High,0,,$9.99,Book Now,Truck
+sample_0299.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Medium,1,,15% off,None,Truck
+sample_0300.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,55-64,4,Low,2,Medium,1,,$199,None,Truck
+sample_0301.jpg,,Automotive,3,Positive,0,Joy,0,Black,1,Medium,1,Safe,0,35-44,2,High,0,High,0,,None,Learn More,Bike
+sample_0302.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,35-44,2,High,0,High,0,,20% off,Learn More,Bike
+sample_0303.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Questionable,1,35-44,2,High,0,High,0,,$10 off,None,Bike
+sample_0304.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,Medium,1,Unsafe,2,35-44,2,Medium,1,High,0,,$19.99,None,Bike
+sample_0305.jpg,,Automotive,3,Negative,1,Anger,1,Blue,2,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,30% off,Apply Now,Bike
+sample_0306.jpg,,Automotive,3,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,35-44,2,Medium,1,High,0,,$5 off,Learn More,Bike
+sample_0307.jpg,,Automotive,3,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,35-44,2,High,0,Medium,1,,None,Sign Up,Bike
+sample_0308.jpg,,Automotive,3,Neutral,2,Trust,2,Black,1,Low,2,Questionable,1,35-44,2,Medium,1,High,0,,$19.99,Apply Now,Bike
+sample_0309.jpg,,Automotive,3,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,25-34,1,High,0,Low,2,,$299,Get Started,Bike
+sample_0310.jpg,,Automotive,3,Positive,0,Excitement,3,Purple,9,Medium,1,Safe,0,35-44,2,High,0,High,0,,15% off,Get Started,Bike
+sample_0311.jpg,,Automotive,3,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,35-44,2,High,0,High,0,,$199,Book Now,Bike
+sample_0312.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,High,0,Safe,0,55-64,4,High,0,High,0,,$49.99,Get Started,Bike
+sample_0313.jpg,,Automotive,3,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,45-54,3,High,0,Medium,1,,None,Try Now,Bike
+sample_0314.jpg,,Automotive,3,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$49.99,None,Bike
+sample_0315.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,High,0,Medium,1,,30% off,None,Bike
+sample_0316.jpg,,Automotive,3,Positive,0,Joy,0,Yellow,6,Medium,1,Safe,0,35-44,2,High,0,High,0,,$14.99,Shop Now,Bus
+sample_0317.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,55-64,4,Low,2,Low,2,,10% off,None,Bus
+sample_0318.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,35-44,2,Medium,1,Medium,1,,$499,None,Bus
+sample_0319.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Questionable,1,35-44,2,High,0,Medium,1,,$29.99,None,Bus
+sample_0320.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,Medium,1,Unsafe,2,25-34,1,Low,2,Low,2,,$9.99,None,Bus
+sample_0321.jpg,,Automotive,3,Neutral,2,Trust,2,White,4,Medium,1,Questionable,1,45-54,3,High,0,Medium,1,,10% off,Order Now,Bus
+sample_0322.jpg,,Automotive,3,Neutral,2,Trust,2,Black,1,Medium,1,Questionable,1,45-54,3,Medium,1,Low,2,,None,Apply Now,Bus
+sample_0323.jpg,,Automotive,3,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,35-44,2,Medium,1,Low,2,,$49.99,Shop Now,Bus
+sample_0324.jpg,,Automotive,3,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,45-54,3,High,0,High,0,,$99,Book Now,Bus
+sample_0325.jpg,,Automotive,3,Positive,0,Excitement,3,Yellow,6,Low,2,Safe,0,35-44,2,Low,2,High,0,,None,Try Now,Bus
+sample_0326.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,High,0,Safe,0,45-54,3,High,0,Low,2,,$49.99,Order Now,Bus
+sample_0327.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,High,0,Safe,0,45-54,3,High,0,High,0,,$19.99,Order Now,Bus
+sample_0328.jpg,,Automotive,3,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,45-54,3,High,0,High,0,,15% off,Sign Up,Bus
+sample_0329.jpg,,Automotive,3,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,35-44,2,Medium,1,Low,2,,None,None,Bus
+sample_0330.jpg,,Automotive,3,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,35-44,2,Low,2,High,0,,$9.99,None,Bus
+sample_0331.jpg,,Automotive,3,Positive,0,Joy,0,Blue,2,Medium,1,Safe,0,45-54,3,High,0,High,0,,$49.99,Shop Now,Boat
+sample_0332.jpg,,Automotive,3,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,35-44,2,Medium,1,Low,2,,None,None,Boat
+sample_0333.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,None,None,Boat
+sample_0334.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,45-54,3,High,0,High,0,,$9.99,Sign Up,Boat
+sample_0335.jpg,,Automotive,3,Negative,1,Anger,1,Red,0,High,0,Questionable,1,45-54,3,Low,2,High,0,,None,Order Now,Boat
+sample_0336.jpg,,Automotive,3,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,45-54,3,High,0,Medium,1,,$49.99,Buy Now,Boat
+sample_0337.jpg,,Automotive,3,Neutral,2,Trust,2,Black,1,Medium,1,Questionable,1,35-44,2,High,0,High,0,,25% off,Book Now,Boat
+sample_0338.jpg,,Automotive,3,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,35-44,2,High,0,High,0,,25% off,Book Now,Boat
+sample_0339.jpg,,Automotive,3,Neutral,2,Trust,2,Black,1,Low,2,Questionable,1,35-44,2,Medium,1,Medium,1,,$499,Shop Now,Boat
+sample_0340.jpg,,Automotive,3,Positive,0,Excitement,3,Purple,9,Low,2,Safe,0,35-44,2,High,0,High,0,,$29.99,Sign Up,Boat
+sample_0341.jpg,,Automotive,3,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,45-54,3,High,0,High,0,,$299,Sign Up,Boat
+sample_0342.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,High,0,Safe,0,35-44,2,High,0,Medium,1,,None,Subscribe,Boat
+sample_0343.jpg,,Automotive,3,Positive,0,Excitement,3,White,4,High,0,Safe,0,18-24,0,High,0,Medium,1,,$5 off,Apply Now,Boat
+sample_0344.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,10% off,Subscribe,Boat
+sample_0345.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,$9.99,None,Boat
+sample_0346.jpg,,Automotive,3,Positive,0,Joy,0,Green,3,High,0,Safe,0,35-44,2,High,0,High,0,,None,Subscribe,Plane
+sample_0347.jpg,,Automotive,3,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$29.99,None,Plane
+sample_0348.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,Medium,1,Unsafe,2,25-34,1,Low,2,Low,2,,$99,Apply Now,Plane
+sample_0349.jpg,,Automotive,3,Negative,1,Anger,1,Black,1,High,0,Safe,0,45-54,3,High,0,High,0,,$10 off,None,Plane
+sample_0350.jpg,,Automotive,3,Negative,1,Anger,1,Red,0,Medium,1,Unsafe,2,35-44,2,Low,2,Low,2,,None,None,Plane
+sample_0351.jpg,,Automotive,3,Neutral,2,Trust,2,Brown,7,Medium,1,Unsafe,2,45-54,3,High,0,Low,2,,None,Try Now,Plane
+sample_0352.jpg,,Automotive,3,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,Low,2,High,0,,$5 off,None,Plane
+sample_0353.jpg,,Automotive,3,Neutral,2,Trust,2,Brown,7,Medium,1,Questionable,1,55-64,4,High,0,Medium,1,,50% off,Subscribe,Plane
+sample_0354.jpg,,Automotive,3,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,35-44,2,Medium,1,Medium,1,,$9.99,Shop Now,Plane
+sample_0355.jpg,,Automotive,3,Positive,0,Excitement,3,Black,1,Low,2,Safe,0,55-64,4,High,0,Low,2,,$14.99,Book Now,Plane
+sample_0356.jpg,,Automotive,3,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,35-44,2,Medium,1,High,0,,None,Apply Now,Plane
+sample_0357.jpg,,Automotive,3,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,35-44,2,High,0,High,0,,15% off,Subscribe,Plane
+sample_0358.jpg,,Automotive,3,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,25-34,1,Medium,1,High,0,,$19.99,Apply Now,Plane
+sample_0359.jpg,,Automotive,3,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,35-44,2,High,0,High,0,,50% off,None,Plane
+sample_0360.jpg,,Automotive,3,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,None,Subscribe,Plane
+sample_0361.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,Medium,1,Safe,0,35-44,2,High,0,High,0,,$9.99,Buy Now,Beach
+sample_0362.jpg,,Travel,4,Positive,0,Joy,0,Green,3,High,0,Safe,0,35-44,2,High,0,High,0,,10% off,Apply Now,Beach
+sample_0363.jpg,,Travel,4,Positive,0,Joy,0,White,4,Medium,1,Safe,0,45-54,3,High,0,Medium,1,,50% off,Buy Now,Beach
+sample_0364.jpg,,Travel,4,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,35-44,2,High,0,High,0,,10% off,Sign Up,Beach
+sample_0365.jpg,,Travel,4,Positive,0,Joy,0,Orange,8,Medium,1,Safe,0,35-44,2,High,0,Medium,1,,$19.99,Apply Now,Beach
+sample_0366.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,None,Learn More,Beach
+sample_0367.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,Low,2,Safe,0,18-24,0,High,0,High,0,,25% off,Subscribe,Beach
+sample_0368.jpg,,Travel,4,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,25-34,1,High,0,High,0,,None,Shop Now,Beach
+sample_0369.jpg,,Travel,4,Positive,0,Excitement,3,Green,3,High,0,Safe,0,35-44,2,Low,2,Low,2,,$899,Sign Up,Beach
+sample_0370.jpg,,Travel,4,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,25-34,1,High,0,High,0,,$19.99,Sign Up,Beach
+sample_0371.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,$99,Apply Now,Beach
+sample_0372.jpg,,Travel,4,Positive,0,Excitement,3,White,4,High,0,Safe,0,25-34,1,Low,2,High,0,,$10 off,Learn More,Beach
+sample_0373.jpg,,Travel,4,Neutral,2,Excitement,3,Black,1,Medium,1,Questionable,1,35-44,2,Medium,1,High,0,,$99,Try Now,Beach
+sample_0374.jpg,,Travel,4,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,35-44,2,High,0,High,0,,25% off,None,Beach
+sample_0375.jpg,,Travel,4,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,55-64,4,Low,2,Medium,1,,$99,None,Beach
+sample_0376.jpg,,Travel,4,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,55-64,4,High,0,Low,2,,$99,Buy Now,Mountain
+sample_0377.jpg,,Travel,4,Positive,0,Joy,0,Yellow,6,Medium,1,Safe,0,35-44,2,High,0,High,0,,$10 off,Order Now,Mountain
+sample_0378.jpg,,Travel,4,Positive,0,Joy,0,Brown,7,High,0,Safe,0,45-54,3,High,0,High,0,,$49.99,Sign Up,Mountain
+sample_0379.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,30% off,Sign Up,Mountain
+sample_0380.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,30% off,Subscribe,Mountain
+sample_0381.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,10% off,Book Now,Mountain
+sample_0382.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,Medium,1,Safe,0,55-64,4,High,0,Low,2,,$199,Learn More,Mountain
+sample_0383.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,25% off,Learn More,Mountain
+sample_0384.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,Low,2,Safe,0,35-44,2,High,0,High,0,,30% off,Get Started,Mountain
+sample_0385.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,55-64,4,High,0,Medium,1,,$99,Shop Now,Mountain
+sample_0386.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,35-44,2,High,0,Medium,1,,$9.99,Order Now,Mountain
+sample_0387.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,25-34,1,High,0,Medium,1,,None,Learn More,Mountain
+sample_0388.jpg,,Travel,4,Neutral,2,Excitement,3,Purple,9,Medium,1,Questionable,1,25-34,1,Low,2,Medium,1,,None,Apply Now,Mountain
+sample_0389.jpg,,Travel,4,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Medium,1,Low,2,,$9.99,Sign Up,Mountain
+sample_0390.jpg,,Travel,4,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,35-44,2,High,0,Medium,1,,50% off,Learn More,Mountain
+sample_0391.jpg,,Travel,4,Positive,0,Joy,0,Green,3,High,0,Safe,0,35-44,2,Medium,1,High,0,,$49.99,Buy Now,Hotel
+sample_0392.jpg,,Travel,4,Positive,0,Joy,0,Orange,8,High,0,Safe,0,45-54,3,High,0,Low,2,,10% off,Sign Up,Hotel
+sample_0393.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,Medium,1,Safe,0,35-44,2,High,0,Medium,1,,None,Buy Now,Hotel
+sample_0394.jpg,,Travel,4,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,55-64,4,Low,2,Low,2,,$49.99,Subscribe,Hotel
+sample_0395.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,High,0,Safe,0,45-54,3,High,0,High,0,,50% off,Shop Now,Hotel
+sample_0396.jpg,,Travel,4,Positive,0,Excitement,3,Black,1,High,0,Safe,0,55-64,4,High,0,High,0,,20% off,Shop Now,Hotel
+sample_0397.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,Low,2,Safe,0,25-34,1,High,0,High,0,,30% off,Apply Now,Hotel
+sample_0398.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,25-34,1,High,0,High,0,,15% off,Get Started,Hotel
+sample_0399.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,35-44,2,High,0,High,0,,50% off,Get Started,Hotel
+sample_0400.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,35-44,2,High,0,High,0,,$10 off,Learn More,Hotel
+sample_0401.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,50% off,Order Now,Hotel
+sample_0402.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,High,0,Questionable,1,35-44,2,High,0,Medium,1,,$14.99,Subscribe,Hotel
+sample_0403.jpg,,Travel,4,Neutral,2,Excitement,3,Blue,2,High,0,Questionable,1,45-54,3,Low,2,Medium,1,,None,Book Now,Hotel
+sample_0404.jpg,,Travel,4,Negative,1,Fear,4,Purple,9,High,0,Questionable,1,55-64,4,Medium,1,Medium,1,,25% off,None,Hotel
+sample_0405.jpg,,Travel,4,Negative,1,Fear,4,Orange,8,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,None,None,Hotel
+sample_0406.jpg,,Travel,4,Positive,0,Joy,0,Brown,7,High,0,Safe,0,35-44,2,Medium,1,Medium,1,,$29.99,Buy Now,Forest
+sample_0407.jpg,,Travel,4,Positive,0,Joy,0,Green,3,Medium,1,Unsafe,2,55-64,4,High,0,High,0,,$199,Buy Now,Forest
+sample_0408.jpg,,Travel,4,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,Medium,1,High,0,,$5 off,Book Now,Forest
+sample_0409.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,Medium,1,Safe,0,25-34,1,High,0,High,0,,None,Order Now,Forest
+sample_0410.jpg,,Travel,4,Positive,0,Joy,0,Green,3,Low,2,Safe,0,35-44,2,High,0,High,0,,None,Book Now,Forest
+sample_0411.jpg,,Travel,4,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,45-54,3,High,0,High,0,,30% off,Shop Now,Forest
+sample_0412.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,25% off,Subscribe,Forest
+sample_0413.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,None,Subscribe,Forest
+sample_0414.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,45-54,3,High,0,High,0,,$9.99,Try Now,Forest
+sample_0415.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,35-44,2,Low,2,Low,2,,$899,Learn More,Forest
+sample_0416.jpg,,Travel,4,Positive,0,Excitement,3,Purple,9,Low,2,Safe,0,35-44,2,High,0,High,0,,$19.99,Order Now,Forest
+sample_0417.jpg,,Travel,4,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,25-34,1,High,0,High,0,,None,Try Now,Forest
+sample_0418.jpg,,Travel,4,Neutral,2,Excitement,3,Blue,2,High,0,Safe,0,35-44,2,Medium,1,Medium,1,,$29.99,Sign Up,Forest
+sample_0419.jpg,,Travel,4,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$499,None,Forest
+sample_0420.jpg,,Travel,4,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,35-44,2,High,0,High,0,,$29.99,Shop Now,Forest
+sample_0421.jpg,,Travel,4,Positive,0,Joy,0,White,4,Medium,1,Safe,0,25-34,1,Medium,1,Low,2,,15% off,Subscribe,Castle
+sample_0422.jpg,,Travel,4,Positive,0,Joy,0,Yellow,6,Medium,1,Safe,0,25-34,1,High,0,High,0,,None,Order Now,Castle
+sample_0423.jpg,,Travel,4,Positive,0,Joy,0,Green,3,High,0,Safe,0,45-54,3,High,0,Medium,1,,$19.99,Get Started,Castle
+sample_0424.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,Medium,1,Safe,0,25-34,1,High,0,High,0,,$14.99,Get Started,Castle
+sample_0425.jpg,,Travel,4,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,Medium,1,,30% off,Buy Now,Castle
+sample_0426.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,$299,Learn More,Castle
+sample_0427.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,55-64,4,Low,2,Low,2,,$29.99,Apply Now,Castle
+sample_0428.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,35-44,2,High,0,Medium,1,,10% off,Sign Up,Castle
+sample_0429.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,Medium,1,Low,2,,$14.99,Book Now,Castle
+sample_0430.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,Medium,1,Safe,0,35-44,2,High,0,High,0,,$99,Order Now,Castle
+sample_0431.jpg,,Travel,4,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,10% off,Buy Now,Castle
+sample_0432.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,25-34,1,High,0,Medium,1,,$14.99,Subscribe,Castle
+sample_0433.jpg,,Travel,4,Neutral,2,Excitement,3,Purple,9,High,0,Questionable,1,45-54,3,High,0,High,0,,$19.99,Book Now,Castle
+sample_0434.jpg,,Travel,4,Negative,1,Fear,4,Black,1,High,0,Questionable,1,45-54,3,Low,2,Medium,1,,$199,None,Castle
+sample_0435.jpg,,Travel,4,Negative,1,Fear,4,Black,1,Low,2,Unsafe,2,35-44,2,Low,2,Low,2,,10% off,Order Now,Castle
+sample_0436.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,30% off,Apply Now,Island
+sample_0437.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,Low,2,Safe,0,45-54,3,High,0,High,0,,None,Buy Now,Island
+sample_0438.jpg,,Travel,4,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,35-44,2,Medium,1,Medium,1,,$899,Try Now,Island
+sample_0439.jpg,,Travel,4,Positive,0,Joy,0,Orange,8,High,0,Safe,0,45-54,3,High,0,Medium,1,,None,Learn More,Island
+sample_0440.jpg,,Travel,4,Positive,0,Joy,0,Blue,2,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,25% off,Sign Up,Island
+sample_0441.jpg,,Travel,4,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,45-54,3,High,0,High,0,,$5 off,Book Now,Island
+sample_0442.jpg,,Travel,4,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$49.99,Get Started,Island
+sample_0443.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,35-44,2,High,0,High,0,,None,Shop Now,Island
+sample_0444.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,35-44,2,High,0,High,0,,$199,Buy Now,Island
+sample_0445.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,45-54,3,High,0,High,0,,$899,Try Now,Island
+sample_0446.jpg,,Travel,4,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,25-34,1,High,0,High,0,,$899,Book Now,Island
+sample_0447.jpg,,Travel,4,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,25-34,1,High,0,High,0,,None,Sign Up,Island
+sample_0448.jpg,,Travel,4,Neutral,2,Excitement,3,Orange,8,Low,2,Questionable,1,35-44,2,Medium,1,High,0,,$899,Get Started,Island
+sample_0449.jpg,,Travel,4,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,$19.99,None,Island
+sample_0450.jpg,,Travel,4,Negative,1,Fear,4,Brown,7,High,0,Unsafe,2,65+,5,Low,2,Low,2,,30% off,None,Island
+sample_0451.jpg,,Finance,5,Negative,1,Anger,1,Orange,8,Low,2,Unsafe,2,55-64,4,Medium,1,Medium,1,,30% off,None,Coins
+sample_0452.jpg,,Finance,5,Negative,1,Anger,1,Blue,2,High,0,Unsafe,2,45-54,3,Medium,1,Medium,1,,$299,None,Coins
+sample_0453.jpg,,Finance,5,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,35-44,2,High,0,High,0,,$19.99,Get Started,Coins
+sample_0454.jpg,,Finance,5,Positive,0,Trust,2,Grey,5,Medium,1,Safe,0,18-24,0,High,0,High,0,,$499,Get Started,Coins
+sample_0455.jpg,,Finance,5,Neutral,2,Trust,2,Grey,5,Medium,1,Unsafe,2,35-44,2,High,0,High,0,,$49.99,Get Started,Coins
+sample_0456.jpg,,Finance,5,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,55-64,4,Low,2,Medium,1,,None,Get Started,Coins
+sample_0457.jpg,,Finance,5,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,45-54,3,High,0,High,0,,50% off,Apply Now,Coins
+sample_0458.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,45-54,3,Medium,1,Medium,1,,None,None,Coins
+sample_0459.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Medium,1,,$99,None,Coins
+sample_0460.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,55-64,4,Low,2,Low,2,,50% off,Subscribe,Coins
+sample_0461.jpg,,Finance,5,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,$299,None,Coins
+sample_0462.jpg,,Finance,5,Negative,1,Fear,4,Black,1,Medium,1,Questionable,1,35-44,2,High,0,High,0,,$899,None,Coins
+sample_0463.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,65+,5,Low,2,Low,2,,20% off,None,Coins
+sample_0464.jpg,,Finance,5,Negative,1,Fear,4,Black,1,Low,2,Unsafe,2,35-44,2,Low,2,Medium,1,,30% off,None,Coins
+sample_0465.jpg,,Finance,5,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,$99,None,Coins
+sample_0466.jpg,,Finance,5,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,15% off,None,Wallet
+sample_0467.jpg,,Finance,5,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Medium,1,,$9.99,None,Wallet
+sample_0468.jpg,,Finance,5,Positive,0,Trust,2,White,4,Medium,1,Safe,0,55-64,4,High,0,High,0,,$29.99,Subscribe,Wallet
+sample_0469.jpg,,Finance,5,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,35-44,2,High,0,High,0,,$49.99,Sign Up,Wallet
+sample_0470.jpg,,Finance,5,Neutral,2,Trust,2,Grey,5,High,0,Questionable,1,18-24,0,Low,2,Medium,1,,$10 off,Sign Up,Wallet
+sample_0471.jpg,,Finance,5,Neutral,2,Trust,2,White,4,Low,2,Safe,0,35-44,2,Medium,1,Low,2,,15% off,Apply Now,Wallet
+sample_0472.jpg,,Finance,5,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,45-54,3,High,0,High,0,,10% off,Apply Now,Wallet
+sample_0473.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,35-44,2,High,0,High,0,,$299,Get Started,Wallet
+sample_0474.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,High,0,Safe,0,45-54,3,Medium,1,High,0,,$299,Buy Now,Wallet
+sample_0475.jpg,,Finance,5,Negative,1,Fear,4,Black,1,Medium,1,Unsafe,2,25-34,1,Medium,1,Medium,1,,$14.99,None,Wallet
+sample_0476.jpg,,Finance,5,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,None,Order Now,Wallet
+sample_0477.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,55-64,4,High,0,Medium,1,,$9.99,Apply Now,Wallet
+sample_0478.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,Low,2,Safe,0,35-44,2,Low,2,Low,2,,$199,Apply Now,Wallet
+sample_0479.jpg,,Finance,5,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,45-54,3,Medium,1,Low,2,,None,None,Wallet
+sample_0480.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,65+,5,Low,2,Medium,1,,$299,None,Wallet
+sample_0481.jpg,,Finance,5,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,55-64,4,Low,2,Low,2,,$99,Shop Now,Chart
+sample_0482.jpg,,Finance,5,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,55-64,4,Low,2,Low,2,,10% off,None,Chart
+sample_0483.jpg,,Finance,5,Positive,0,Trust,2,Blue,2,Low,2,Safe,0,25-34,1,High,0,High,0,,$49.99,Subscribe,Chart
+sample_0484.jpg,,Finance,5,Positive,0,Trust,2,Grey,5,Medium,1,Safe,0,35-44,2,High,0,High,0,,50% off,Buy Now,Chart
+sample_0485.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,$899,Try Now,Chart
+sample_0486.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,55-64,4,Low,2,Low,2,,20% off,Apply Now,Chart
+sample_0487.jpg,,Finance,5,Neutral,2,Trust,2,Brown,7,Low,2,Questionable,1,35-44,2,High,0,High,0,,15% off,None,Chart
+sample_0488.jpg,,Finance,5,Neutral,2,Trust,2,Brown,7,Low,2,Questionable,1,25-34,1,Medium,1,Low,2,,$299,Order Now,Chart
+sample_0489.jpg,,Finance,5,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,None,None,Chart
+sample_0490.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,65+,5,Medium,1,High,0,,$10 off,None,Chart
+sample_0491.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,None,None,Chart
+sample_0492.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,45-54,3,Low,2,High,0,,$499,None,Chart
+sample_0493.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,Medium,1,Unsafe,2,45-54,3,Low,2,Low,2,,20% off,Sign Up,Chart
+sample_0494.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,$10 off,Subscribe,Chart
+sample_0495.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,High,0,,$29.99,Get Started,Chart
+sample_0496.jpg,,Finance,5,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,35-44,2,Low,2,High,0,,20% off,None,Bank
+sample_0497.jpg,,Finance,5,Negative,1,Anger,1,Red,0,Medium,1,Unsafe,2,45-54,3,Low,2,Low,2,,$49.99,None,Bank
+sample_0498.jpg,,Finance,5,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,55-64,4,High,0,High,0,,10% off,Try Now,Bank
+sample_0499.jpg,,Finance,5,Positive,0,Trust,2,Green,3,Medium,1,Safe,0,45-54,3,High,0,High,0,,$9.99,Shop Now,Bank
+sample_0500.jpg,,Finance,5,Neutral,2,Trust,2,White,4,High,0,Safe,0,25-34,1,Low,2,Low,2,,$99,Order Now,Bank
+sample_0501.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,45-54,3,Medium,1,Medium,1,,$499,Buy Now,Bank
+sample_0502.jpg,,Finance,5,Neutral,2,Trust,2,White,4,Medium,1,Safe,0,55-64,4,High,0,Medium,1,,50% off,Buy Now,Bank
+sample_0503.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,Medium,1,High,0,,$5 off,Buy Now,Bank
+sample_0504.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Medium,1,Low,2,,$9.99,None,Bank
+sample_0505.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Medium,1,Medium,1,,15% off,None,Bank
+sample_0506.jpg,,Finance,5,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,65+,5,High,0,High,0,,20% off,None,Bank
+sample_0507.jpg,,Finance,5,Negative,1,Fear,4,Grey,5,High,0,Questionable,1,35-44,2,High,0,High,0,,20% off,None,Bank
+sample_0508.jpg,,Finance,5,Negative,1,Fear,4,Purple,9,Low,2,Unsafe,2,65+,5,Low,2,High,0,,20% off,None,Bank
+sample_0509.jpg,,Finance,5,Negative,1,Fear,4,Brown,7,High,0,Unsafe,2,45-54,3,High,0,High,0,,$19.99,None,Bank
+sample_0510.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,20% off,None,Bank
+sample_0511.jpg,,Finance,5,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,45-54,3,High,0,High,0,,None,Apply Now,Safe
+sample_0512.jpg,,Finance,5,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,55-64,4,High,0,Medium,1,,20% off,None,Safe
+sample_0513.jpg,,Finance,5,Positive,0,Trust,2,White,4,Medium,1,Safe,0,45-54,3,Low,2,Medium,1,,10% off,Get Started,Safe
+sample_0514.jpg,,Finance,5,Positive,0,Trust,2,Green,3,Medium,1,Safe,0,35-44,2,Medium,1,Medium,1,,$9.99,Get Started,Safe
+sample_0515.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,35-44,2,High,0,Medium,1,,$899,Apply Now,Safe
+sample_0516.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,35-44,2,High,0,High,0,,30% off,Shop Now,Safe
+sample_0517.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,35-44,2,Medium,1,Medium,1,,None,Shop Now,Safe
+sample_0518.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,45-54,3,Low,2,Low,2,,$10 off,Sign Up,Safe
+sample_0519.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$9.99,None,Safe
+sample_0520.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,55-64,4,Low,2,Medium,1,,None,Learn More,Safe
+sample_0521.jpg,,Finance,5,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,65+,5,Medium,1,High,0,,$99,Get Started,Safe
+sample_0522.jpg,,Finance,5,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,55-64,4,Low,2,Low,2,,50% off,Order Now,Safe
+sample_0523.jpg,,Finance,5,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,35-44,2,Low,2,Low,2,,None,None,Safe
+sample_0524.jpg,,Finance,5,Negative,1,Fear,4,Blue,2,Medium,1,Unsafe,2,55-64,4,Low,2,Low,2,,50% off,None,Safe
+sample_0525.jpg,,Finance,5,Negative,1,Fear,4,Black,1,Low,2,Unsafe,2,45-54,3,Medium,1,High,0,,30% off,None,Safe
+sample_0526.jpg,,Finance,5,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,55-64,4,Low,2,Medium,1,,None,None,Dollar
+sample_0527.jpg,,Finance,5,Negative,1,Anger,1,Blue,2,High,0,Unsafe,2,65+,5,Medium,1,High,0,,$9.99,None,Dollar
+sample_0528.jpg,,Finance,5,Positive,0,Trust,2,White,4,Medium,1,Safe,0,35-44,2,High,0,High,0,,$199,Order Now,Dollar
+sample_0529.jpg,,Finance,5,Positive,0,Trust,2,Blue,2,Low,2,Safe,0,55-64,4,High,0,Low,2,,30% off,Sign Up,Dollar
+sample_0530.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Low,2,Safe,0,35-44,2,High,0,High,0,,10% off,None,Dollar
+sample_0531.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,55-64,4,Low,2,Medium,1,,$99,Try Now,Dollar
+sample_0532.jpg,,Finance,5,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,35-44,2,High,0,Low,2,,$10 off,Sign Up,Dollar
+sample_0533.jpg,,Finance,5,Neutral,2,Trust,2,White,4,Medium,1,Questionable,1,45-54,3,High,0,High,0,,50% off,None,Dollar
+sample_0534.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,55-64,4,Low,2,High,0,,$10 off,Sign Up,Dollar
+sample_0535.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,High,0,High,0,,None,None,Dollar
+sample_0536.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,50% off,Order Now,Dollar
+sample_0537.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,$9.99,None,Dollar
+sample_0538.jpg,,Finance,5,Negative,1,Fear,4,Grey,5,Medium,1,Unsafe,2,55-64,4,Low,2,Low,2,,10% off,None,Dollar
+sample_0539.jpg,,Finance,5,Negative,1,Fear,4,Purple,9,Low,2,Questionable,1,65+,5,Low,2,Low,2,,$29.99,Book Now,Dollar
+sample_0540.jpg,,Finance,5,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Medium,1,Low,2,,$19.99,Try Now,Dollar
+sample_0541.jpg,,Home,6,Positive,0,Joy,0,Green,3,Medium,1,Safe,0,45-54,3,High,0,High,0,,None,Learn More,Sofa
+sample_0542.jpg,,Home,6,Positive,0,Joy,0,Green,3,High,0,Safe,0,35-44,2,Low,2,Medium,1,,$9.99,Book Now,Sofa
+sample_0543.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,25-34,1,High,0,High,0,,$10 off,Subscribe,Sofa
+sample_0544.jpg,,Home,6,Positive,0,Joy,0,White,4,Medium,1,Safe,0,25-34,1,High,0,High,0,,50% off,Order Now,Sofa
+sample_0545.jpg,,Home,6,Positive,0,Trust,2,Grey,5,Medium,1,Safe,0,35-44,2,High,0,High,0,,$99,Shop Now,Sofa
+sample_0546.jpg,,Home,6,Positive,0,Trust,2,Green,3,Medium,1,Safe,0,35-44,2,High,0,High,0,,None,Shop Now,Sofa
+sample_0547.jpg,,Home,6,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,55-64,4,High,0,Medium,1,,50% off,Try Now,Sofa
+sample_0548.jpg,,Home,6,Positive,0,Trust,2,Green,3,Low,2,Safe,0,35-44,2,High,0,Medium,1,,10% off,Apply Now,Sofa
+sample_0549.jpg,,Home,6,Positive,0,Trust,2,Grey,5,High,0,Safe,0,45-54,3,High,0,High,0,,$9.99,Book Now,Sofa
+sample_0550.jpg,,Home,6,Positive,0,Trust,2,White,4,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,$19.99,Shop Now,Sofa
+sample_0551.jpg,,Home,6,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,35-44,2,High,0,Medium,1,,$14.99,Subscribe,Sofa
+sample_0552.jpg,,Home,6,Neutral,2,Trust,2,Grey,5,Low,2,Unsafe,2,25-34,1,High,0,High,0,,$899,Buy Now,Sofa
+sample_0553.jpg,,Home,6,Neutral,2,Trust,2,White,4,Medium,1,Questionable,1,45-54,3,Medium,1,Low,2,,15% off,Buy Now,Sofa
+sample_0554.jpg,,Home,6,Neutral,2,Trust,2,White,4,Medium,1,Safe,0,45-54,3,Medium,1,Medium,1,,20% off,Sign Up,Sofa
+sample_0555.jpg,,Home,6,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,55-64,4,Medium,1,Medium,1,,$499,None,Sofa
+sample_0556.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Questionable,1,25-34,1,High,0,High,0,,$899,Try Now,Lamp
+sample_0557.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,35-44,2,Medium,1,Medium,1,,$29.99,Sign Up,Lamp
+sample_0558.jpg,,Home,6,Positive,0,Joy,0,Green,3,Medium,1,Safe,0,35-44,2,High,0,Low,2,,$49.99,Buy Now,Lamp
+sample_0559.jpg,,Home,6,Positive,0,Joy,0,White,4,Medium,1,Questionable,1,55-64,4,Low,2,Low,2,,$499,Shop Now,Lamp
+sample_0560.jpg,,Home,6,Positive,0,Trust,2,Green,3,Low,2,Safe,0,35-44,2,High,0,High,0,,$19.99,Get Started,Lamp
+sample_0561.jpg,,Home,6,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,35-44,2,High,0,High,0,,25% off,Get Started,Lamp
+sample_0562.jpg,,Home,6,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,55-64,4,Low,2,Low,2,,$19.99,Get Started,Lamp
+sample_0563.jpg,,Home,6,Positive,0,Trust,2,White,4,Medium,1,Safe,0,55-64,4,High,0,Low,2,,15% off,Subscribe,Lamp
+sample_0564.jpg,,Home,6,Positive,0,Trust,2,Green,3,Medium,1,Safe,0,35-44,2,High,0,Low,2,,$14.99,Get Started,Lamp
+sample_0565.jpg,,Home,6,Positive,0,Trust,2,White,4,Low,2,Safe,0,45-54,3,Medium,1,High,0,,$99,Subscribe,Lamp
+sample_0566.jpg,,Home,6,Neutral,2,Trust,2,Green,3,Low,2,Questionable,1,25-34,1,High,0,High,0,,10% off,Get Started,Lamp
+sample_0567.jpg,,Home,6,Neutral,2,Trust,2,White,4,Low,2,Safe,0,35-44,2,Medium,1,Medium,1,,50% off,Book Now,Lamp
+sample_0568.jpg,,Home,6,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,35-44,2,High,0,High,0,,$19.99,Order Now,Lamp
+sample_0569.jpg,,Home,6,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,45-54,3,High,0,High,0,,None,None,Lamp
+sample_0570.jpg,,Home,6,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,35-44,2,High,0,High,0,,None,None,Lamp
+sample_0571.jpg,,Home,6,Positive,0,Joy,0,Green,3,High,0,Safe,0,45-54,3,High,0,High,0,,$10 off,Book Now,Clock
+sample_0572.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,$499,Book Now,Clock
+sample_0573.jpg,,Home,6,Positive,0,Joy,0,Blue,2,Medium,1,Safe,0,35-44,2,High,0,High,0,,$10 off,Apply Now,Clock
+sample_0574.jpg,,Home,6,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,25-34,1,High,0,High,0,,25% off,Apply Now,Clock
+sample_0575.jpg,,Home,6,Positive,0,Trust,2,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$299,Subscribe,Clock
+sample_0576.jpg,,Home,6,Positive,0,Trust,2,White,4,Low,2,Safe,0,55-64,4,High,0,High,0,,$5 off,Learn More,Clock
+sample_0577.jpg,,Home,6,Positive,0,Trust,2,White,4,Medium,1,Safe,0,45-54,3,High,0,Medium,1,,10% off,Subscribe,Clock
+sample_0578.jpg,,Home,6,Positive,0,Trust,2,White,4,Low,2,Safe,0,35-44,2,High,0,Medium,1,,$9.99,Order Now,Clock
+sample_0579.jpg,,Home,6,Positive,0,Trust,2,Blue,2,Low,2,Safe,0,55-64,4,High,0,Medium,1,,20% off,Order Now,Clock
+sample_0580.jpg,,Home,6,Positive,0,Trust,2,White,4,Medium,1,Safe,0,45-54,3,Low,2,Low,2,,50% off,Apply Now,Clock
+sample_0581.jpg,,Home,6,Neutral,2,Trust,2,White,4,High,0,Questionable,1,45-54,3,Low,2,Medium,1,,$19.99,Try Now,Clock
+sample_0582.jpg,,Home,6,Neutral,2,Trust,2,Green,3,Medium,1,Safe,0,35-44,2,High,0,High,0,,None,Get Started,Clock
+sample_0583.jpg,,Home,6,Neutral,2,Trust,2,White,4,Medium,1,Questionable,1,45-54,3,High,0,High,0,,$99,Order Now,Clock
+sample_0584.jpg,,Home,6,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,35-44,2,High,0,High,0,,None,Shop Now,Clock
+sample_0585.jpg,,Home,6,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,45-54,3,Medium,1,High,0,,None,Get Started,Clock
+sample_0586.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,55-64,4,High,0,Medium,1,,$29.99,Get Started,Bed
+sample_0587.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,45-54,3,High,0,High,0,,None,Shop Now,Bed
+sample_0588.jpg,,Home,6,Positive,0,Joy,0,White,4,Low,2,Safe,0,55-64,4,High,0,Medium,1,,25% off,Buy Now,Bed
+sample_0589.jpg,,Home,6,Positive,0,Joy,0,White,4,Medium,1,Safe,0,45-54,3,High,0,Medium,1,,$99,Get Started,Bed
+sample_0590.jpg,,Home,6,Positive,0,Trust,2,Blue,2,Medium,1,Safe,0,45-54,3,High,0,Medium,1,,15% off,Apply Now,Bed
+sample_0591.jpg,,Home,6,Positive,0,Trust,2,Grey,5,Medium,1,Questionable,1,25-34,1,Low,2,Low,2,,None,Subscribe,Bed
+sample_0592.jpg,,Home,6,Positive,0,Trust,2,Green,3,Medium,1,Safe,0,35-44,2,High,0,Medium,1,,$10 off,Order Now,Bed
+sample_0593.jpg,,Home,6,Positive,0,Trust,2,White,4,Low,2,Unsafe,2,55-64,4,High,0,Medium,1,,$299,Learn More,Bed
+sample_0594.jpg,,Home,6,Positive,0,Trust,2,Green,3,Low,2,Safe,0,35-44,2,Medium,1,Low,2,,$9.99,Get Started,Bed
+sample_0595.jpg,,Home,6,Positive,0,Trust,2,Grey,5,Medium,1,Safe,0,35-44,2,High,0,High,0,,None,Learn More,Bed
+sample_0596.jpg,,Home,6,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,35-44,2,High,0,Low,2,,$10 off,Get Started,Bed
+sample_0597.jpg,,Home,6,Neutral,2,Trust,2,White,4,Medium,1,Questionable,1,35-44,2,High,0,Medium,1,,$10 off,Apply Now,Bed
+sample_0598.jpg,,Home,6,Neutral,2,Trust,2,Grey,5,Medium,1,Unsafe,2,35-44,2,Low,2,High,0,,$14.99,None,Bed
+sample_0599.jpg,,Home,6,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,45-54,3,Low,2,Low,2,,$29.99,Sign Up,Bed
+sample_0600.jpg,,Home,6,Negative,1,Fear,4,White,4,High,0,Unsafe,2,45-54,3,Low,2,Low,2,,None,None,Bed
+sample_0601.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,55-64,4,High,0,High,0,,25% off,Subscribe,Table
+sample_0602.jpg,,Home,6,Positive,0,Joy,0,Yellow,6,Medium,1,Safe,0,55-64,4,High,0,Medium,1,,$9.99,Learn More,Table
+sample_0603.jpg,,Home,6,Positive,0,Joy,0,White,4,Medium,1,Safe,0,35-44,2,High,0,High,0,,$49.99,Book Now,Table
+sample_0604.jpg,,Home,6,Positive,0,Joy,0,Yellow,6,Low,2,Safe,0,45-54,3,Medium,1,Medium,1,,None,Apply Now,Table
+sample_0605.jpg,,Home,6,Positive,0,Trust,2,White,4,High,0,Safe,0,45-54,3,High,0,High,0,,$499,Learn More,Table
+sample_0606.jpg,,Home,6,Positive,0,Trust,2,White,4,High,0,Safe,0,45-54,3,High,0,Low,2,,10% off,Sign Up,Table
+sample_0607.jpg,,Home,6,Positive,0,Trust,2,White,4,High,0,Safe,0,35-44,2,High,0,High,0,,$499,Shop Now,Table
+sample_0608.jpg,,Home,6,Positive,0,Trust,2,Grey,5,High,0,Safe,0,55-64,4,High,0,Low,2,,$29.99,Get Started,Table
+sample_0609.jpg,,Home,6,Positive,0,Trust,2,White,4,Medium,1,Safe,0,45-54,3,High,0,Low,2,,$49.99,Get Started,Table
+sample_0610.jpg,,Home,6,Positive,0,Trust,2,Black,1,Medium,1,Safe,0,35-44,2,High,0,High,0,,30% off,Book Now,Table
+sample_0611.jpg,,Home,6,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,25-34,1,High,0,High,0,,25% off,Try Now,Table
+sample_0612.jpg,,Home,6,Neutral,2,Trust,2,Grey,5,Low,2,Questionable,1,45-54,3,Medium,1,Low,2,,None,Book Now,Table
+sample_0613.jpg,,Home,6,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,35-44,2,Low,2,Medium,1,,$14.99,Try Now,Table
+sample_0614.jpg,,Home,6,Neutral,2,Trust,2,White,4,Medium,1,Questionable,1,55-64,4,High,0,High,0,,50% off,Sign Up,Table
+sample_0615.jpg,,Home,6,Negative,1,Fear,4,Brown,7,Medium,1,Unsafe,2,35-44,2,Low,2,Medium,1,,50% off,None,Table
+sample_0616.jpg,,Home,6,Positive,0,Joy,0,White,4,Medium,1,Safe,0,35-44,2,High,0,High,0,,$5 off,Sign Up,Chair
+sample_0617.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,35-44,2,High,0,High,0,,$49.99,Book Now,Chair
+sample_0618.jpg,,Home,6,Positive,0,Joy,0,Green,3,High,0,Safe,0,35-44,2,High,0,Medium,1,,$499,Apply Now,Chair
+sample_0619.jpg,,Home,6,Positive,0,Joy,0,White,4,High,0,Safe,0,35-44,2,High,0,High,0,,None,Book Now,Chair
+sample_0620.jpg,,Home,6,Positive,0,Trust,2,White,4,Medium,1,Questionable,1,55-64,4,High,0,High,0,,$9.99,Buy Now,Chair
+sample_0621.jpg,,Home,6,Positive,0,Trust,2,Green,3,Low,2,Safe,0,45-54,3,High,0,High,0,,10% off,Learn More,Chair
+sample_0622.jpg,,Home,6,Positive,0,Trust,2,Grey,5,Low,2,Safe,0,45-54,3,High,0,High,0,,None,Book Now,Chair
+sample_0623.jpg,,Home,6,Positive,0,Trust,2,Blue,2,Low,2,Questionable,1,35-44,2,High,0,Medium,1,,15% off,Try Now,Chair
+sample_0624.jpg,,Home,6,Positive,0,Trust,2,White,4,Medium,1,Unsafe,2,35-44,2,High,0,High,0,,$10 off,Buy Now,Chair
+sample_0625.jpg,,Home,6,Positive,0,Trust,2,White,4,High,0,Safe,0,35-44,2,High,0,High,0,,$14.99,Get Started,Chair
+sample_0626.jpg,,Home,6,Neutral,2,Trust,2,Green,3,Medium,1,Questionable,1,45-54,3,High,0,Medium,1,,$99,Shop Now,Chair
+sample_0627.jpg,,Home,6,Neutral,2,Trust,2,Grey,5,High,0,Unsafe,2,55-64,4,Medium,1,Medium,1,,$299,None,Chair
+sample_0628.jpg,,Home,6,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,25-34,1,Medium,1,Medium,1,,15% off,Shop Now,Chair
+sample_0629.jpg,,Home,6,Neutral,2,Trust,2,Green,3,Low,2,Questionable,1,25-34,1,Medium,1,Medium,1,,None,Shop Now,Chair
+sample_0630.jpg,,Home,6,Negative,1,Fear,4,Grey,5,High,0,Questionable,1,35-44,2,Medium,1,Medium,1,,$9.99,Apply Now,Chair
+sample_0631.jpg,,Gaming,7,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,25-34,1,High,0,High,0,,None,Apply Now,Controller
+sample_0632.jpg,,Gaming,7,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,18-24,0,High,0,High,0,,$49.99,Shop Now,Controller
+sample_0633.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,25-34,1,Low,2,Medium,1,,$9.99,None,Controller
+sample_0634.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,15% off,None,Controller
+sample_0635.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,45-54,3,Medium,1,Low,2,,$19.99,Book Now,Controller
+sample_0636.jpg,,Gaming,7,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$299,None,Controller
+sample_0637.jpg,,Gaming,7,Neutral,2,Anger,1,Red,0,High,0,Questionable,1,18-24,0,High,0,Medium,1,,$19.99,Subscribe,Controller
+sample_0638.jpg,,Gaming,7,Neutral,2,Anger,1,Purple,9,High,0,Questionable,1,18-24,0,High,0,High,0,,25% off,Apply Now,Controller
+sample_0639.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,Medium,1,Safe,0,18-24,0,High,0,High,0,,$99,Shop Now,Controller
+sample_0640.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$499,Get Started,Controller
+sample_0641.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$99,Apply Now,Controller
+sample_0642.jpg,,Gaming,7,Positive,0,Excitement,3,Red,0,High,0,Safe,0,18-24,0,High,0,High,0,,$19.99,Apply Now,Controller
+sample_0643.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$5 off,Order Now,Controller
+sample_0644.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,Low,2,Safe,0,35-44,2,Medium,1,Medium,1,,$5 off,Get Started,Controller
+sample_0645.jpg,,Gaming,7,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$299,Get Started,Controller
+sample_0646.jpg,,Gaming,7,Positive,0,Joy,0,Yellow,6,Medium,1,Safe,0,18-24,0,High,0,High,0,,$10 off,Get Started,Console
+sample_0647.jpg,,Gaming,7,Negative,1,Anger,1,Black,1,High,0,Questionable,1,45-54,3,Low,2,Medium,1,,None,None,Console
+sample_0648.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,None,None,Console
+sample_0649.jpg,,Gaming,7,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,$99,None,Console
+sample_0650.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,None,Order Now,Console
+sample_0651.jpg,,Gaming,7,Negative,1,Anger,1,Purple,9,High,0,Unsafe,2,18-24,0,High,0,High,0,,$199,None,Console
+sample_0652.jpg,,Gaming,7,Neutral,2,Anger,1,Orange,8,High,0,Questionable,1,25-34,1,Medium,1,Medium,1,,None,Order Now,Console
+sample_0653.jpg,,Gaming,7,Neutral,2,Anger,1,Red,0,Medium,1,Unsafe,2,18-24,0,High,0,High,0,,None,Book Now,Console
+sample_0654.jpg,,Gaming,7,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,$899,Get Started,Console
+sample_0655.jpg,,Gaming,7,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,None,Learn More,Console
+sample_0656.jpg,,Gaming,7,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,$899,Buy Now,Console
+sample_0657.jpg,,Gaming,7,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,15% off,Book Now,Console
+sample_0658.jpg,,Gaming,7,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,15% off,Sign Up,Console
+sample_0659.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,Medium,1,,25% off,Try Now,Console
+sample_0660.jpg,,Gaming,7,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,25-34,1,Medium,1,High,0,,$29.99,Order Now,Console
+sample_0661.jpg,,Gaming,7,Positive,0,Joy,0,Brown,7,High,0,Safe,0,18-24,0,High,0,High,0,,$19.99,Get Started,Dice
+sample_0662.jpg,,Gaming,7,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,18-24,0,High,0,High,0,,None,None,Dice
+sample_0663.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,$199,None,Dice
+sample_0664.jpg,,Gaming,7,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,18-24,0,High,0,High,0,,None,None,Dice
+sample_0665.jpg,,Gaming,7,Negative,1,Anger,1,Purple,9,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,50% off,None,Dice
+sample_0666.jpg,,Gaming,7,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,18-24,0,Low,2,High,0,,None,None,Dice
+sample_0667.jpg,,Gaming,7,Neutral,2,Anger,1,Red,0,Medium,1,Questionable,1,35-44,2,High,0,High,0,,$14.99,Apply Now,Dice
+sample_0668.jpg,,Gaming,7,Neutral,2,Anger,1,Red,0,Medium,1,Questionable,1,18-24,0,High,0,Medium,1,,15% off,Buy Now,Dice
+sample_0669.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$10 off,Sign Up,Dice
+sample_0670.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Questionable,1,18-24,0,High,0,High,0,,$10 off,Try Now,Dice
+sample_0671.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,Medium,1,Safe,0,18-24,0,High,0,High,0,,$199,Learn More,Dice
+sample_0672.jpg,,Gaming,7,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,None,Get Started,Dice
+sample_0673.jpg,,Gaming,7,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,25-34,1,High,0,High,0,,None,Get Started,Dice
+sample_0674.jpg,,Gaming,7,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,$899,Learn More,Dice
+sample_0675.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,50% off,Subscribe,Dice
+sample_0676.jpg,,Gaming,7,Positive,0,Joy,0,Purple,9,Medium,1,Safe,0,18-24,0,High,0,High,0,,$49.99,Get Started,Chess
+sample_0677.jpg,,Gaming,7,Negative,1,Anger,1,Purple,9,High,0,Safe,0,18-24,0,Low,2,Medium,1,,$499,None,Chess
+sample_0678.jpg,,Gaming,7,Negative,1,Anger,1,Orange,8,High,0,Unsafe,2,18-24,0,Low,2,Medium,1,,$899,Subscribe,Chess
+sample_0679.jpg,,Gaming,7,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$10 off,Sign Up,Chess
+sample_0680.jpg,,Gaming,7,Negative,1,Anger,1,Purple,9,High,0,Unsafe,2,55-64,4,Low,2,Low,2,,25% off,Book Now,Chess
+sample_0681.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,18-24,0,High,0,High,0,,10% off,Buy Now,Chess
+sample_0682.jpg,,Gaming,7,Neutral,2,Anger,1,Purple,9,High,0,Questionable,1,35-44,2,Medium,1,Low,2,,$10 off,Learn More,Chess
+sample_0683.jpg,,Gaming,7,Neutral,2,Anger,1,Red,0,High,0,Questionable,1,18-24,0,High,0,Low,2,,25% off,Shop Now,Chess
+sample_0684.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$29.99,Get Started,Chess
+sample_0685.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,25-34,1,Medium,1,High,0,,None,Get Started,Chess
+sample_0686.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$5 off,Apply Now,Chess
+sample_0687.jpg,,Gaming,7,Positive,0,Excitement,3,Green,3,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,None,Subscribe,Chess
+sample_0688.jpg,,Gaming,7,Positive,0,Excitement,3,Black,1,High,0,Safe,0,18-24,0,High,0,High,0,,None,Get Started,Chess
+sample_0689.jpg,,Gaming,7,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,None,Order Now,Chess
+sample_0690.jpg,,Gaming,7,Positive,0,Excitement,3,Orange,8,High,0,Unsafe,2,18-24,0,High,0,High,0,,$19.99,Shop Now,Chess
+sample_0691.jpg,,Gaming,7,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,Low,2,Low,2,,10% off,Sign Up,Cards
+sample_0692.jpg,,Gaming,7,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,18-24,0,Medium,1,Medium,1,,$19.99,None,Cards
+sample_0693.jpg,,Gaming,7,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,$14.99,None,Cards
+sample_0694.jpg,,Gaming,7,Negative,1,Anger,1,Black,1,High,0,Unsafe,2,35-44,2,High,0,High,0,,$29.99,None,Cards
+sample_0695.jpg,,Gaming,7,Negative,1,Anger,1,Orange,8,Medium,1,Unsafe,2,18-24,0,Low,2,High,0,,$99,None,Cards
+sample_0696.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,$19.99,None,Cards
+sample_0697.jpg,,Gaming,7,Neutral,2,Anger,1,Black,1,High,0,Questionable,1,18-24,0,High,0,Low,2,,10% off,None,Cards
+sample_0698.jpg,,Gaming,7,Neutral,2,Anger,1,Purple,9,High,0,Questionable,1,18-24,0,Medium,1,High,0,,$499,Sign Up,Cards
+sample_0699.jpg,,Gaming,7,Positive,0,Excitement,3,Red,0,High,0,Safe,0,35-44,2,Medium,1,High,0,,None,Apply Now,Cards
+sample_0700.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$49.99,Order Now,Cards
+sample_0701.jpg,,Gaming,7,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,Medium,1,High,0,,$9.99,Learn More,Cards
+sample_0702.jpg,,Gaming,7,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,18-24,0,Low,2,Low,2,,None,Apply Now,Cards
+sample_0703.jpg,,Gaming,7,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,Medium,1,High,0,,10% off,Apply Now,Cards
+sample_0704.jpg,,Gaming,7,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$29.99,Shop Now,Cards
+sample_0705.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,Medium,1,High,0,,None,Try Now,Cards
+sample_0706.jpg,,Gaming,7,Positive,0,Joy,0,Green,3,High,0,Safe,0,18-24,0,High,0,High,0,,$899,Buy Now,Trophy
+sample_0707.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Questionable,1,25-34,1,Low,2,Medium,1,,$10 off,None,Trophy
+sample_0708.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$29.99,None,Trophy
+sample_0709.jpg,,Gaming,7,Negative,1,Anger,1,Red,0,High,0,Unsafe,2,18-24,0,High,0,High,0,,$99,None,Trophy
+sample_0710.jpg,,Gaming,7,Negative,1,Anger,1,Orange,8,Medium,1,Unsafe,2,18-24,0,Medium,1,Low,2,,$14.99,Get Started,Trophy
+sample_0711.jpg,,Gaming,7,Negative,1,Anger,1,Purple,9,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,$14.99,None,Trophy
+sample_0712.jpg,,Gaming,7,Neutral,2,Anger,1,Purple,9,High,0,Questionable,1,18-24,0,High,0,High,0,,$199,Apply Now,Trophy
+sample_0713.jpg,,Gaming,7,Neutral,2,Anger,1,Purple,9,High,0,Questionable,1,18-24,0,Low,2,Low,2,,$299,Book Now,Trophy
+sample_0714.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,Medium,1,Safe,0,18-24,0,Medium,1,Medium,1,,20% off,Try Now,Trophy
+sample_0715.jpg,,Gaming,7,Positive,0,Excitement,3,Yellow,6,High,0,Safe,0,25-34,1,High,0,High,0,,30% off,Try Now,Trophy
+sample_0716.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,None,Sign Up,Trophy
+sample_0717.jpg,,Gaming,7,Positive,0,Excitement,3,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,20% off,Sign Up,Trophy
+sample_0718.jpg,,Gaming,7,Positive,0,Excitement,3,Red,0,High,0,Safe,0,45-54,3,High,0,High,0,,$899,Get Started,Trophy
+sample_0719.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,25% off,Get Started,Trophy
+sample_0720.jpg,,Gaming,7,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,10% off,Learn More,Trophy
+sample_0721.jpg,,Education,8,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,Medium,1,Medium,1,,$9.99,Learn More,Book
+sample_0722.jpg,,Education,8,Positive,0,Joy,0,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$5 off,Sign Up,Book
+sample_0723.jpg,,Education,8,Positive,0,Joy,0,White,4,High,0,Safe,0,25-34,1,High,0,High,0,,15% off,Buy Now,Book
+sample_0724.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,25-34,1,High,0,High,0,,20% off,Order Now,Book
+sample_0725.jpg,,Education,8,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,18-24,0,Medium,1,Medium,1,,$10 off,Buy Now,Book
+sample_0726.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,18-24,0,Medium,1,Medium,1,,$10 off,Apply Now,Book
+sample_0727.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,25-34,1,High,0,High,0,,$99,Buy Now,Book
+sample_0728.jpg,,Education,8,Neutral,2,Trust,2,Green,3,Low,2,Questionable,1,18-24,0,High,0,High,0,,$19.99,Try Now,Book
+sample_0729.jpg,,Education,8,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$499,Sign Up,Book
+sample_0730.jpg,,Education,8,Negative,1,Fear,4,Purple,9,High,0,Unsafe,2,18-24,0,High,0,High,0,,30% off,None,Book
+sample_0731.jpg,,Education,8,Negative,1,Fear,4,Brown,7,Low,2,Unsafe,2,18-24,0,Low,2,Low,2,,$29.99,Book Now,Book
+sample_0732.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,None,None,Book
+sample_0733.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,$19.99,Apply Now,Book
+sample_0734.jpg,,Education,8,Negative,1,Fear,4,Black,1,Medium,1,Safe,0,18-24,0,Low,2,Low,2,,$5 off,Buy Now,Book
+sample_0735.jpg,,Education,8,Neutral,2,Fear,4,Brown,7,Medium,1,Questionable,1,18-24,0,High,0,Medium,1,,None,Buy Now,Book
+sample_0736.jpg,,Education,8,Positive,0,Joy,0,White,4,Medium,1,Safe,0,18-24,0,High,0,High,0,,$99,Shop Now,Pen
+sample_0737.jpg,,Education,8,Positive,0,Joy,0,Brown,7,Medium,1,Safe,0,18-24,0,High,0,High,0,,None,Order Now,Pen
+sample_0738.jpg,,Education,8,Positive,0,Joy,0,Yellow,6,Medium,1,Safe,0,18-24,0,High,0,High,0,,50% off,Subscribe,Pen
+sample_0739.jpg,,Education,8,Neutral,2,Trust,2,Brown,7,High,0,Questionable,1,18-24,0,Low,2,High,0,,15% off,None,Pen
+sample_0740.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,35-44,2,Medium,1,Low,2,,$10 off,Subscribe,Pen
+sample_0741.jpg,,Education,8,Neutral,2,Trust,2,White,4,High,0,Questionable,1,18-24,0,Medium,1,Medium,1,,$199,Shop Now,Pen
+sample_0742.jpg,,Education,8,Neutral,2,Trust,2,Green,3,Low,2,Safe,0,25-34,1,Low,2,Low,2,,None,Shop Now,Pen
+sample_0743.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,High,0,High,0,,25% off,Apply Now,Pen
+sample_0744.jpg,,Education,8,Positive,0,Excitement,3,Orange,8,High,0,Safe,0,18-24,0,High,0,High,0,,25% off,Learn More,Pen
+sample_0745.jpg,,Education,8,Negative,1,Fear,4,Grey,5,High,0,Questionable,1,18-24,0,Medium,1,High,0,,$9.99,None,Pen
+sample_0746.jpg,,Education,8,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,18-24,0,Medium,1,High,0,,$499,Learn More,Pen
+sample_0747.jpg,,Education,8,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$199,None,Pen
+sample_0748.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$499,None,Pen
+sample_0749.jpg,,Education,8,Negative,1,Fear,4,Purple,9,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,None,None,Pen
+sample_0750.jpg,,Education,8,Neutral,2,Fear,4,Purple,9,High,0,Questionable,1,18-24,0,High,0,High,0,,None,Buy Now,Pen
+sample_0751.jpg,,Education,8,Positive,0,Joy,0,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,30% off,Order Now,Globe
+sample_0752.jpg,,Education,8,Positive,0,Joy,0,Green,3,High,0,Safe,0,18-24,0,High,0,High,0,,$5 off,Subscribe,Globe
+sample_0753.jpg,,Education,8,Positive,0,Joy,0,White,4,Medium,1,Safe,0,18-24,0,High,0,High,0,,25% off,Learn More,Globe
+sample_0754.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,Medium,1,Medium,1,,$9.99,Apply Now,Globe
+sample_0755.jpg,,Education,8,Neutral,2,Trust,2,Brown,7,Medium,1,Questionable,1,18-24,0,High,0,High,0,,None,Buy Now,Globe
+sample_0756.jpg,,Education,8,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,25-34,1,Medium,1,High,0,,None,Subscribe,Globe
+sample_0757.jpg,,Education,8,Neutral,2,Trust,2,Green,3,Medium,1,Unsafe,2,18-24,0,Medium,1,Medium,1,,20% off,Subscribe,Globe
+sample_0758.jpg,,Education,8,Neutral,2,Trust,2,White,4,Low,2,Questionable,1,18-24,0,High,0,High,0,,$899,Get Started,Globe
+sample_0759.jpg,,Education,8,Positive,0,Excitement,3,Purple,9,High,0,Safe,0,18-24,0,High,0,High,0,,$10 off,Get Started,Globe
+sample_0760.jpg,,Education,8,Negative,1,Fear,4,Black,1,Low,2,Unsafe,2,18-24,0,Low,2,Low,2,,None,Learn More,Globe
+sample_0761.jpg,,Education,8,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,18-24,0,High,0,High,0,,$499,None,Globe
+sample_0762.jpg,,Education,8,Negative,1,Fear,4,Black,1,Medium,1,Unsafe,2,18-24,0,Low,2,High,0,,$299,Book Now,Globe
+sample_0763.jpg,,Education,8,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,None,None,Globe
+sample_0764.jpg,,Education,8,Negative,1,Fear,4,Black,1,Medium,1,Unsafe,2,25-34,1,Medium,1,Medium,1,,30% off,Get Started,Globe
+sample_0765.jpg,,Education,8,Neutral,2,Fear,4,Black,1,Medium,1,Questionable,1,35-44,2,Medium,1,High,0,,$199,Buy Now,Globe
+sample_0766.jpg,,Education,8,Positive,0,Joy,0,Green,3,Medium,1,Safe,0,25-34,1,High,0,High,0,,None,Shop Now,Ruler
+sample_0767.jpg,,Education,8,Positive,0,Joy,0,Blue,2,Medium,1,Safe,0,35-44,2,High,0,High,0,,$899,Subscribe,Ruler
+sample_0768.jpg,,Education,8,Positive,0,Joy,0,Green,3,High,0,Safe,0,18-24,0,High,0,Low,2,,$299,Book Now,Ruler
+sample_0769.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,High,0,Medium,1,,$899,None,Ruler
+sample_0770.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,25-34,1,High,0,Medium,1,,$10 off,Shop Now,Ruler
+sample_0771.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,18-24,0,Medium,1,Medium,1,,25% off,Get Started,Ruler
+sample_0772.jpg,,Education,8,Neutral,2,Trust,2,White,4,Medium,1,Questionable,1,18-24,0,Low,2,Low,2,,$10 off,Apply Now,Ruler
+sample_0773.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,High,0,High,0,,$899,Subscribe,Ruler
+sample_0774.jpg,,Education,8,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$49.99,Sign Up,Ruler
+sample_0775.jpg,,Education,8,Negative,1,Fear,4,Red,0,High,0,Unsafe,2,18-24,0,Medium,1,High,0,,$199,Order Now,Ruler
+sample_0776.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Questionable,1,25-34,1,Low,2,Low,2,,None,Buy Now,Ruler
+sample_0777.jpg,,Education,8,Negative,1,Fear,4,Orange,8,High,0,Unsafe,2,25-34,1,High,0,High,0,,$29.99,Learn More,Ruler
+sample_0778.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,$99,None,Ruler
+sample_0779.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,Low,2,High,0,,$899,None,Ruler
+sample_0780.jpg,,Education,8,Neutral,2,Fear,4,Purple,9,High,0,Questionable,1,18-24,0,Medium,1,Medium,1,,$49.99,Apply Now,Ruler
+sample_0781.jpg,,Education,8,Positive,0,Joy,0,White,4,High,0,Safe,0,18-24,0,High,0,High,0,,None,Get Started,Backpack
+sample_0782.jpg,,Education,8,Positive,0,Joy,0,Yellow,6,High,0,Safe,0,18-24,0,High,0,High,0,,$199,Sign Up,Backpack
+sample_0783.jpg,,Education,8,Positive,0,Joy,0,White,4,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,None,Apply Now,Backpack
+sample_0784.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,18-24,0,Low,2,Low,2,,25% off,Get Started,Backpack
+sample_0785.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Unsafe,2,18-24,0,High,0,High,0,,$14.99,None,Backpack
+sample_0786.jpg,,Education,8,Neutral,2,Trust,2,Grey,5,Medium,1,Questionable,1,25-34,1,High,0,High,0,,$99,None,Backpack
+sample_0787.jpg,,Education,8,Neutral,2,Trust,2,Grey,5,Medium,1,Unsafe,2,18-24,0,High,0,Medium,1,,20% off,Sign Up,Backpack
+sample_0788.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Medium,1,Questionable,1,45-54,3,Medium,1,High,0,,None,Get Started,Backpack
+sample_0789.jpg,,Education,8,Positive,0,Excitement,3,Blue,2,High,0,Safe,0,18-24,0,High,0,High,0,,$5 off,Learn More,Backpack
+sample_0790.jpg,,Education,8,Negative,1,Fear,4,Grey,5,High,0,Safe,0,25-34,1,Medium,1,Medium,1,,$9.99,None,Backpack
+sample_0791.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,25-34,1,Low,2,Low,2,,50% off,Book Now,Backpack
+sample_0792.jpg,,Education,8,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,18-24,0,Low,2,Low,2,,20% off,None,Backpack
+sample_0793.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,Medium,1,High,0,,50% off,None,Backpack
+sample_0794.jpg,,Education,8,Negative,1,Fear,4,Grey,5,High,0,Unsafe,2,35-44,2,Low,2,Medium,1,,None,None,Backpack
+sample_0795.jpg,,Education,8,Neutral,2,Fear,4,Black,1,Medium,1,Questionable,1,18-24,0,High,0,Low,2,,10% off,Shop Now,Backpack
+sample_0796.jpg,,Education,8,Positive,0,Joy,0,Green,3,High,0,Safe,0,25-34,1,High,0,High,0,,$49.99,Sign Up,Telescope
+sample_0797.jpg,,Education,8,Positive,0,Joy,0,Orange,8,High,0,Questionable,1,45-54,3,Medium,1,Medium,1,,$299,Order Now,Telescope
+sample_0798.jpg,,Education,8,Positive,0,Joy,0,Yellow,6,Medium,1,Safe,0,18-24,0,High,0,High,0,,$49.99,Buy Now,Telescope
+sample_0799.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,25-34,1,High,0,High,0,,$499,Subscribe,Telescope
+sample_0800.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,High,0,Questionable,1,18-24,0,High,0,High,0,,None,Subscribe,Telescope
+sample_0801.jpg,,Education,8,Neutral,2,Trust,2,Green,3,High,0,Questionable,1,18-24,0,High,0,High,0,,None,Subscribe,Telescope
+sample_0802.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,25-34,1,Medium,1,Medium,1,,$99,Book Now,Telescope
+sample_0803.jpg,,Education,8,Neutral,2,Trust,2,Blue,2,Low,2,Questionable,1,18-24,0,High,0,High,0,,$299,Get Started,Telescope
+sample_0804.jpg,,Education,8,Positive,0,Excitement,3,White,4,High,0,Safe,0,25-34,1,High,0,High,0,,$5 off,Learn More,Telescope
+sample_0805.jpg,,Education,8,Negative,1,Fear,4,Blue,2,High,0,Unsafe,2,35-44,2,Medium,1,High,0,,$10 off,None,Telescope
+sample_0806.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,25-34,1,Medium,1,High,0,,$199,None,Telescope
+sample_0807.jpg,,Education,8,Negative,1,Fear,4,Black,1,High,0,Unsafe,2,18-24,0,Low,2,Medium,1,,$49.99,Sign Up,Telescope
+sample_0808.jpg,,Education,8,Negative,1,Fear,4,Black,1,Medium,1,Unsafe,2,35-44,2,High,0,High,0,,30% off,None,Telescope
+sample_0809.jpg,,Education,8,Negative,1,Fear,4,Brown,7,Low,2,Unsafe,2,45-54,3,Medium,1,Low,2,,$99,Subscribe,Telescope
+sample_0810.jpg,,Education,8,Neutral,2,Fear,4,Black,1,High,0,Questionable,1,18-24,0,High,0,High,0,,$9.99,Shop Now,Telescope

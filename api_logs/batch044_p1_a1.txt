@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, soft orange gradient wash, subtle central spotlight, warm ambient highlights, crisp contrast, professional studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, deep matte black surface, gentle central spotlight, cool ambient glow, high contrast edges, refined studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, velvety black finish, soft central highlight, balanced soft shadows, subtle tonal transition, immaculate studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, cool blue tonal wash, delicate central spotlight, calm ambient highlights, clean contrast, professional studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid green cyclorama, seamless wall-to-floor backdrop, lush green gradient, subtle central spotlight, fresh ambient glow, sharp yet gentle contrast, studio-quality lighting, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, sleek black surface, soft central highlight, refined ambient lighting, pronounced contrast, high‑end studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, vibrant orange wash, subtle central spotlight, bright ambient highlights, bold contrast, premium studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, warm orange hue, gentle central spotlight, lively ambient glow, clean contrast, sophisticated studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, sunny yellow gradient, soft central spotlight, radiant ambient highlights, crisp contrast, studio‑grade lighting, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, warm golden wash, subtle central highlight, refined ambient glow, balanced contrast, professional studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, bright yellow tone, delicate central spotlight, fresh ambient highlights, clear contrast, high‑quality studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, pitch‑black surface, soft central spotlight, subtle ambient shimmer, smooth contrast, immaculate studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, mellow yellow hue, gentle central highlight, warm ambient glow, refined contrast, expert studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, bright orange wash, subtle central spotlight, lively ambient highlights, strong yet soft contrast, top‑tier studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, deep black matte, delicate central spotlight, cool ambient tones, crisp contrast, premium studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "clean professional orange studio wall, soft gradient from dark to light orange, balanced exposure, subtle central highlight, warm ambient glow, refined contrast, studio‑grade lighting, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional black studio wall, soft gradient from dark to light black, even exposure, gentle central highlight, cool ambient sheen, smooth contrast, high‑end studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, velvety black finish, soft central spotlight, subtle ambient highlights, precise contrast, professional studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, rich red wash, delicate central spotlight, warm ambient glow, bold yet refined contrast, top‑level studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor backdrop, bright white tone, subtle central spotlight, pristine ambient highlights, clean contrast, flawless studio illumination, empty center space for product placement"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid purple seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient shift, subtle neon back‑glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "vibrant purple seamless studio cyclorama, wall-to-floor smooth backdrop, gentle gradient fade, subtle neon rim lighting, focused central spotlight, bright dynamic glow, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid orange seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient transition, subtle neon edge, central spotlight accent, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid purple seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient shift, subtle neon back‑glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "clean professional black studio wall, linear dark-to-light gradient, smooth seamless backdrop, subtle neon back‑glow, central spotlight with balanced exposure, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid purple seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient shift, subtle neon back‑glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid red seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient, subtle neon back‑glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid yellow seamless studio cyclorama, wall-to-floor smooth backdrop, gentle gradient shift, subtle neon back‑glow, central spotlight, bright ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid yellow seamless studio cyclorama, wall-to-floor smooth backdrop, gentle gradient shift, subtle neon back‑glow, central spotlight, bright ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid purple seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient shift, subtle neon back‑glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional purple studio wall, linear dark-to-light gradient, smooth seamless backdrop, subtle neon rim, central spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid black seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient from deep to light, subtle neon glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid black seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient from deep to light, subtle neon glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid blue seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient transition, subtle neon back‑glow, central spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid purple seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient shift, subtle neon back‑glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "clean professional purple studio wall, linear dark-to-light gradient, passive flat lighting, highly subtle smooth backdrop, central soft illumination, warm ambient tones, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid white seamless studio cyclorama, wall-to-floor smooth backdrop, subtle mysterious light transitions, unconventional soft shadows, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid red seamless studio cyclorama, wall-to-floor smooth backdrop, soft gradient, subtle neon back‑glow, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid red seamless studio cyclorama, wall-to-floor smooth backdrop, simple high-contrast plain surface, subtle lighting, central spotlight, warm ambient tones, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid purple seamless studio cyclorama, wall-to-floor smooth backdrop, subtle mysterious light transitions, unconventional soft shadows, central professional spotlight, warm ambient highlights, empty center space for product placement"
+  }
+]

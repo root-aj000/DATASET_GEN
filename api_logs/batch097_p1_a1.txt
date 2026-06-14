@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "soft grey seamless cyclorama, subtle pastel tone, diffused atmospheric ambient light, gentle gradient, balanced symmetrical lighting, pristine uniform exposure, professional studio polish, empty center space for product"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean white studio wall, smooth linear gradient dark to light, soft balanced exposure, even white‑balanced light, subtle cinematic glow, refined commercial finish, empty center space for product"
+  },
+  {
+    "id": 3,
+    "background_prompt": "deep black studio wall, seamless gradient from shadow to light, soft balanced lighting, uniform exposure, subtle low‑key cinematic ambiance, high‑contrast polish, empty center space for product"
+  },
+  {
+    "id": 4,
+    "background_prompt": "cool grey studio wall, linear gradient dark to light, gentle balanced lighting, pristine exposure, subtle industrial vibe, modern commercial sleekness, empty center space for product"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor, subtle central spotlight, smooth ambient highlights, high‑end commercial glow, clean minimal finish, empty center space for product"
+  },
+  {
+    "id": 6,
+    "background_prompt": "vibrant yellow cyclorama, seamless wall‑to‑floor, soft central spotlight, warm ambient glow, polished commercial look, balanced exposure, empty center space for product"
+  },
+  {
+    "id": 7,
+    "background_prompt": "rich blue cyclorama, seamless wall‑to‑floor, gentle spotlight center, cool ambient light, refined studio polish, subtle contrast, empty center space for product"
+  },
+  {
+    "id": 8,
+    "background_prompt": "classic black cyclorama, seamless wall‑to‑floor, soft central focus light, sleek minimalist atmosphere, professional studio finish, empty center space for product"
+  },
+  {
+    "id": 9,
+    "background_prompt": "timeless black cyclorama, seamless backdrop, understated spotlight, subtle tonal transition, elegant commercial studio feel, empty center space for product"
+  },
+  {
+    "id": 10,
+    "background_prompt": "modern black cyclorama, seamless wall‑to‑floor, gentle gradient lighting, soft balanced contrast, contemporary catalog aesthetic, empty center space for product"
+  },
+  {
+    "id": 11,
+    "background_prompt": "contemporary black cyclorama, seamless surface, subtle central illumination, balanced soft light, refined commercial quality, empty center space for product"
+  },
+  {
+    "id": 12,
+    "background_prompt": "classic black cyclorama, seamless wall‑to‑floor, creative shadow transitions, low‑key cinematic glow, polished studio environment, empty center space for product"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium blue cyclorama, seamless wall‑to‑floor, soft central spotlight, vibrant yet refined lighting, upscale commercial backdrop, empty center space for product"
+  },
+  {
+    "id": 14,
+    "background_prompt": "elegant blue cyclorama, seamless surface, gentle spotlight, balanced soft contrast, professional studio finish, empty center space for product"
+  },
+  {
+    "id": 15,
+    "background_prompt": "clean blue studio wall, linear gradient dark to light, balanced exposure, crisp commercial lighting, subtle cinematic atmosphere, empty center space for product"
+  },
+  {
+    "id": 16,
+    "background_prompt": "luxury purple cyclorama, seamless wall‑to‑floor, soft central spotlight, rich ambient glow, sophisticated minimalist feel, empty center space for product"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium black cyclorama, seamless backdrop, central soft light, polished high‑end studio look, balanced exposure, empty center space for product"
+  },
+  {
+    "id": 18,
+    "background_prompt": "vivid red cyclorama, seamless wall‑to‑floor, subtle spotlight center, warm dynamic glow, refined commercial studio ambience, empty center space for product"
+  },
+  {
+    "id": 19,
+    "background_prompt": "classic yellow cyclorama, seamless surface, soft central illumination, understated elegant tone, professional studio polish, empty center space for product"
+  },
+  {
+    "id": 20,
+    "background_prompt": "rich orange cyclorama, seamless wall‑to‑floor, gentle spotlight, balanced warm light, modern commercial aesthetic, empty center space for product"
+  }
+]

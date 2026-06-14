@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid brown cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, low‑key lighting, dark brown vignette, soft shadow transitions, balanced soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, low‑key lighting, dark grey vignette, gentle shadow transitions, soft balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, professional central spotlight, crisp bold contrast, dark red vignette, subtle shadow depth, balanced soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, dark blue vignette, subtle shadow transitions, natural soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "clean professional black studio wall, smooth gradient from dark to light, soft gentle contrast, low‑key lighting, dark black vignette, subtle shadow transitions, balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, passive flat lighting, dark blue vignette, gentle shadow transitions, soft balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, dark blue vignette, subtle shadow depth, natural soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, passive flat lighting, dark black vignette, gentle shadow transitions, balanced soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, dark black vignette, subtle shadow depth, soft balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, passive flat lighting, dark black vignette, gentle shadow transitions, refined balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, dark black vignette, subtle shadow depth, elegant balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, passive flat lighting, dark grey vignette, soft shadow transitions, high‑contrast clean illumination, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, passive flat lighting, dark red vignette, gentle shadow transitions, sophisticated soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, passive flat lighting, dark grey vignette, soft shadow transitions, elegant soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, balanced natural lighting, subtle shadow depth, soft even illumination, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, soft gentle contrast, balanced natural lighting, subtle shadow transitions, comfortable illumination, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid brown cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, dark brown vignette, subtle shadow depth, natural balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, soft gentle contrast, dark purple vignette, subtle shadow transitions, balanced soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, soft gentle contrast, dark blue vignette, subtle shadow transitions, natural balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, defined central spotlight, crisp bold contrast, dark black vignette, subtle shadow depth, modern balanced illumination, empty center space for product placement"
+  }
+]

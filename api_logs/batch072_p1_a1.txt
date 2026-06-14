@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "black seamless cyclorama, subtle gradient from deep shadow to soft highlight, balanced directional lighting, gentle shadows, ultra‑smooth matte finish, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "black seamless cyclorama, soft gradient from dark to light, dramatic high‑contrast side lighting, sharp shadows, cool moody highlights, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "solid black cyclorama floor‑to‑wall, central soft spotlight, subtle gradient, crisp contrast, deep side shadows, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "solid orange cyclorama, warm gradient from deep amber to light peach, subtle central spotlight, soft side shadows, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "soft red backdrop, pastel tone, diffused ambient light, gentle gradient, subtle shadows, smooth matte surface, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "blue professional studio wall, gradient from navy to sky blue, balanced lighting, mild shadows, sleek matte finish, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "solid blue cyclorama, seamless wall‑to‑floor, central soft spotlight, subtle gradient, crisp contrast, deep shadows, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "solid orange cyclorama, warm gradient, subtle central spotlight, balanced soft lighting, gentle shadows, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "red studio wall, gradient from deep crimson to light pink, balanced side lighting, mild shadows, smooth matte surface, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "solid red cyclorama, central soft spotlight, gradient from dark red to pastel, crisp contrast, subtle shadows, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "soft black backdrop, pastel tone, diffused ambient illumination, gentle gradient, subtle shadows, ultra‑smooth matte, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "solid black cyclorama, central spotlight, gradient from deep black to gray, balanced lighting, sharp shadows, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "blue studio wall, gradient from dark to light, perfectly balanced lighting, uniform exposure, sleek matte finish, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "blue studio wall, gradient from dark to light, balanced soft lighting, uniform exposure, sleek matte finish, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "soft blue backdrop, pastel tone, diffused ambient light, subtle gradient, gentle shadows, smooth matte surface, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "solid blue cyclorama, central soft spotlight, gradient from navy to pale blue, crisp contrast, subtle shadows, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "blue studio wall, gradient from dark to light, balanced lighting, uniform exposure, sleek matte surface, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "soft blue backdrop, pastel tone, diffused ambient light, subtle gradient, gentle shadows, smooth matte finish, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "blue studio wall, gradient from dark to light, balanced lighting, uniform exposure, sleek matte surface, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "soft black backdrop, pastel tone, diffused ambient illumination, subtle gradient, gentle shadows, smooth matte finish, empty center space for product placement"
+  }
+]

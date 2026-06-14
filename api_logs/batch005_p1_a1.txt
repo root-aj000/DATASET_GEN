@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic black tones, bright dynamic glow, warm ambient highlights, minimalist luxurious boutique aesthetic, sleek sophisticated, soft gentle contrast, balanced light transition, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "white cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic white tones, bright dynamic glow, warm ambient highlights, clean vibrant color grading, modern gradient palette, soft gentle contrast, balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic black tones, bright dynamic glow, warm ambient highlights, soft gentle contrast, balanced lighting, contemporary commercial polish, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "green cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic green tones, bright dynamic glow, warm ambient highlights, crisp bold contrast, defined spotlight focus, modern catalog aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "purple cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic purple tones, bright dynamic glow, warm ambient highlights, crisp bold contrast, defined central light, luxurious boutique feel, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, cheerful warm black lighting, uplifting atmospheric glow, soft warm color temperature, crisp bold contrast, focused spotlight, minimalistic targeted design, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "white cyclorama, smooth seamless wall-to-floor, subtle central spotlight, cheerful warm white lighting, uplifting atmospheric glow, soft warm tone, crisp bold contrast, focused central light, modern catalog polish, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "yellow cyclorama, smooth seamless wall-to-floor, subtle central spotlight, cheerful warm yellow lighting, uplifting atmospheric glow, soft warm tone, soft gentle contrast, balanced light transition, minimalistic targeted design, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "green cyclorama, smooth seamless wall-to-floor, subtle central spotlight, cheerful warm green lighting, uplifting atmospheric glow, soft warm tone, soft gentle contrast, balanced illumination, sleek minimalist sophistication, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "orange cyclorama, smooth seamless wall-to-floor, subtle central spotlight, cheerful warm orange lighting, uplifting atmospheric glow, soft warm tone, crisp bold contrast, defined spotlight, modern catalog aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "white studio wall, soft linear gradient dark to light, gentle balanced exposure, subtle flat backdrop, cheerful warm white lighting, soft warm ambience, passive flat lighting, understated plain presentation, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, dramatic high-contrast black tones, stark side lighting, deep sharp shadows, muted cool highlights, edgy industrial texture, crisp bold contrast, focused spotlight, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, dramatic high-contrast black tones, stark side lighting, deep shadows, muted cool highlights, soft gentle contrast, comfortable light transition, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "soft blue backdrop, very subtle pastel tone, diffused ambient light, minimalist flat surface, clean reliable blue studio, perfectly balanced soft lighting, pristine uniform exposure, crisp bold contrast, defined spotlight, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "white studio wall, soft linear gradient dark to light, gentle balanced exposure, clean reliable white presentation, perfectly balanced soft lighting, pristine exposure, subtle mysterious light transitions, creative experimental design, crisp bold contrast, defined central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic black tones, vivid modern lighting accents, bright dynamic glow, warm ambient highlights, raw industrial texture, crisp bold contrast, focused spotlight, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic black tones, vivid modern lighting, bright dynamic glow, warm highlights, meticulously clean polished wall, soft gentle contrast, balanced light transition, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "black cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic black tones, vivid modern lighting, bright dynamic glow, warm highlights, meticulously clean polished wall, soft gentle contrast, balanced lighting, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "black studio wall, soft linear gradient dark to light, gentle balanced exposure, vibrant energetic black tones, vivid modern lighting accents, bright dynamic glow, warm highlights, crisp bold contrast, defined central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "yellow cyclorama, smooth seamless wall-to-floor, subtle central spotlight, vibrant energetic yellow tones, vivid modern lighting, bright dynamic glow, warm highlights, crisp bold contrast, defined spotlight, modern catalog aesthetic, empty center space for product placement"
+  }
+]

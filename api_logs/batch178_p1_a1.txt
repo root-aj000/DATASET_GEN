@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "green studio wall, soft gradient dark to light, balanced exposure, professional soft lighting, subtle ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "solid white cyclorama, seamless wall-to-floor, subtle central spotlight, uniform soft lighting, pristine exposure, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "solid blue cyclorama, seamless surface, central spotlight, crisp contrast, balanced soft light, refined studio polish, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "solid white cyclorama, seamless wall-to-floor, defined central spotlight, bold contrast, smooth soft lighting, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "soft brown pastel backdrop, diffused atmospheric light, subtle tone, gentle exposure, clean studio finish, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "blue studio wall, linear gradient dark to light, balanced exposure, soft professional lighting, muted shadows, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "soft grey pastel backdrop, diffused ambient light, flat subtle tone, even exposure, quiet studio atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "solid white cyclorama, seamless wall-to-floor, passive flat lighting, subtle spotlight, understated smooth surface, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "green studio wall, linear gradient dark to light, gentle balanced exposure, soft professional lighting, restrained shadows, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "soft green pastel backdrop, diffused atmospheric light, minimal tone, balanced exposure, tidy studio look, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "white studio wall, gradient dark to light, even white‑balanced lighting, natural balanced color, clean commercial exposure, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "solid white cyclorama, subtle central spotlight, soft gentle contrast, even studio illumination, refined commercial feel, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "soft grey pastel backdrop, natural balanced color grading, diffused ambient light, even exposure, classic studio simplicity, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "blue studio wall, gradient dark to light, natural balanced lighting, realistic studio exposure, subtle professional tone, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "soft grey pastel backdrop, crisp bold contrast, subtle spotlight, clean studio finish, balanced lighting, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "white studio wall, gradient dark to light, soft gentle contrast, even white‑balanced light, refined commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "solid green cyclorama, seamless wall-to-floor, subtle central spotlight, crisp bold contrast, premium studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "grey studio wall, linear gradient dark to light, passive flat lighting, smooth seamless surface, understated studio tone, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "soft blue pastel backdrop, diffused ambient light, crisp bold contrast, subtle professional spotlight, clean studio atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "white studio wall, gradient dark to light, soft gentle contrast, balanced studio illumination, refined commercial aesthetic, empty center space for product placement"
+  }
+]

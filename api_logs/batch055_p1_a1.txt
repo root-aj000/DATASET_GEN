@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "Soft grey seamless backdrop, pastel tone, diffused atmospheric ambient light, balanced exposure, subtle shadow transition, central soft spotlight, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "Soft white seamless wall, pastel hue, diffused ambient lighting, even white‑balanced exposure, gentle shadow falloff, central soft glow, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "Soft green cyclorama, muted pastel tint, diffused atmospheric light, balanced exposure, delicate shadow gradient, subtle central illumination, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "Soft blue seamless backdrop, pastel tone, diffused ambient light, even exposure, smooth shadow transition, gentle central highlight, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "Clean white studio wall, soft gradient from dark to light, balanced exposure, gentle shadow blend, subtle central light, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "Minimalist white backdrop, pastel hue, diffused atmospheric lighting, uniform exposure, soft shadow falloff, central soft focus light, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "Professional white studio wall, dark‑to‑light gradient, balanced exposure, mild shadow transition, central subtle illumination, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "Premium solid blue cyclorama, seamless wall‑to‑floor surface, soft gradient lighting, subtle central spotlight, balanced exposure, gentle shadow edge, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "Premium solid green cyclorama, seamless wall‑to‑floor backdrop, soft gradient illumination, subtle central spot, balanced exposure, smooth shadow progression, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "Clean green studio wall, smooth gradient from dark to light, balanced exposure, gentle shadow fade, soft central light, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "Minimalist white backdrop, pastel tone, diffused ambient light, uniform exposure, soft shadow transition, central soft spotlight, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "Clean green studio wall, gradient from dark to light, balanced exposure, subtle shadow blend, central soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "Soft blue backdrop, pastel hue, diffused atmospheric light, even exposure, delicate shadow falloff, subtle central glow, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "Soft grey seamless backdrop, pastel shade, diffused ambient lighting, balanced exposure, gentle shadow transition, subtle central highlight, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "Clean blue studio wall, gradient from dark to light, balanced exposure, soft shadow blend, gentle central illumination, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "Minimalist white backdrop, pastel tone, diffused atmospheric light, uniform exposure, soft shadow gradient, subtle central focus light, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "Soft blue backdrop, pastel hue, diffused ambient lighting, balanced exposure, gentle shadow transition, subtle central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "Soft blue seamless backdrop, pastel tint, diffused atmospheric illumination, even exposure, delicate shadow falloff, subtle central glow, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "Clean grey studio wall, gradient from dark to light, balanced exposure, refined shadow transition, subtle central highlight, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "Clean grey studio wall, soft gradient from dark to light, balanced exposure, very subtle shadow, understated smooth backdrop, empty center space for product placement"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "seamless yellow studio cyclorama, soft linear gradient dark to light, warm uplifting glow, balanced exposure, subtle central spotlight, empty center space for product placement, professional studio lighting, smooth matte finish, gentle shadows"
+  },
+  {
+    "id": 2,
+    "background_prompt": "seamless red studio cyclorama, soft gradient from shadow to light, warm inviting illumination, balanced exposure, refined central spotlight, empty center space for product placement, crisp professional lighting, smooth wall surface, subtle shadows"
+  },
+  {
+    "id": 3,
+    "background_prompt": "seamless orange studio cyclorama, soft dark-to-light gradient, warm atmospheric light, balanced exposure, gentle central spotlight, empty center space for product placement, high‑end studio lighting, uniform matte wall, faint shadows"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium brown cyclorama wall‑to‑floor, seamless surface, subtle central spotlight, soft gradient tone, warm inviting glow, balanced exposure, empty center space for product placement, refined studio lighting, smooth finish, delicate shadows"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium brown cyclorama, seamless wall‑to‑floor, soft central illumination, warm gentle glow, muted contrast, balanced exposure, empty center space for product placement, professional studio lighting, uniform matte background, subtle shadows"
+  },
+  {
+    "id": 6,
+    "background_prompt": "seamless blue studio wall, soft linear gradient dark to light, warm welcoming light, balanced exposure, crisp central spotlight, empty center space for product placement, professional studio lighting, smooth matte surface, gentle shadows"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium orange cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm glowing tone, balanced exposure, empty center space for product placement, refined studio lighting, uniform matte finish, soft shadows"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium green cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm inviting hue, balanced exposure, empty center space for product placement, professional studio lighting, smooth matte backdrop, faint shadows"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium white cyclorama, seamless wall‑to‑floor, subtle central spotlight, soft warm glow, balanced exposure, empty center space for product placement, high‑end studio lighting, smooth matte surface, delicate shadows"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium yellow cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm bright hue, balanced exposure, empty center space for product placement, refined studio lighting, uniform matte finish, gentle shadows"
+  },
+  {
+    "id": 11,
+    "background_prompt": "seamless white studio wall, soft gradient dark to light, warm inviting ambience, balanced exposure, crisp central spotlight, empty center space for product placement, professional studio lighting, smooth matte finish, subtle shadows"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium yellow cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm glow, balanced exposure, empty center space for product placement, high‑quality studio lighting, smooth matte backdrop, gentle shadows"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium yellow cyclorama, seamless wall‑to‑floor, soft central spotlight, inviting warm tone, balanced exposure, empty center space for product placement, refined studio lighting, uniform matte surface, faint shadows"
+  },
+  {
+    "id": 14,
+    "background_prompt": "seamless green studio wall, soft gradient dark to light, warm welcoming light, balanced exposure, crisp central spotlight, empty center space for product placement, professional studio lighting, smooth matte finish, subtle shadows"
+  },
+  {
+    "id": 15,
+    "background_prompt": "soft white pastel backdrop, minimal flat tone, diffused ambient light, uniform exposure, subtle central spotlight, empty center space for product placement, pristine studio lighting, seamless matte surface, delicate shadows"
+  },
+  {
+    "id": 16,
+    "background_prompt": "soft white pastel backdrop, gentle flat tone, diffused atmospheric illumination, even exposure, subtle central spotlight, empty center space for product placement, refined studio lighting, smooth matte finish, faint shadows"
+  },
+  {
+    "id": 17,
+    "background_prompt": "seamless grey studio wall, soft gradient dark to light, cool neutral glow, balanced exposure, crisp central spotlight, empty center space for product placement, professional studio lighting, smooth matte surface, subtle shadows"
+  },
+  {
+    "id": 18,
+    "background_prompt": "soft white pastel backdrop, subtle flat tone, diffused ambient illumination, even exposure, gentle central spotlight, empty center space for product placement, upscale studio lighting, seamless matte finish, soft shadows"
+  },
+  {
+    "id": 19,
+    "background_prompt": "seamless white studio wall, soft gradient dark to light, warm inviting ambience, balanced exposure, crisp central spotlight, empty center space for product placement, professional studio lighting, smooth matte surface, subtle shadows"
+  },
+  {
+    "id": 20,
+    "background_prompt": "seamless white studio wall, soft gradient dark to light, vibrant contemporary hue, balanced exposure, crisp central spotlight, empty center space for product placement, modern studio lighting, smooth matte finish, gentle shadows"
+  }
+]

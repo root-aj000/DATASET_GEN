@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor surface, subtle central spotlight, empty center space for product placement, cheerful warm white lighting, soft ambient glow, gentle shadows, high-key catalog finish"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean professional orange wall, smooth gradient from dark to light, central soft spotlight, empty center space for product placement, warm orange illumination, uplifting glow, balanced exposure, subtle shadow roll, refined catalog ambience"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, gentle central spotlight, empty center space for product placement, bright warm white tone, soft atmospheric glow, delicate shadows, professional catalog look"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid green cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, warm green lighting, soft uplift, gentle shadows, high-end catalog feel"
+  },
+  {
+    "id": 5,
+    "background_prompt": "white premium cyclorama, flawless seamless surface, central spotlight, empty center space for product placement, cheerful warm white ambience, soft glow, subtle shadow gradient, upscale catalog background"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium white cyclorama, immaculate seamless wall, precise central spotlight, empty center space for product placement, warm white illumination, gentle atmospheric glow, refined shadow play, sophisticated catalog backdrop"
+  },
+  {
+    "id": 7,
+    "background_prompt": "minimalist soft yellow backdrop, pastel flat tone, diffused ambient light, empty center space for product placement, warm yellow illumination, gentle uplift, subtle shadow, clean commercial studio feel"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean professional green wall, smooth gradient dark to light, balanced exposure, central soft spotlight, empty center space for product placement, warm green lighting, inviting glow, delicate shadow transition, premium catalog backdrop"
+  },
+  {
+    "id": 9,
+    "background_prompt": "clean professional yellow wall, subtle gradient from dark to light, even exposure, central soft spotlight, empty center space for product placement, cheerful warm yellow light, soothing glow, faint shadows, refined catalog studio background"
+  },
+  {
+    "id": 10,
+    "background_prompt": "clean white studio wall, soft gradient dark to light, balanced exposure, central spotlight, empty center space for product placement, warm white lighting, subtle atmospheric glow, gentle shadow roll, modern catalog-ready backdrop"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean white studio wall, smooth gradient dark to light, balanced lighting, empty center space for product placement, warm white ambience, gentle contrast, soft shadows, classic professional background"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean white studio wall, soft gradient dark to light, balanced exposure, empty center space for product placement, vibrant warm white tone, uplifting glow, subtle shadow depth, contemporary catalog studio finish"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid green cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, warm green illumination, soft atmospheric glow, gentle shadows, upscale catalog backdrop"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor, central soft spotlight, empty center space for product placement, warm yellow lighting, subtle uplift, delicate shadow edge, minimalist high-end catalog background"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, gentle central spotlight, empty center space for product placement, bright warm white tone, soft ambient glow, refined shadow transition, timeless catalog studio"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid green cyclorama, flawless seamless surface, central soft spotlight, empty center space for product placement, warm green hue, gentle atmospheric glow, subtle shadow gradient, premium catalog environment"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium white cyclorama, seamless wall-to-floor, precise central spotlight, empty center space for product placement, warm white illumination, soft glow, delicate shadow play, sophisticated catalog backdrop"
+  },
+  {
+    "id": 18,
+    "background_prompt": "minimalist soft brown backdrop, pastel flat tone, diffused ambient light, empty center space for product placement, warm brown illumination, gentle uplift, subtle shadow, clean commercial studio setting"
+  },
+  {
+    "id": 19,
+    "background_prompt": "minimalist soft blue backdrop, pastel flat tone, diffused ambient illumination, empty center space for product placement, warm blue light, gentle uplift, delicate shadow, refined studio backdrop"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, central soft spotlight, empty center space for product placement, warm white lighting, subtle glow, gentle shadows, classic timeless catalog background"
+  }
+]

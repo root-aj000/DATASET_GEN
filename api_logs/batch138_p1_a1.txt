@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, low-key moody lighting, dark vignette, muted cool shadows, professional polished corporate feel"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, passive flat lighting, understated soft shadows, muted dark tones, refined professional appearance"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, passive flat lighting, gentle muted shadows, classic conservative tone, clean professional composition"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, low-key moody lighting, dark red vignette, muted cool shadows, polished corporate aesthetic"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, low-key moody lighting, dark vignette, muted shadows, sleek minimalist high-end design, refined professional finish"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid grey studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, low-key moody lighting, dark grey vignette, muted cool shadows, modern professional vibe"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, low-key moody lighting, dark vignette, muted shadows, impeccably clean polished surface, balanced symmetric composition"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid brown studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, crisp bold contrast, defined central illumination, dark brown vignette, muted shadows, refined classic backdrop"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, passive flat lighting, gentle muted shadows, immaculate polished wall, symmetrical clean composition"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid orange studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, passive flat lighting, soft muted shadows, dark orange vignette, understated professional aesthetic"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, low-key moody lighting, dark red vignette, muted shadows, subtle industrial texture, refined commercial polish"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid blue studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, passive flat lighting, gentle muted shadows, dark blue vignette, clean high-contrast professional look"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, passive flat lighting, soft muted shadows, dark vignette, minimalist professional presentation"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, crisp bold contrast, defined illumination, dark red vignette, muted shadows, modern polished commercial feel"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid blue studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, soft gentle contrast, balanced light transition, low-key moody lighting, dark blue vignette, refined professional atmosphere"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, soft gentle contrast, balanced light transition, low-key moody lighting, dark red vignette, clean professional finish"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid blue studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, crisp bold contrast, defined illumination, dark blue vignette, muted shadows, sophisticated commercial backdrop"
+  },
+  {
+    "id": 18,
+    "background_prompt": "professional black studio wall, soft linear gradient from dark to light, balanced exposure, empty center space for product placement, low-key moody lighting, subtle shadow transitions, dark vignette, muted tones, refined corporate backdrop"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, soft gentle contrast, balanced light flow, low-key moody lighting, dark red vignette, elegant professional presentation"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid blue studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, low-key moody lighting, dark blue vignette, muted shadows, sleek minimalist high-end design, polished professional look"
+  }
+]

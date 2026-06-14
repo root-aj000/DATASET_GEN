@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "white, vibrant, bright dynamic glow, subtle central spotlight, soft gradient, polished wall, seamless cyclorama, high contrast, warm ambient highlights, clean professional look, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "purple, energetic, vivid lighting accents, bright dynamic glow, subtle central spotlight, smooth gradient fade, pristine cyclorama wall, crisp contrast, warm ambient highlights, modern commercial polish, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "deep purple, vibrant tones, modern light accents, dynamic glow, subtle central spotlight, seamless wall-to-floor, flawless cyclorama, bold contrast, gentle ambient highlights, sleek catalog aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "pure white, lively accents, bright glow, subtle central spotlight, soft seamless gradient, immaculate cyclorama, balanced contrast, warm highlights, minimalist professional feel, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "yellow, energetic hue, vivid lighting accents, bright dynamic glow, central spotlight, smooth seamless wall, flawless cyclorama, crisp contrast, warm ambient highlights, fresh commercial vibe, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "white, soft energetic tones, gentle lighting accents, subtle glow, central spotlight, seamless wall-to-floor, polished cyclorama, gentle contrast, balanced light transition, approachable professional style, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "rich purple, vibrant energy, modern lighting accents, bright glow, central spotlight, seamless cyclorama wall, flawless finish, bold contrast, focused light, upscale commercial look, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "lavender purple, energetic tones, vivid accents, dynamic glow, subtle central spotlight, seamless wall, immaculate cyclorama, crisp contrast, professional lighting, clean catalog aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "soft purple wall, linear gradient from dark to light, balanced exposure, subtle central spotlight, seamless background, polished finish, subtle neon back‑glow, refined commercial feel, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "bright yellow, energetic hue, modern lighting accents, dynamic glow, central spotlight, seamless cyclorama, pristine wall, crisp contrast, warm ambient highlights, vibrant catalog style, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "purple, lively tones, modern lighting accents, gentle glow, central spotlight, seamless wall, flawless cyclorama, soft gentle contrast, balanced light transition, approachable commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "deep purple, vibrant energy, modern accents, bright glow, central spotlight, seamless cyclorama, polished wall, crisp contrast, professional lighting, sleek minimalist sophistication, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "sunny yellow, energetic tones, vivid accents, bright glow, central spotlight, seamless wall, flawless cyclorama, crisp contrast, warm highlights, modern catalog aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "orange, vibrant energy, modern lighting accents, bright glow, subtle central spotlight, seamless cyclorama, immaculate wall, bold contrast, warm ambient highlights, contemporary commercial polish, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "cool blue, energetic tones, vivid lighting accents, dynamic glow, central spotlight, seamless wall-to-floor, flawless cyclorama, crisp contrast, warm highlights, professional catalog feel, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "royal purple, vibrant energy, modern lighting accents, bright glow, subtle central spotlight, seamless cyclorama, polished wall, bold contrast, focused illumination, high‑end commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "warm yellow, energetic hue, vivid accents, bright dynamic glow, central spotlight, seamless wall, flawless cyclorama, crisp contrast, warm ambient highlights, fresh commercial presentation, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "deep black, vibrant tone, modern lighting accents, subtle glow, central spotlight, seamless cyclorama, pristine wall, bold contrast, high‑key lighting, sleek catalog aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "cool blue, energetic tones, vivid lighting accents, bright glow, subtle central spotlight, seamless wall, flawless cyclorama, soft gentle contrast, balanced light transition, minimalist commercial vibe, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "purple, vibrant energy, modern lighting accents, bright glow, central spotlight, seamless cyclorama, polished wall, crisp contrast, creative shadow play, contemporary commercial design, empty center space for product placement"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "clean professional grey studio wall, soft linear gradient dark to light, balanced exposure, gentle soft lighting, seamless cyclorama, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "minimalist soft white backdrop, subtle pastel tone, diffused ambient light, even exposure, seamless wall-to-floor surface, tranquil atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid white studio cyclorama, smooth seamless wall-to-floor, subtle central spotlight, balanced lighting, uniform exposure, quiet tonal field, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "minimalist soft green backdrop, delicate pastel hue, diffused atmospheric light, even exposure, seamless studio wall, gentle shadow gradient, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "clean professional green studio wall, soft linear gradient dark to light, balanced exposure, soft even lighting, seamless cyclorama, refined shadow transition, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "clean professional white studio wall, soft linear gradient dark to light, balanced exposure, gentle lighting, seamless cyclorama, subtle tonal shift, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "soft white studio backdrop, subtle pastel tone, diffused ambient illumination, uniform exposure, seamless floor-to-wall surface, calm visual field, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "professional grey studio wall, smooth gradient from deep to light, balanced soft lighting, even exposure, seamless cyclorama, muted shadow edge, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "minimalist soft white backdrop, gentle pastel hue, diffused atmospheric light, uniform exposure, seamless studio surface, quiet tonal balance, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "clean professional white studio wall, soft linear gradient dark to light, balanced exposure, soft ambient lighting, seamless cyclorama, subtle tonal harmony, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional white studio wall, soft linear gradient dark to light, balanced exposure, gentle lighting, seamless cyclorama, refined shadow flow, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid white studio cyclorama, smooth seamless wall-to-floor, subtle central spotlight, balanced lighting, even exposure, tranquil tonal field, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "clean professional white studio wall, soft linear gradient dark to light, balanced exposure, gentle lighting, seamless cyclorama, quiet shadow transition, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "clean professional white studio wall, soft linear gradient dark to light, balanced exposure, gentle lighting, seamless cyclorama, subtle tonal balance, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid green studio cyclorama, smooth seamless wall-to-floor, subtle central spotlight, balanced lighting, even exposure, calm tonal atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "clean professional grey studio wall, soft linear gradient dark to light, balanced exposure, gentle lighting, seamless cyclorama, refined shadow gradient, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid green studio cyclorama, smooth seamless wall-to-floor, subtle central spotlight, balanced lighting, uniform exposure, quiet tonal depth, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional white studio wall, soft linear gradient dark to light, balanced exposure, gentle lighting, seamless cyclorama, subtle shadow flow, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "minimalist soft blue backdrop, gentle pastel hue, diffused atmospheric light, even exposure, seamless studio surface, calm tonal balance, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "clean professional white studio wall, soft linear gradient dark to light, balanced exposure, gentle lighting, seamless cyclorama, subtle tonal transition, empty center space for product placement"
+  }
+]

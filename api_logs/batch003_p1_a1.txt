@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm white lighting, gentle atmospheric glow, soft warm color temperature, clean vibrant grading, faint out‑of‑frame window shadow, perfectly symmetric composition, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm green lighting, uplifting atmospheric glow, soft warm tone, vibrant color grading, faint window shadow, balanced symmetry, bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm yellow lighting, soft atmospheric glow, gentle color temperature, vivid grading, subtle window shadow, symmetric layout, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "soft pastel green backdrop, diffused ambient light, seamless wall, subtle central illumination, warm green tone, gentle glow, clean grading, faint window shadow, perfectly balanced, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm white illumination, uplifting glow, soft color temperature, minimalist grading, faint window shadow, symmetric composition, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm green lighting, gentle atmospheric glow, soft tone, balanced grading, faint window shadow, harmonious symmetry, soft gentle contrast, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "clean professional orange wall, linear gradient dark‑to‑light, gentle balanced exposure, subtle central spotlight, warm orange lighting, uplifting glow, smooth grading, faint window shadow, perfect symmetry, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor, subtle central spotlight, dramatic dark orange tones, directional side lighting, deep shadows, muted grading, faint window shadow, balanced composition, understated contrast, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid brown cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm brown lighting, balanced soft illumination, clean grading, faint window shadow, symmetric layout, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "clean professional blue wall, linear gradient dark‑to‑light, gentle balanced exposure, subtle central spotlight, cool blue lighting, soft glow, clean grading, faint window shadow, perfect symmetry, soft gentle contrast, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional orange wall, linear gradient dark‑to‑light, gentle balanced exposure, subtle central spotlight, warm orange illumination, uplifting glow, clean grading, faint window shadow, symmetric composition, passive flat lighting, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean professional brown wall, linear gradient dark‑to‑light, gentle balanced exposure, subtle central spotlight, warm brown lighting, soft glow, vibrant grading, faint window shadow, perfect symmetry, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "soft pastel orange backdrop, diffused ambient light, seamless wall, subtle central illumination, warm orange tone, gentle glow, natural grading, faint window shadow, flawless symmetry, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "clean professional orange wall, linear gradient dark‑to‑light, gentle balanced exposure, subtle central spotlight, warm orange lighting, even white‑balanced tone, clean grading, faint window shadow, classic symmetry, soft gentle contrast, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor, subtle central spotlight, low‑key lighting, moody vignette, subtle shadow transitions, muted grading, faint window shadow, balanced composition, soft gentle contrast, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm blue lighting, uplifting atmospheric glow, soft color temperature, vibrant grading, faint window shadow, symmetric layout, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional white wall, linear gradient dark‑to‑light, gentle balanced exposure, subtle central spotlight, warm white lighting, soft glow, clean grading, faint window shadow, perfect symmetry, passive flat lighting, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional orange wall, linear gradient dark‑to‑light, gentle balanced exposure, subtle central spotlight, warm orange illumination, uplifting glow, vibrant grading, faint window shadow, symmetric composition, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm green lighting, gentle atmospheric glow, soft tone, vibrant grading, faint window shadow, balanced symmetry, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm white illumination, uplifting glow, soft color temperature, clean vibrant grading, faint window shadow, perfectly symmetric composition, crisp contrast, empty center space for product placement"
+  }
+]

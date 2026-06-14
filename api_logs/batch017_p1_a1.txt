@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic purple tones, modern lighting accents, bright dynamic glow, clean vibrant color grading, warm ambient highlights, cinematic low-key background glow, refined elegant quality, crisp bold contrast"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic black tones, modern lighting accents, bright dynamic glow, clean vibrant color grading, warm ambient highlights, cinematic low-key background glow, sophisticated premium catalog finish, crisp bold contrast"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic white tones, modern lighting accents, bright dynamic glow, clean vibrant color grading, warm ambient highlights, cinematic low-key background glow, contemporary commercial studio polish, crisp bold contrast"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, moody mysterious dark vignette, low‑key lighting depth, subtle shadow transitions, atmospheric suspense, muted color tones, cool moody highlights, refined elegant presentation, raw industrial texture"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, moody mysterious dark vignette, low‑key lighting depth, subtle shadow transitions, atmospheric suspense, muted color tones, cool moody highlights, upscale professional execution, raw industrial texture"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid green cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, cheerful warm green lighting, uplifting atmospheric glow, soft warm color temperature, clean vibrant color grading, warm ambient highlights, cinematic low-key background glow, premium catalog finish"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, dramatic high‑contrast red tones, stark side lighting, deep sharp shadows, bold dynamic contrast, muted color tones, cool moody highlights, refined elegant presentation, raw industrial texture"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean professional black wall, soft gradient dark to light, balanced exposure, empty center space for product placement, dramatic high‑contrast black tones, directional side lighting, deep shadows, bold dynamic contrast, muted color tones, cool moody highlights, sleek minimalist sophistication"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, dramatic high‑contrast black tones, directional side lighting, deep shadows, bold dynamic contrast, muted color tones, cool moody highlights, crisp bold contrast, modern catalog aesthetic"
+  },
+  {
+    "id": 10,
+    "background_prompt": "clean professional red wall, soft gradient dark to light, balanced exposure, empty center space for product placement, dramatic high‑contrast red tones, directional side lighting, deep shadows, bold dynamic contrast, muted color tones, cool moody highlights, sophisticated premium catalog finish"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional brown wall, soft gradient dark to light, balanced exposure, empty center space for product placement, reliable brown tones, symmetrical soft lighting, pristine uniform exposure, natural balanced color grading, even white‑balanced light, classic timeless backdrop, crisp bold contrast"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean professional blue wall, soft gradient dark to light, balanced exposure, empty center space for product placement, reliable blue tones, symmetrical soft lighting, pristine uniform exposure, natural balanced color grading, even white‑balanced light, modern soft gradient, cinematic low‑key glow"
+  },
+  {
+    "id": 13,
+    "background_prompt": "clean professional brown wall, soft gradient dark to light, balanced exposure, empty center space for product placement, reliable brown tones, symmetrical soft lighting, pristine uniform exposure, natural balanced color grading, even white‑balanced light, traditional conservative backdrop, crisp bold contrast"
+  },
+  {
+    "id": 14,
+    "background_prompt": "clean professional green wall, soft gradient dark to light, balanced exposure, empty center space for product placement, reliable green tones, symmetrical soft lighting, pristine uniform exposure, natural balanced color grading, even white‑balanced light, sophisticated premium catalog finish, soft gentle contrast"
+  },
+  {
+    "id": 15,
+    "background_prompt": "minimalist soft black backdrop, pastel flat tone, diffused ambient light, empty center space for product placement, vibrant energetic black tones, modern lighting accents, bright dynamic glow, clean vibrant color grading, warm ambient highlights, refined elegant quality, crisp bold contrast"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic orange tones, modern lighting accents, bright dynamic glow, clean vibrant color grading, warm ambient highlights, sophisticated premium catalog finish, soft gentle contrast"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic yellow tones, modern lighting accents, bright dynamic glow, clean vibrant color grading, warm ambient highlights, premium catalog finish, crisp bold contrast"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic blue tones, modern lighting accents, bright dynamic glow, clean vibrant color grading, warm ambient highlights, sleek minimalist sophistication, soft gentle contrast"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, moody mysterious grey vignette, low‑key lighting depth, subtle shadow transitions, atmospheric suspense, muted color tones, cool moody highlights, crisp bold contrast, modern catalog aesthetic"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, moody mysterious black vignette, low‑key lighting depth, subtle shadow transitions, atmospheric suspense, muted color tones, cool moody highlights, sleek minimalist sophistication, passive flat lighting"
+  }
+]

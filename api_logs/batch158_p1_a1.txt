@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, dramatic high-contrast lighting, directional side light, deep shadows, cool moody highlights, polished professional feel"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, muted dark tones, cool moody lighting, soft shadow gradients, refined professional ambience"
+  },
+  {
+    "id": 3,
+    "background_prompt": "clean professional green studio wall, soft linear gradient dark to light, seamless backdrop, empty center space for product placement, balanced soft lighting, gentle shadows, vibrant subtle green tone, polished commercial look"
+  },
+  {
+    "id": 4,
+    "background_prompt": "minimalist soft blue backdrop, pastel flat tone, diffused atmospheric light, seamless wall-to-floor, empty center space for product placement, balanced soft illumination, subtle shadow, calm cool hue, professional studio finish"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, crisp contrast, soft side lighting, smooth shadow fall, refined elegant blue tone, commercial polish"
+  },
+  {
+    "id": 6,
+    "background_prompt": "minimalist soft white backdrop, pastel flat tone, diffused ambient lighting, seamless wall, empty center space for product placement, gentle uniform illumination, subtle shadows, clean neutral look, professional studio quality"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium soft white cyclorama, subtle diffuse light, empty center space for product placement, balanced soft illumination, very low contrast, pristine neutral tone, refined commercial backdrop"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid green cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, crisp contrast, soft side lighting, gentle shadow, muted natural green, polished studio environment"
+  },
+  {
+    "id": 9,
+    "background_prompt": "clean professional white studio wall, soft gradient dark to light, seamless backdrop, empty center space for product placement, defined central spotlight, bold contrast, balanced illumination, subtle shadows, pristine neutral finish"
+  },
+  {
+    "id": 10,
+    "background_prompt": "minimalist soft white backdrop, pastel tone, diffused ambient light, empty center space for product placement, crisp contrast, central spotlight, subtle shadow, clean neutral ambiance, professional studio setting"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional blue studio wall, smooth gradient dark to light, empty center space for product placement, balanced soft lighting, subtle mysterious light transitions, gentle shadows, refined blue hue, commercial polish"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean professional white studio wall, linear gradient dark to light, empty center space for product placement, crisp contrast, central spotlight, balanced exposure, subtle shadow, neutral polished backdrop"
+  },
+  {
+    "id": 13,
+    "background_prompt": "clean professional blue studio wall, soft gradient, empty center space for product placement, vibrant youthful hue, balanced soft lighting, gentle shadows, contemporary commercial feel, polished finish"
+  },
+  {
+    "id": 14,
+    "background_prompt": "clean professional blue studio wall, subtle gradient, empty center space for product placement, understated neutral tone, balanced lighting, soft shadows, classic commercial elegance, refined studio backdrop"
+  },
+  {
+    "id": 15,
+    "background_prompt": "clean professional blue studio wall, linear gradient, empty center space for product placement, natural balanced lighting, subtle mysterious light transitions, gentle shadow, realistic commercial exposure, polished neutral palette"
+  },
+  {
+    "id": 16,
+    "background_prompt": "minimalist soft white backdrop, pastel tone, empty center space for product placement, crisp contrast, central spotlight, balanced natural lighting, subtle shadow, clean neutral studio"
+  },
+  {
+    "id": 17,
+    "background_prompt": "minimalist soft white backdrop, pastel tone, empty center space for product placement, soft gentle contrast, balanced light transition, subtle mysterious shadows, refined neutral studio look"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional blue studio wall, gradient dark to light, empty center space for product placement, premium lighting, subtle mysterious transitions, crisp contrast, central spotlight, elegant commercial backdrop"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, soft gentle contrast, balanced lighting, subtle mysterious shadows, refined neutral studio"
+  },
+  {
+    "id": 20,
+    "background_prompt": "minimalist soft blue backdrop, pastel flat tone, empty center space for product placement, crisp contrast, central spotlight, subtle mysterious light shifts, gentle shadow, professional commercial finish"
+  }
+]

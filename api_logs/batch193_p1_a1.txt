@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, soft violet-to-deep purple gradient, warm ambient highlights, vibrant energetic glow, high-contrast subtle neon back-glow, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, smooth orange gradient fading to pale amber, bright dynamic lighting, warm ambient highlights, modern high-contrast studio feel, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "clean professional purple wall, seamless gradient from dark to light, balanced exposure, soft spotlight on edges, vibrant purple tones, gentle ambient glow, subtle neon back-glow, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, golden gradient shifting to soft cream, bright warm highlights, vibrant energetic yellow glow, refined commercial polish, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, soft central spotlight, deep violet fading into soft lavender, high-end commercial lighting, warm ambient highlights, subtle neon back-glow, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid purple cyclorama, seamless wall-to-floor backdrop, gentle central spotlight, dark purple fading into soft lavender, high-end commercial lighting, warm ambient highlights, subtle neon back-glow, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, soft central spotlight, warm yellow transitioning to pale saffron, bright dynamic lighting, subtle neon back-glow, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor backdrop, subtle spotlight, gradient from rich mustard to light pastel, crisp contrast, gentle ambient highlights, modern commercial sheen, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "minimalist soft orange backdrop, pastel tone, diffused atmospheric ambient light, gentle gradient, subtle warm glow, clean professional feel, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid purple cyclorama, seamless backdrop, subtle central spotlight, refined flat lighting, muted violet tone, soft ambient highlights, understated high-end polish, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid purple cyclorama, seamless backdrop, subtle central spotlight, warm purple illumination, uplifting soft glow, gentle balanced exposure, inviting ambiance, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean professional white studio wall, linear gradient dark to light, balanced exposure, soft central spotlight, warm white lighting, gentle uplifting glow, pristine commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, subtle central spotlight, soft white gradient, warm ambient highlights, crisp clean light, high-end catalog quality, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid purple cyclorama, seamless backdrop, subtle central spotlight, warm purple tones, soft uplifting glow, gentle ambient lighting, refined commercial finish, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid green cyclorama, seamless backdrop, subtle central spotlight, warm green illumination, soft uplifting glow, balanced exposure, serene commercial vibe, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid yellow cyclorama, seamless backdrop, subtle central spotlight, warm yellow lighting, gentle uplifting glow, balanced soft highlights, polished commercial aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, subtle central spotlight, high-contrast dark tones, directional side lighting, deep sharp shadows, moody cinematic feel, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid red cyclorama, seamless backdrop, subtle central spotlight, bold red tones, stark side lighting, deep shadows, dramatic high-contrast atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor, subtle central spotlight, intense crimson gradient, dramatic lighting, deep shadow play, refined commercial drama, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid purple cyclorama, seamless backdrop, subtle central spotlight, dark purple with high-contrast side lighting, deep shadows, moody atmospheric depth, subtle neon edge accent, empty center space for product placement"
+  }
+]

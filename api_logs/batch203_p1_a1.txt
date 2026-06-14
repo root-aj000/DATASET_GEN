@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid black cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, high‑contrast dark tones, stark side lighting, deep sharp shadows, soft gentle contrast, balanced light transition, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid purple cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic high‑contrast purple tones, directional side lighting, deep shadows, soft balanced illumination, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "minimalist soft black backdrop, pastel flat tone, diffused ambient light, smooth seamless wall‑to‑floor surface, high‑contrast dark black tones, side lighting, deep shadows, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid blue cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic high‑contrast blue tones, directional side lighting, deep shadows, soft gentle contrast, balanced light transition, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid purple cyclorama, smooth seamless wall-to-floor backdrop, central spotlight, high‑contrast dark purple tones, stark side lighting, deep shadows, subtle neon back‑glow, soft gentle contrast, balanced illumination, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid purple cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic high‑contrast purple tones, side lighting, deep shadows, subtle neon back‑glow, passive flat lighting, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid red cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, high‑contrast dark red tones, directional side lighting, deep sharp shadows, soft gentle contrast, balanced light, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid purple cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic dark purple tones, side lighting, deep shadows, subtle neon back‑glow, passive flat lighting, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid red cyclorama, smooth seamless wall-to-floor backdrop, central spotlight, high‑contrast dark red tones, directional side lighting, deep shadows, crisp bold contrast, defined illumination, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid black cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic high‑contrast black tones, side lighting, deep shadows, crisp bold contrast, defined illumination, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid orange cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, high‑contrast dark orange tones, directional side lighting, deep shadows, crisp bold contrast, defined illumination, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid black cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic high‑contrast black tones, side lighting, deep sharp shadows, crisp bold contrast, defined illumination, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "clean professional red studio wall, soft gradient dark‑to‑light, gentle balanced exposure, high‑contrast red tones, side lighting, deep shadows, subtle neon back‑glow, crisp bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid black cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic high‑contrast black tones, side lighting, deep shadows, passive flat lighting, soft gentle transition, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid red cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, high‑contrast dark red tones, directional side lighting, deep shadows, passive flat lighting, soft gentle contrast, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid purple cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic dark purple tones, side lighting, deep shadows, soft gentle contrast, balanced illumination, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid purple cyclorama, smooth seamless wall-to-floor backdrop, central spotlight, high‑contrast dark purple tones, directional side lighting, deep shadows, crisp bold contrast, defined illumination, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional black studio wall, soft gradient dark‑to‑light, balanced exposure, high‑contrast black tones, side lighting, deep shadows, soft gentle contrast, comfortable light transition, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid orange cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, dramatic high‑contrast orange tones, side lighting, deep shadows, soft gentle contrast, balanced light, subtle neon back‑glow, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid purple cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, high‑contrast dark purple tones, side lighting, deep shadows, passive flat lighting, soft gentle transition, subtle neon back‑glow, empty center space for product placement"
+  }
+]

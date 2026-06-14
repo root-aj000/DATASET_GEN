@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "smooth seamless blue cyclorama wall, soft linear gradient from deep to light blue, balanced soft spotlight, gentle ambient fill, subtle shadow rim, professional studio finish, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "smooth seamless white cyclorama wall, soft linear gradient from charcoal to bright white, balanced soft spotlight, even white-balanced flood, delicate shadow edge, pristine commercial studio look, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "smooth seamless green cyclorama wall, soft linear gradient from forest to mint green, balanced soft spotlight, gentle ambient illumination, faint shadow feathering, high‑end studio quality, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "smooth seamless blue cyclorama wall, soft linear gradient from navy to sky blue, perfectly balanced lighting, subtle spotlight wash, muted shadow gradient, clean professional backdrop, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "smooth seamless blue cyclorama surface, gradient shifting from midnight to pastel blue, uniform soft light, gentle fill, barely visible shadow transition, refined studio environment, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "smooth seamless white cyclorama wall, gradient from slate gray to pure white, balanced soft key light, subtle ambient glow, minimal shadow, upscale minimalist studio aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "soft grey studio backdrop, pastel flat tone, diffused atmospheric ambient light, subtle surrounding illumination, barely perceptible shadow, sleek commercial studio vibe, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "smooth seamless blue cyclorama wall, gradient from deep teal to pale blue, passive flat lighting, smooth surface finish, delicate shadow veil, understated professional backdrop, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "solid yellow cyclorama, seamless wall‑to‑floor surface, soft central spotlight, warm gradient wash, gentle ambient glow, slight shadow rim, high‑key commercial studio feel, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "solid green cyclorama, seamless vertical wall, subtle central spotlight, balanced natural light, muted shadow border, vibrant yet professional studio tone, clean commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "solid blue cyclorama, seamless wall‑to‑floor, subtle central spotlight, cool gradient illumination, soft shadow edge, polished studio environment, bright commercial quality, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "solid yellow cyclorama, seamless surface, delicate central spotlight, warm gradient lighting, faint shadow line, refined studio backdrop, crisp commercial aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "solid white cyclorama, seamless background, subtle central spotlight, neutral gradient from ivory to bright white, soft shadow feather, immaculate professional studio look, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "smooth seamless blue cyclorama, vibrant energetic tone, modern lighting accents, bright dynamic glow, balanced spotlight, gentle shadow transition, contemporary commercial studio finish, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "solid brown cyclorama, seamless dark backdrop, low‑key moody lighting, subtle shadow depth, atmospheric vignette, textured studio feel, sophisticated commercial mood, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "solid grey cyclorama, seamless muted surface, low‑key lighting, cool shadow gradients, atmospheric depth, refined studio texture, professional understated backdrop, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "solid brown cyclorama, seamless rich tone, soft gentle contrast, balanced warm light, subtle shadow transition, inviting commercial studio ambience, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "smooth seamless blue cyclorama, moody dark blue vignette, low‑key lighting, subtle shadow play, atmospheric depth, elegant professional backdrop, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "solid grey cyclorama, seamless muted tone, low‑key lighting, subtle shadow gradients, atmospheric depth, modern commercial studio look, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "solid brown cyclorama, seamless deep tone, low‑key lighting, subtle shadow transitions, moody atmospheric backdrop, refined commercial studio presence, empty center space for product placement"
+  }
+]

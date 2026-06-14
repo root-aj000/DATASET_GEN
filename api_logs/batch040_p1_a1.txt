@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid green cyclorama, seamless wall-to-floor, soft balanced illumination, subtle central spotlight, gentle green gradient, even white-balanced studio light, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused ambient studio light, smooth seamless wall, balanced soft lighting, subtle blue gradient, even exposure, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "soft pastel blue cyclorama, seamless wall-to-floor, diffused atmospheric light, balanced illumination, gentle blue gradient, uniform studio exposure, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, bright balanced lighting, subtle central spotlight, soft white gradient, clean high-key studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, moody low-key lighting, subtle dark blue vignette, soft shadow transitions, balanced cool tones, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, moody low-key lighting, subtle black vignette, soft shadow transitions, balanced cool tones, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, moody low-key lighting, subtle black vignette, soft shadow transitions, balanced cool tones, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean professional black studio wall, smooth gradient from dark to light, gentle balanced exposure, subtle central spotlight, soft shadow transition, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "minimalist soft brown backdrop, pastel tone, diffused atmospheric light, seamless wall-to-floor, gentle brown gradient, balanced soft illumination, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, moody low-key lighting, subtle black vignette, balanced white-balanced studio light, soft shadow transitions, empty center space for product placement"
+  }
+]

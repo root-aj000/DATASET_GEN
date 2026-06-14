@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "orange studio wall, soft gradient from dark to light, balanced exposure, subtle central spotlight, seamless cyclorama, empty center space for product placement, warm ambient highlights, vibrant professional catalog look"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid blue cyclorama, smooth seamless backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic blue tones, bright modern lighting, crisp contrast, professional catalog finish, soft sky-like gradient horizon"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium orange cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vivid energetic orange glow, warm ambient highlights, professional studio lighting, clean high‑end catalog atmosphere"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium yellow cyclorama, smooth seamless wall, subtle central spotlight, empty center space for product placement, vibrant sunny tones, bright modern glow, crisp contrast, upscale catalog presentation, airy open atmosphere"
+  },
+  {
+    "id": 5,
+    "background_prompt": "solid yellow studio backdrop, seamless cyclorama, gentle central spotlight, empty center space for product placement, luminous warm yellow gradient, professional soft lighting, balanced exposure, refined commercial aesthetic"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium orange cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, energetic orange tones, clean classic lighting, balanced neutral exposure, timeless professional studio backdrop"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium orange cyclorama, seamless backdrop, soft central spotlight, empty center space for product placement, vibrant orange hue, gentle light transition, balanced illumination, approachable commercial aesthetic"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium green cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vivid green tones, bright modern lighting, crisp contrast, refined catalog presentation, soft sky‑like gradient"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium orange cyclorama, seamless backdrop, subtle central spotlight, empty center space for product placement, energetic orange color, bright modern glow, crisp professional lighting, timeless solid background"
+  },
+  {
+    "id": 10,
+    "background_prompt": "solid orange studio cyclorama, seamless wall, gentle central spotlight, empty center space for product placement, vivid orange palette, dynamic lighting accent, clean high‑end commercial feel, balanced exposure"
+  },
+  {
+    "id": 11,
+    "background_prompt": "professional black studio wall, soft linear gradient from dark to light, balanced exposure, subtle central spotlight, empty center space for product placement, sophisticated deep tones, refined studio lighting, elegant minimal backdrop"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium yellow cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant sunny hue, bright modern lighting, crisp contrast, refined catalog aesthetic"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium blue cyclorama, smooth seamless backdrop, subtle central spotlight, empty center space for product placement, vibrant youthful blue tones, soft gradient horizon, gentle light transition, contemporary commercial polish"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium blue cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, timeless solid blue, understated elegance, balanced lighting, clean professional backdrop"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium blue studio cyclorama, seamless backdrop, subtle central spotlight, empty center space for product placement, vivid energetic blue, bright modern illumination, crisp contrast, high‑end catalog setting"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium yellow cyclorama, seamless wall, gentle central spotlight, empty center space for product placement, warm yellow gradient, clean minimalist lighting, crisp contrast, subtle upscale studio feel"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium yellow cyclorama, seamless backdrop, soft central spotlight, empty center space for product placement, vibrant yellow tones, comfortable light transition, balanced illumination, approachable commercial backdrop"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium orange cyclorama, seamless wall, subtle central spotlight, empty center space for product placement, energetic orange hue, bright modern glow, crisp professional lighting, clean solid backdrop"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium blue cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, sleek minimalist blue, understated high‑end lighting, balanced exposure, refined commercial studio"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium blue cyclorama, seamless backdrop, subtle central spotlight, empty center space for product placement, sophisticated premium blue, elegant lighting, crisp contrast, upscale catalog ambience"
+  }
+]

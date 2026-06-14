@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid grey studio cyclorama, smooth seamless wall-to-floor backdrop, subtle central spotlight, moody dark grey vignette, low-key lighting depth, soft shadow transitions, cool muted tones, cinematic low-key glow, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody black vignette, low-key depth, gentle shadow gradients, cool muted highlights, dramatic high-contrast studio walls, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody black vignette, low-key depth, soft shadow transitions, cool muted tones, crisp bold contrast focusing on central area, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid grey studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody dark grey vignette, low-key lighting, smooth shadow gradients, cool muted palette, contemporary soft gradient feel, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody dark red vignette, low-key depth, gentle shadow transitions, cool muted tones, cinematic low-key glow, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody black vignette, low-key depth, very subtle flat lighting, smooth shadowless surface, understated ambience, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody black vignette, low-key depth, very subtle flat lighting, smooth minimal surface, classic understated presentation, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody black vignette, low-key depth, delicate flat illumination, smooth subtle surface, refined quiet ambience, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody dark red vignette, low-key depth, gentle flat lighting, smooth subtle surface, understated elegance, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, moody black vignette, low-key depth, soft shadow transitions, cool muted highlights, timeless understated elegance, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, warm black lighting, gentle uplifting glow, soft warm color temperature, bright professional ambience, crisp bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid orange studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, warm orange lighting, uplifting atmospheric glow, soft warm temperature, bright catalog feel, crisp bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "soft white minimalist studio backdrop, very subtle pastel tone, diffused ambient light, uncluttered seamless surface, gentle warm white lighting, uplifting glow, clean vibrant grading, crisp bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, warm black lighting, gentle uplifting glow, soft warm tone, bright professional look, soft gentle contrast, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid green studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, warm green lighting, uplifting atmospheric glow, soft warm temperature, bright catalog vibe, crisp bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, warm yellow lighting, uplifting glow, soft warm tone, bright professional presentation, crisp bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, dramatic high-contrast black tones, strong side lighting, deep sharp shadows, bold dynamic contrast, subtle muted undertones, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, dramatic high-contrast black tones, stark side lighting, deep shadows, subtle muted ambience, passive flat lighting, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, dramatic high-contrast black tones, strong side lighting, deep shadows, sophisticated upscale ambience, passive flat lighting, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, dramatic high-contrast black tones, stark side lighting, deep sharp shadows, classic timeless elegance, passive flat lighting, empty center space for product placement"
+  }
+]

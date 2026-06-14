@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall‑to‑floor fabric, soft warm lighting, subtle central spotlight, gentle gradient glow, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean white studio wall, soft dark‑to‑light gradient, balanced exposure, warm white illumination, gentle central spotlight, smooth seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, warm black lighting, subtle central spotlight, muted gradient transition, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "clean black studio wall, dark‑to‑light gradient, balanced exposure, warm black glow, refined central spotlight, flawless seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black cyclorama, seamless fabric backdrop, warm black ambience, subtle central spotlight, soft gradient fade, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor fabric, warm white illumination, gentle central spotlight, smooth gradient wash, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid white cyclorama, flawless seamless backdrop, cozy white lighting, understated central spotlight, delicate gradient diffusion, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean orange studio wall, soft dark‑to‑light gradient, balanced exposure, warm orange glow, precise central spotlight, immaculate seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "professional orange studio wall, subtle gradient from shadow to light, warm orange illumination, focused central spotlight, pristine seamless backdrop, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "clean white studio wall, gentle dark‑to‑light gradient, balanced lighting, warm white ambience, refined central spotlight, seamless polished surface, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor fabric, warm white lighting, subtle central spotlight, soft gradient transition, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean white studio wall, smooth dark‑to‑light gradient, balanced exposure, cozy white illumination, gentle central spotlight, flawless seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "clean orange studio wall, elegant gradient from deep to light, warm orange lighting, soft central spotlight, immaculate seamless backdrop, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid white cyclorama, seamless polished fabric, understated white glow, refined central spotlight, subtle gradient veil, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor backdrop, warm green illumination, gentle central spotlight, muted gradient flow, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "clean green studio wall, soft dark‑to‑light gradient, balanced exposure, warm green glow, precise central spotlight, flawless seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid blue cyclorama, seamless fabric backdrop, warm blue lighting, subtle central spotlight, smooth gradient wash, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor fabric, warm green ambience, gentle central spotlight, soft gradient transition, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid white cyclorama, seamless polished surface, warm white illumination, refined central spotlight, delicate gradient haze, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "clean white studio wall, subtle dark‑to‑light gradient, balanced lighting, warm white ambience, precise central spotlight, immaculate seamless backdrop, empty center space for product placement"
+  }
+]

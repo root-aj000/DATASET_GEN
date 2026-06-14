@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor, subtle central spotlight, warm ambient highlights, smooth matte finish, soft gradient glow, empty center space for product"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, vibrant modern lighting, bright dynamic glow, clean color grading, gentle gradient, empty center space for product"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, crisp central spotlight, bold contrast, bright dynamic glow, smooth matte surface, subtle gradient, empty center space for product"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, vibrant orange tones, bright dynamic glow, sleek matte finish, soft gradient transition, empty center space for product"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, crisp central spotlight, bold contrast, vivid orange glow, clean matte surface, gentle gradient, empty center space for product"
+  },
+  {
+    "id": 6,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient from dark to light, balanced exposure, central soft spotlight, warm ambient highlights, smooth matte finish, empty center space for product"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, vibrant blue tones, bright dynamic glow, sleek matte surface, soft gradient, empty center space for product"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, vivid blue lighting, clean color grading, smooth matte finish, gentle gradient, empty center space for product"
+  },
+  {
+    "id": 9,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient dark to light, balanced exposure, central spotlight, warm highlights, sleek matte surface, empty center space for product"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, vibrant orange glow, bright dynamic lighting, smooth matte finish, soft gradient, empty center space for product"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, energetic blue tones, bright modern lighting, clean matte surface, gentle gradient, empty center space for product"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor, subtle central spotlight, vivid red tones, bright dynamic glow, sleek matte finish, soft gradient, empty center space for product"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor, subtle central spotlight, vibrant yellow hue, bright glow, smooth matte surface, gentle gradient, empty center space for product"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, energetic blue lighting, clean color grading, sleek matte finish, soft gradient, empty center space for product"
+  },
+  {
+    "id": 15,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused atmospheric light, gentle central spotlight, subtle gradient, smooth matte surface, empty center space for product"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, subtle central spotlight, bright white tones, clean lighting, smooth matte finish, soft gradient, empty center space for product"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, low‑key central spotlight, moody dark tones, subtle shadow transitions, sleek matte finish, gentle gradient, empty center space for product"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, subtle central spotlight, mysterious dark vignette, soft shadow transition, smooth matte surface, understated gradient, empty center space for product"
+  },
+  {
+    "id": 19,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient dark to light, low‑key lighting, subtle shadow transition, sleek matte finish, gentle central spotlight, empty center space for product"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor, subtle central spotlight, moody dark red vignette, soft shadow transition, smooth matte surface, gentle gradient, empty center space for product"
+  }
+]

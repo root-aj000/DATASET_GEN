@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "clean professional brown studio wall, soft linear gradient from dark to light, warm brown lighting, gentle uplifting glow, balanced exposure, high‑end seamless cyclorama, subtle central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean professional brown studio wall, soft gradient dark to light, warm inviting lighting, subtle atmospheric glow, precise balanced exposure, seamless cyclorama backdrop, central soft spotlight, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "minimalist soft white backdrop, ultra‑light pastel tone, diffused ambient lighting, gentle warm glow, balanced exposure, seamless studio wall, subtle central illumination, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "clean professional black studio wall, soft gradient from deep to light, warm black lighting, subtle atmospheric glow, balanced exposure, seamless cyclorama, gentle central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "clean professional white studio wall, smooth gradient dark to light, warm white illumination, soft uplifting glow, balanced exposure, high‑quality seamless backdrop, precise central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, soft balanced lighting, gentle gradient transition, refined professional finish, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, dramatic high‑contrast lighting, directional side light, deep shadows, bold red tones, subtle central focus, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, soft flat lighting, minimal shadows, muted red undertones, gentle central illumination, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, high‑contrast black lighting, directional side light, sharp shadows, bold depth, subtle central focus, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid red cyclorama, seamless backdrop, soft central spotlight, balanced warm lighting, subtle red gradient, contemporary commercial feel, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid black cyclorama, seamless backdrop, subtle central spotlight, soft gradient transition, modern balanced lighting, clean professional atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor backdrop, dramatic green lighting, directional side light, deep shadows, muted tones, subtle central focus, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid red cyclorama, seamless backdrop, flat passive lighting, very subtle illumination, muted atmosphere, understated presentation, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor, soft central spotlight, gentle gradient shift, contemporary studio finish, clean professional look, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid black cyclorama, seamless backdrop, flat passive lighting, subtle smooth finish, minimal shadows, refined minimalist style, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor, high‑contrast orange lighting, directional side light, deep shadows, bold dynamic contrast, crisp central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid red cyclorama, seamless backdrop, flat lighting, very subtle illumination, muted red tone, understated studio ambience, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid black cyclorama, seamless backdrop, flat passive lighting, subtle smooth illumination, minimal shadows, clean refined aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "clean professional blue studio wall, soft gradient dark to light, cool blue lighting, balanced exposure, smooth seamless backdrop, subtle central illumination, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "clean professional white studio wall, smooth gradient dark to light, neutral white lighting, balanced exposure, high‑quality seamless backdrop, precise central spotlight, empty center space for product placement"
+  }
+]

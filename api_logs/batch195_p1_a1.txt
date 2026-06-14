@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, stark side lighting, deep shadows, muted cool tones, faint neon back‑glow, modern high‑contrast atmosphere, soft gradient horizon, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall‑to‑floor backdrop, soft central spotlight, balanced gentle contrast, smooth gradient transition, cool moody highlights, muted dimmed tones, subtle neon edge, contemporary commercial polish, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall‑to‑floor backdrop, subtle spotlight, understated flat lighting, clean balanced finish, muted atmospheric depth, faint neon rim, modern catalog‑ready look, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall‑to‑floor backdrop, central spotlight, dramatic side lighting, deep crimson shadows, muted cool undertones, faint neon accent, modern high‑contrast vibe, soft gradient fade, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, subtle spotlight, bold purple contrast, directional side light, deep shadows, elegant muted hues, faint neon edge, upscale catalog finish, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "clean professional black studio wall, linear dark‑to‑light gradient, gentle balanced exposure, subtle central spotlight, high‑contrast shadows, cool moody highlights, faint neon glow, minimalist sophisticated feel, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "clean professional black studio wall, linear dark‑to‑light gradient, balanced exposure, soft spotlight, natural white‑balanced light, even color grading, subtle neon hint, contemporary commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid orange studio cyclorama, seamless wall‑to‑floor backdrop, central spotlight, dramatic orange contrast, directional side light, deep shadows, neutral white‑balanced exposure, faint neon edge, modern commercial polish, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, subtle spotlight, bold purple contrast, balanced side lighting, deep shadows, precise white‑balanced exposure, faint neon rim, flawless studio finish, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "minimalist soft red backdrop, pastel flat tone, diffused ambient light, subtle central spotlight, crisp contrast, refined professional look, gentle neon accent, timeless elegant presentation, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall‑to‑floor backdrop, central spotlight, bold red contrast, strong side lighting, deep shadows, precise white‑balanced exposure, faint neon glow, polished commercial feel, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall‑to‑floor backdrop, subtle spotlight, dramatic black contrast, directional side light, deep shadows, balanced white‑balanced lighting, faint neon edge, modern commercial atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall‑to‑floor backdrop, soft central spotlight, gentle contrast, smooth gradient, cool moody highlights, subtle neon hint, minimalist high‑end aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, central spotlight, striking purple contrast, side lighting, deep shadows, balanced white‑balanced light, faint neon rim, professional social‑friendly finish, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "clean professional red studio wall, dark‑to‑light linear gradient, balanced exposure, subtle central spotlight, bold red contrast, directional side light, deep shadows, faint neon accent, refined commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, central spotlight, dramatic purple contrast, strong side lighting, deep shadows, even white‑balanced exposure, faint neon glow, modern catalog polish, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional black studio wall, dark‑to‑light gradient, balanced exposure, subtle spotlight, high‑contrast shadows, cool moody highlights, faint neon edge, minimalist commercial aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional red studio wall, dark‑to‑light gradient, balanced exposure, central spotlight, bold red contrast, directional side light, deep shadows, faint neon accent, contemporary commercial polish, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "minimalist soft purple backdrop, pastel flat tone, diffused atmospheric light, subtle central spotlight, vibrant purple energy, bright modern glow, warm ambient highlights, faint neon edge, high‑end commercial style, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "minimalist soft purple backdrop, pastel flat tone, diffused atmospheric light, central spotlight, vibrant purple vibrancy, bright modern accents, warm highlights, immaculate polished wall, flawless symmetry, empty center space for product placement"
+  }
+]

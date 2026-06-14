@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor, soft central spotlight, subtle low‑key shadows, moody dark red vignette, muted crimson tones, gentle gradient to black, professional studio lighting, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "rich red studio cyclorama, uniform seamless surface, delicate central light, low‑key depth, dark red vignette, cool muted hues, faint gradient toward shadow, refined commercial lighting, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid grey cyclorama, seamless wall‑to‑floor, subtle central spotlight, soft low‑key shadows, moody dark grey vignette, muted slate tones, smooth gradient to charcoal, high‑end studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "professional blue studio wall, linear gradient from deep navy to soft sky, balanced exposure, quiet central spotlight, low‑key blue vignette, muted cool tones, gentle shadow transition, clean commercial lighting, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "minimalist black backdrop, pastel‑toned flat surface, diffused ambient light, subtle low‑key vignette, dark shadow feathering, muted ebony hue, soft gradient to gray, calm studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor, dramatic side lighting, sharp deep shadows, high‑contrast black tones, stark directional light, refined gradient to dark gray, professional studio atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "solid blue cyclorama, seamless surface, strong side lighting, crisp deep shadows, high‑contrast navy tones, subtle gradient to midnight, polished commercial lighting, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean white studio wall, linear gradient from warm ivory to bright white, balanced soft lighting, subtle central highlight, pristine neutral palette, gentle shadow roll, high‑quality photographic backdrop, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "soft blue pastel backdrop, diffuse ambient light, subtle gradient to pale sky, quiet low‑key vignette, muted cool hue, smooth shadow transition, studio‑grade illumination, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "soft blue pastel cyclorama, even white‑balanced studio light, natural gradient toward light gray, calm low‑key shadows, balanced cool tones, refined commercial lighting, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "professional blue wall, gentle gradient from deep teal to light cyan, balanced exposure, subtle central light, low‑key shadows, muted blue‑gray palette, clean studio ambiance, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "blue studio wall, soft linear gradient dark to light, even studio lighting, muted teal highlights, understated shadow roll, refined commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "clean white wall, subtle gradient from warm cream to crisp white, balanced studio lighting, soft central highlight, muted ivory tone, gentle shadow edge, professional photographic backdrop, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "solid black cyclorama, seamless surface, low‑key central spotlight, dark black vignette, muted charcoal highlights, gentle gradient to deep gray, refined studio illumination, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "black cyclorama, seamless wall, crisp central spotlight, bold contrast, dark vignette, muted onyx tones, subtle gradient to shadow, high‑end commercial lighting, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "black studio cyclorama, seamless surface, passive flat lighting, soft low‑key shadows, muted dark tones, gentle gradient toward gray, calm professional illumination, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "black cyclorama, seamless wall‑to‑floor, understated flat lighting, subtle shadow feather, muted ebony hue, faint gradient to charcoal, refined studio ambience, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "professional grey wall, linear gradient from deep slate to light ash, balanced exposure, low‑key vignette, muted gray tones, soft shadow transition, clean commercial lighting, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "soft purple pastel backdrop, diffused ambient light, subtle dark purple vignette, muted lavender hue, gentle gradient to pale lilac, quiet shadow roll, studio‑grade illumination, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium black cyclorama, seamless surface, gentle central spotlight, soft contrast, low‑key black vignette, muted dark gray highlights, subtle gradient to deep charcoal, approachable studio lighting, empty center space for product placement"
+  }
+]

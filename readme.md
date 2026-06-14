@@ -109,3 +109,6 @@ python main.py validate generated_datasets/dataset.csv
 
 # List available tasks
 python main.py tasks
+
+
+for split in val train test; do     echo "Processing $split...";     aj run prompt  ${split}.csv; done

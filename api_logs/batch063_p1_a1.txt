@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "soft red pastel backdrop, diffused atmospheric ambient light, subtle gradient, central soft spotlight, side dramatic lighting, deep shadows, ultra‑smooth matte finish, sleek professional surface, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "solid black cyclorama, seamless wall‑to‑floor, subtle central spotlight, low key ambient glow, stark side lighting, crisp shadows, matte surface, ultra‑smooth finish, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "solid deep blue cyclorama, seamless wall‑to‑floor, gentle central highlight, cool side lighting, smooth shadows, matte finish, refined professional surface, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "solid black cyclorama, seamless wall‑to‑floor, soft central illumination, high‑contrast side light, pronounced shadows, ultra‑smooth matte surface, sophisticated minimal backdrop, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "solid rich red cyclorama, seamless wall‑to‑floor, subtle spotlight, dramatic side lighting, deep shadows, matte finish, sleek professional surface, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "solid black cyclorama, seamless wall‑to‑floor, gentle central glow, low key side lighting, soft shadows, ultra‑smooth matte surface, clean commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "solid orange cyclorama, seamless wall‑to‑floor, focused central spotlight, bold side lighting, strong shadows, matte finish, polished professional surface, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "solid deep blue cyclorama, seamless wall‑to‑floor, subtle central highlight, dramatic side light, crisp shadows, ultra‑smooth matte surface, refined studio backdrop, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "professional blue wall, soft gradient from dark to light, balanced exposure, gentle ambient light, quiet side highlights, smooth shadows, sleek matte surface, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "solid blue cyclorama, seamless wall‑to‑floor, central spotlight, balanced soft lighting, subtle shadows, ultra‑smooth matte finish, high‑end professional backdrop, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "solid orange cyclorama, seamless wall‑to‑floor, subtle central illumination, gentle side light, muted shadows, matte surface, polished commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "solid blue cyclorama, seamless wall‑to‑floor, soft central spotlight, cool side lighting, delicate shadows, sleek matte finish, upscale catalog quality, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "solid black cyclorama, seamless wall‑to‑floor, perfectly balanced soft lighting, uniform exposure, subtle shadows, matte surface, professional studio quality, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "soft white pastel backdrop, diffused ambient light, gentle gradient, central soft spotlight, balanced lighting, faint shadows, ultra‑smooth matte finish, minimalist professional look, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "soft blue pastel backdrop, diffused atmospheric light, subtle gradient, central gentle spotlight, balanced illumination, light shadows, sleek matte surface, timeless elegant backdrop, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "professional blue wall, gradient dark‑to‑light, balanced exposure, soft ambient lighting, muted side highlights, smooth shadows, refined matte finish, clean commercial backdrop, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "professional blue wall, gradient dark‑to‑light, balanced exposure, soft ambient light, subtle side highlights, gentle shadows, sleek matte surface, contemporary studio backdrop, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "soft white pastel backdrop, diffused ambient light, subtle gradient, central soft illumination, balanced lighting, faint shadows, ultra‑smooth matte finish, modern minimalist backdrop, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "solid blue cyclorama, seamless wall‑to‑floor, soft central spotlight, balanced lighting, subtle shadows, matte surface, professional commercial quality, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "soft blue pastel backdrop, diffused ambient light, gentle gradient, central soft spotlight, balanced illumination, light shadows, sleek matte finish, contemporary catalog style, empty center space for product placement"
+  }
+]

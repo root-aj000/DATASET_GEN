@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall-to-floor, soft warm yellow lighting, gentle uplifting glow, balanced natural illumination, central spotlight with subtle falloff, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid green studio cyclorama, seamless wall-to-floor, soft warm green lighting, gentle uplifting glow, balanced natural illumination, central spotlight with smooth falloff, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid white studio cyclorama, seamless wall-to-floor, soft warm white lighting, gentle uplifting glow, balanced natural illumination, central spotlight with subtle falloff, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall-to-floor, soft warm yellow lighting, gentle uplifting glow, subtle mysterious light transitions, smooth shadow gradients, central spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall-to-floor, soft warm yellow lighting, gentle uplifting glow, balanced natural illumination, central spotlight with soft falloff, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid white studio cyclorama, seamless wall-to-floor, soft warm white lighting, gentle uplifting glow, balanced natural illumination, central spotlight with soft falloff, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 7,
+    "background_prompt": "soft pastel white studio backdrop, diffused ambient light, subtle warm glow, balanced exposure, central soft spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 8,
+    "background_prompt": "professional blue studio wall, linear gradient dark-to-light, soft balanced exposure, warm blue lighting, gentle ambient glow, central spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 9,
+    "background_prompt": "soft pastel blue studio backdrop, diffused ambient light, balanced soft illumination, subtle warm glow, central soft spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 10,
+    "background_prompt": "professional grey studio wall, linear gradient dark-to-light, balanced exposure, cool grey lighting, gentle ambient glow, central spotlight, subtle contrast, empty center space for product"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid blue studio cyclorama, seamless wall-to-floor, cool blue lighting, balanced soft illumination, gentle central spotlight, subtle contrast, empty center space for product"
+  },
+  {
+    "id": 12,
+    "background_prompt": "soft pastel grey studio backdrop, diffused ambient light, balanced soft illumination, subtle warm glow, central soft spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 13,
+    "background_prompt": "soft pastel white studio backdrop, diffused ambient light, balanced soft illumination, subtle warm glow, central soft spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 14,
+    "background_prompt": "soft pastel blue studio backdrop, diffused ambient light, balanced soft illumination, subtle warm glow, central soft spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 15,
+    "background_prompt": "professional blue studio wall, linear gradient dark-to-light, balanced exposure, cool blue lighting, gentle ambient glow, central spotlight, subtle contrast, empty center space for product"
+  },
+  {
+    "id": 16,
+    "background_prompt": "professional white studio wall, linear gradient dark-to-light, balanced exposure, warm white lighting, gentle ambient glow, central spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 17,
+    "background_prompt": "soft pastel blue studio backdrop, diffused ambient light, balanced soft illumination, subtle warm glow, central soft spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 18,
+    "background_prompt": "soft pastel grey studio backdrop, diffused ambient light, balanced soft illumination, subtle warm glow, central soft spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 19,
+    "background_prompt": "professional green studio wall, linear gradient dark-to-light, balanced exposure, soft green lighting, gentle ambient glow, central spotlight, crisp contrast, empty center space for product"
+  },
+  {
+    "id": 20,
+    "background_prompt": "soft pastel grey studio backdrop, diffused ambient light, balanced soft illumination, subtle warm glow, central soft spotlight, crisp contrast, empty center space for product"
+  }
+]

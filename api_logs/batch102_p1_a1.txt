@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant low‑key glow, warm ambient highlights, high‑contrast dark tones, polished finish, symmetric composition, professional catalog lighting"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant modern lighting accents, bright dynamic glow, clean color grading, warm highlights, cinematic low‑key atmosphere, flawless polished wall"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, classic timeless feel, understated elegant presentation, refined background quality, warm ambient highlights, high‑contrast dark surface, immaculate polished wall"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic purple tones, modern lighting accents, bright dynamic glow, warm ambient highlights, cinematic low‑key atmosphere, flawless polished surface"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, sleek minimalist sophistication, understated high‑end design, contemporary professional backdrop, warm ambient highlights, crisp bold contrast, flawless polished wall"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid orange studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic orange tones, modern lighting accents, bright dynamic glow, warm ambient highlights, cinematic low‑key background, flawless polished wall"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, standard professional social‑friendly presentation, broad appeal, clean balanced finish, warm ambient highlights, crisp bold contrast, immaculate polished wall"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid orange studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, raw industrial texture, unconventional moody dramatic shadows, vibrant orange tones, modern lighting accents, bright dynamic glow, warm highlights, flawless polished surface"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic red tones, modern lighting accents, bright dynamic glow, warm ambient highlights, cinematic low‑key atmosphere, flawless polished wall"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant energetic yellow tones, modern lighting accents, bright dynamic glow, warm ambient highlights, high‑contrast cinematic backdrop, immaculate polished wall"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, subtle mysterious light transitions, vibrant purple tones, modern lighting accents, bright dynamic glow, warm highlights, flawless polished wall"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, sleek minimalist sophistication, understated high‑end design, contemporary professional backdrop, warm ambient highlights, crisp bold contrast, immaculate polished wall"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid blue studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, vibrant energetic blue tones, modern lighting accents, bright dynamic glow, warm ambient highlights, cinematic low‑key atmosphere, flawless polished surface"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, classic timeless backdrop, understated elegant presentation, refined subtle background, warm ambient highlights, bright dynamic glow, immaculate polished wall"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid white studio cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant energetic white tones, modern lighting accents, bright dynamic glow, warm ambient highlights, high‑contrast subtle shading, flawless polished surface"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, standard professional social‑friendly presentation, broad appeal, clean balanced finish, warm ambient highlights, crisp bold contrast, immaculate polished wall"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid orange studio cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, sleek minimalist sophistication, understated high‑end design, contemporary professional backdrop, warm ambient highlights, crisp bold contrast, flawless polished wall"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, classic timeless backdrop, understated elegant presentation, refined subtle background, warm ambient highlights, bright dynamic glow, immaculate polished wall"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, moody mysterious vignette, low‑key lighting depth, subtle shadow transitions, cool muted tones, cinematic atmosphere, flawless polished surface"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, empty center space for product placement, moody mysterious vignette, low‑key depth, subtle shadow transitions, cool muted tones, crisp bold contrast, immaculate polished wall"
+  }
+]

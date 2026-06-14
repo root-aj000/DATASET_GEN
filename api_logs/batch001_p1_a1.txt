@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "clean professional orange studio wall, soft linear gradient dark to light, balanced exposure, warm cheerful lighting, subtle out-of-frame window shadow, timeless polished backdrop, perfectly symmetric composition, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, warm cheerful lighting, soft atmospheric glow, subtle window shadow, sleek high-end aesthetic, perfectly balanced composition, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, dramatic high-contrast dark orange tones, strong side lighting, deep sharp shadows, muted cool highlights, industrial textured feel, bold visual depth, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, balanced soft lighting, uniform exposure, pristine polished surface, refined timeless backdrop, perfectly symmetrical composition, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "minimalist soft orange pastel backdrop, subtle flat tone, diffused atmospheric ambient light, gentle balanced exposure, refined elegant feel, understated premium presentation, smooth seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, crisp bold contrast, bright professional highlights, warm ambient glow, subtle window shadow, high-end minimalist aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, subtle central spotlight, clean balanced soft lighting, pristine exposure, subtle window shadow, contemporary gradient vibe, sleek professional finish, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "minimalist soft grey pastel backdrop, subtle flat tone, diffused atmospheric ambient light, balanced white-balanced studio exposure, refined premium feel, smooth seamless wall, subtle window shadow, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "minimalist soft brown pastel backdrop, subtle flat tone, diffused atmospheric ambient light, balanced studio exposure, classic timeless quality, smooth seamless surface, subtle window shadow, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid black cyclorama, seamless wall-to-floor, subtle central spotlight, low-key moody lighting, subtle shadow transitions, atmospheric depth, refined professional finish, subtle window shadow, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, cheerful warm lighting, gentle uplifting glow, bright professional highlights, crisp bold contrast, refined high-end aesthetic, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean professional orange studio wall, soft linear gradient dark to light, balanced exposure, warm inviting ambiance, subtle window shadow, timeless polished backdrop, perfectly symmetric composition, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall-to-floor, subtle central spotlight, cheerful warm lighting, soft atmospheric glow, bright professional highlights, refined timeless backdrop, perfectly balanced composition, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, warm cheerful lighting, soft uplifting glow, contemporary gradient vibe, sleek high-end finish, perfectly balanced composition, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, subtle central spotlight, cheerful warm white lighting, gentle uplifting glow, bright professional ambience, refined timeless backdrop, perfectly symmetric composition, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "minimalist soft yellow pastel backdrop, subtle flat tone, diffused atmospheric ambient light, warm uplifting glow, balanced exposure, elegant premium feel, smooth seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, subtle central spotlight, sleek minimalist lighting, balanced soft exposure, refined high-end aesthetic, subtle window shadow, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, dramatic high-contrast dark orange tones, strong side lighting, deep shadows, muted cool highlights, soft gentle transition, upscale premium feel, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "minimalist soft blue pastel backdrop, subtle flat tone, diffused atmospheric ambient light, balanced soft lighting, pristine exposure, classic professional elegance, smooth seamless wall, subtle window shadow, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient dark to light, balanced exposure, reliable blue lighting, pristine uniform illumination, refined upscale aesthetic, subtle window shadow, perfectly symmetric composition, empty center space for product placement"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient from dark to light, balanced exposure, subtle central spotlight, seamless cyclorama, ultra‑smooth matte finish, gentle reflections, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "minimalist soft grey backdrop, very subtle pastel tone, diffused atmospheric ambient light, seamless wall‑to‑floor surface, matte finish, delicate shadows, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid blue studio cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, balanced illumination, ultra‑smooth matte surface, faint light fall‑off, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "clean professional blue studio wall, soft gradient from dark to light, even exposure, central soft spotlight, seamless matte cyclorama, subtle surface sheen, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "sleek minimalist blue studio wall, soft linear gradient, balanced lighting, refined central highlight, seamless matte surface, understated elegance, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "clean professional white studio wall, soft gradient from dark to light, neutral balanced exposure, gentle central spotlight, seamless cyclorama, smooth matte finish, subtle reflections, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused atmospheric light, seamless wall‑to‑floor surface, ultra‑smooth matte, delicate shadow edge, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean professional grey studio wall, soft gradient from dark to light, balanced exposure, gentle central illumination, seamless cyclorama, matte finish, faint reflective tone, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid blue cyclorama, vibrant energetic tone, bright dynamic glow, subtle central spotlight, seamless wall‑to‑floor backdrop, smooth matte surface, controlled contrast, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid purple cyclorama, vivid energetic hue, dynamic modern lighting, soft central highlight, seamless backdrop, ultra‑smooth matte finish, subtle contrast, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid blue cyclorama, vibrant blue tones, bright modern accents, central spotlight, seamless wall‑to‑floor surface, refined matte texture, balanced contrast, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid blue cyclorama, vivid blue lighting, smooth matte backdrop, subtle spotlight, seamless surface, gentle gradient transition, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid blue cyclorama, vibrant blue ambience, soft flat lighting, seamless wall‑to‑floor matte surface, minimal contrast, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid blue cyclorama, energetic blue tones, bright modern glow, central spotlight, seamless matte backdrop, smooth surface, refined contrast, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid purple cyclorama, vibrant purple hue, dynamic lighting accents, subtle central highlight, seamless matte surface, gentle contrast, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid blue cyclorama, energetic blue palette, bright modern lighting, central spotlight, seamless matte finish, soft gradient fall‑off, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid blue cyclorama, vibrant blue tone, soft gentle contrast, balanced light transition, seamless wall‑to‑floor backdrop, matte texture, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid white cyclorama, vibrant white tones, bright modern lighting, subtle central spotlight, seamless matte surface, clean high‑key illumination, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid blue cyclorama, sleek minimalist blue backdrop, balanced lighting, central soft highlight, seamless matte finish, subtle texture, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid blue cyclorama, vibrant blue ambience, modern lighting accents, central spotlight, seamless wall‑to‑floor matte surface, refined contrast, empty center space for product placement"
+  }
+]

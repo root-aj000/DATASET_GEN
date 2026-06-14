@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean professional green studio wall, soft linear gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "clean professional grey studio wall, soft linear gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "clean professional orange studio wall, soft linear gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "minimalist soft green backdrop, pastel tone, diffused atmospheric ambient light, seamless wall, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused atmospheric ambient light, seamless wall, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "soft blue backdrop, pastel tone, diffused ambient light, subtle central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "soft grey backdrop, pastel tone, diffused ambient light, subtle central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "clean professional white studio wall, soft gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "soft green backdrop, pastel tone, diffused ambient light, subtle central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional grey studio wall, soft gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid green cyclorama, seamless wall-to-floor, subtle central spotlight, balanced exposure, soft gradient, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "clean professional blue studio wall, soft gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "minimalist soft white backdrop, pastel tone, diffused ambient light, subtle lighting, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "clean professional grey studio wall, soft gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "clean professional white studio wall, soft gradient dark to light, balanced exposure, gentle spotlight, flawless seamless surface, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional grey studio wall, soft gradient dark to light, balanced exposure, central spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional white studio wall, soft gradient dark to light, balanced exposure, gentle spotlight, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, balanced exposure, soft gradient, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, balanced exposure, soft gradient, empty center space for product placement"
+  }
+]

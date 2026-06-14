@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid brown cyclorama, seamless wall-to-floor backdrop, subtle central spotlight, soft balanced illumination, gentle gradient from warm brown to light, quiet shadows, empty center space for product"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean professional grey studio wall, smooth gradient dark to light, soft balanced exposure, central spotlight, even white‑balanced light, subtle shadows, empty center space for product"
+  },
+  {
+    "id": 3,
+    "background_prompt": "clean professional blue studio wall, linear gradient dark to light, balanced soft lighting, central spotlight, even white‑balanced illumination, muted shadows, empty center space for product"
+  },
+  {
+    "id": 4,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused ambient light, subtle gradient, gentle central illumination, delicate shadows, empty center space for product"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor, subtle central spotlight, soft balanced lighting, warm grey gradient, quiet shadow transition, empty center space for product"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor backdrop, soft central spotlight, even neutral lighting, faint gradient to ivory, subtle shadows, empty center space for product"
+  },
+  {
+    "id": 7,
+    "background_prompt": "clean professional white studio wall, gradient dark to light, balanced soft exposure, central spotlight, neutral white light, gentle shadows, empty center space for product"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean professional white studio wall, subtle gradient, balanced lighting, central spotlight, soft white illumination, muted shadows, empty center space for product"
+  },
+  {
+    "id": 9,
+    "background_prompt": "minimalist soft white backdrop, pastel hue, diffused atmospheric light, gentle gradient, smooth shadow edge, empty center space for product"
+  },
+  {
+    "id": 10,
+    "background_prompt": "minimalist soft blue backdrop, pastel hue, diffused ambient light, gentle gradient, soft shadows, empty center space for product"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional blue studio wall, gradient dark to light, balanced illumination, central spotlight, even light, subtle shadows, empty center space for product"
+  },
+  {
+    "id": 12,
+    "background_prompt": "clean professional white studio wall, gradient dark to light, balanced soft lighting, central spotlight, neutral tones, faint shadows, empty center space for product"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor, subtle central spotlight, soft balanced light, muted grey gradient, gentle shadows, empty center space for product"
+  },
+  {
+    "id": 14,
+    "background_prompt": "clean professional blue studio wall, gradient dark to light, balanced soft lighting, central spotlight, subtle shadows, empty center space for product"
+  },
+  {
+    "id": 15,
+    "background_prompt": "clean professional white studio wall, gradient dark to light, balanced soft illumination, central spotlight, refined shadows, empty center space for product"
+  },
+  {
+    "id": 16,
+    "background_prompt": "minimalist soft blue backdrop, pastel tone, diffused ambient light, subtle gradient, elegant shadow, empty center space for product"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional white studio wall, gradient dark to light, balanced soft lighting, central spotlight, subtle shadows, empty center space for product"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid grey cyclorama, seamless wall-to-floor, central spotlight, balanced soft lighting, gentle grey gradient, subtle shadows, empty center space for product"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid white cyclorama, seamless wall-to-floor, bright central spotlight, vibrant white glow, soft balanced lighting, faint shadow rim, empty center space for product"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid orange cyclorama, seamless wall-to-floor, warm central spotlight, orange gradient, soft balanced illumination, gentle shadows, empty center space for product"
+  }
+]

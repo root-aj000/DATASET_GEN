@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant black tones, bright dynamic glow, warm ambient highlights, soft gradient edges, professional studio lighting, gentle shadow rim"
+  },
+  {
+    "id": 2,
+    "background_prompt": "solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, energetic blue hues, vivid modern accents, bright dynamic glow, warm ambient highlights, soft gradient transition, studio-quality lighting"
+  },
+  {
+    "id": 3,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant black tones, bright dynamic glow, warm ambient highlights, soft gradient fade, clean commercial lighting, gentle rim shadow"
+  },
+  {
+    "id": 4,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, deep black backdrop, bright dynamic glow, warm highlights, smooth gradient, professional studio light, faint shadow border"
+  },
+  {
+    "id": 5,
+    "background_prompt": "solid blue cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, bold blue shade, bright dynamic glow, warm highlights, soft gradient flow, high‑end studio illumination, subtle shadow edge"
+  },
+  {
+    "id": 6,
+    "background_prompt": "solid red cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vivid red tones, bright dynamic glow, warm ambient highlights, gentle gradient, clean studio lighting, faint surrounding shadow"
+  },
+  {
+    "id": 7,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, energetic black depth, bright dynamic glow, warm highlights, soft gradient transition, precise studio lighting, delicate shadow rim"
+  },
+  {
+    "id": 8,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, timeless black finish, bright dynamic glow, warm ambient highlights, smooth gradient, professional studio illumination, subtle shadow border"
+  },
+  {
+    "id": 9,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, classic black tone, bright dynamic glow, warm highlights, soft gradient fade, studio‑grade lighting, gentle rim shadow"
+  },
+  {
+    "id": 10,
+    "background_prompt": "solid purple cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant purple hue, bright dynamic glow, warm ambient highlights, smooth gradient transition, high‑quality studio light, soft shadow edge"
+  },
+  {
+    "id": 11,
+    "background_prompt": "solid purple cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, sleek purple backdrop, bright dynamic glow, warm highlights, soft gradient flow, professional studio lighting, faint surrounding shadow"
+  },
+  {
+    "id": 12,
+    "background_prompt": "solid yellow cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, energetic yellow tone, bright dynamic glow, warm ambient highlights, gentle gradient, clean studio illumination, subtle shadow rim"
+  },
+  {
+    "id": 13,
+    "background_prompt": "solid red cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant red shade, bright dynamic glow, warm highlights, soft gradient transition, professional studio lighting, delicate shadow edge"
+  },
+  {
+    "id": 14,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, sophisticated black finish, bright dynamic glow, warm highlights, smooth gradient, high‑end studio light, faint rim shadow"
+  },
+  {
+    "id": 15,
+    "background_prompt": "solid red cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, classic red tone, subtle flat lighting, warm ambient highlights, soft gradient, minimalist studio backdrop, gentle shadow"
+  },
+  {
+    "id": 16,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, premium black backdrop, bright dynamic glow, warm highlights, smooth gradient, professional studio illumination, subtle shadow border"
+  },
+  {
+    "id": 17,
+    "background_prompt": "solid white cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, crisp white surface, bright dynamic glow, warm ambient highlights, soft gradient transition, studio‑grade lighting, faint shadow edge"
+  },
+  {
+    "id": 18,
+    "background_prompt": "solid orange cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, vibrant orange hue, bright dynamic glow, warm highlights, gentle gradient, clean studio lighting, delicate rim shadow"
+  },
+  {
+    "id": 19,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, moody dark black vignette, low‑key lighting depth, subtle shadow transitions, soft gradient edge, professional studio ambience, faint atmospheric shadow"
+  },
+  {
+    "id": 20,
+    "background_prompt": "solid black cyclorama, seamless wall-to-floor, subtle central spotlight, empty center space for product placement, moody dark black vibe, low‑key depth, cool muted tones, subtle shadow transitions, soft gradient, high‑end studio lighting, gentle atmospheric shadow"
+  }
+]

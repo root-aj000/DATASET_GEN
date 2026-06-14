@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "green cyclorama, soft warm green lighting, subtle central spotlight, smooth seamless wall-to-floor, airy sky-like gradient, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "yellow cyclorama, warm yellow glow, subtle central spotlight, seamless wall-to-floor, airy sky gradient, bold contrast, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "white studio wall, soft linear gradient dark-to-light, warm white lighting, central spotlight, balanced exposure, seamless backdrop, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "blue cyclorama, warm blue lighting, subtle spotlight, seamless wall-to-floor, soft sky gradient, gentle contrast, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "green studio wall, linear dark-to-light gradient, warm green light, central spotlight, balanced exposure, seamless wall, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "yellow cyclorama, warm yellow illumination, subtle spotlight, seamless floor-to-wall, balanced light transition, soft contrast, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "white cyclorama, warm white light, subtle central spotlight, seamless backdrop, smooth gradient, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "blue cyclorama, warm blue lighting, subtle central spotlight, seamless wall-to-floor, soft sky gradient, passive flat lighting, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "green cyclorama, warm green glow, subtle spotlight, seamless backdrop, mysterious light transitions, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "blue cyclorama, warm blue lighting, subtle spotlight, seamless wall-to-floor, soft sky gradient, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "blue cyclorama, vibrant energetic blue tones, dynamic bright glow, subtle spotlight, seamless backdrop, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "orange studio wall, linear gradient dark-to-light, vibrant orange lighting, central spotlight, balanced exposure, seamless backdrop, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "orange cyclorama, vibrant orange tones, dynamic glow, subtle spotlight, seamless wall-to-floor, mysterious light transitions, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "orange studio wall, linear gradient, vibrant orange lighting, central spotlight, seamless wall, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "yellow cyclorama, vibrant energetic yellow, bright glow, subtle spotlight, seamless backdrop, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "green cyclorama, vibrant energetic green, bright glow, subtle spotlight, seamless wall, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "purple cyclorama, vibrant energetic purple, bright glow, subtle spotlight, seamless backdrop, mysterious light transitions, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "red cyclorama, vibrant energetic red, bright glow, subtle spotlight, seamless wall-to-floor, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "green cyclorama, vibrant energetic green, bright glow, subtle spotlight, seamless backdrop, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "blue cyclorama, vibrant energetic blue, bright glow, subtle spotlight, seamless wall, soft gentle contrast, empty center space for product placement"
+  }
+]

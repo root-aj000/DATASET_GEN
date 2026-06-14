@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient from dark to light, balanced exposure, seamless cyclorama, subtle neon back‑glow, central spotlight, polished symmetric surface, empty center space for product"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid yellow studio cyclorama, smooth seamless wall‑to‑floor backdrop, subtle central spotlight, warm ambient highlights, vibrant glow, polished symmetry, empty center space for product"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor surface, gentle gradient lighting, central spotlight, refined neon back‑glow, flawless polished wall, empty center space for product"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor canvas, soft directional light, central spotlight with subtle neon edge, immaculate polished finish, empty center space for product"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid orange studio cyclorama, smooth seamless backdrop, subtle central spotlight, warm radiant glow, clean gradient transition, flawless polished surface, empty center space for product"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall‑to‑floor backdrop, soft central spotlight, bright dynamic glow, warm ambient highlights, perfectly balanced exposure, empty center space for product"
+  },
+  {
+    "id": 7,
+    "background_prompt": "clean professional purple studio wall, soft linear gradient dark to light, balanced exposure, seamless cyclorama, subtle neon back‑glow, central spotlight, immaculate polish, empty center space for product"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, gentle central spotlight, understated neon edge, minimalist high‑end finish, immaculate symmetry, empty center space for product"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor surface, subtle central spotlight, vibrant neon back‑glow, balanced lighting, flawless polished wall, empty center space for product"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor canvas, soft central spotlight, refined neon accent, clean gradient lighting, perfect symmetry, empty center space for product"
+  },
+  {
+    "id": 11,
+    "background_prompt": "clean professional purple studio wall, soft linear gradient dark to light, balanced exposure, subtle central spotlight, mysterious light transitions, polished flawless surface, empty center space for product"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, gentle central spotlight, warm neon glow, immaculate polished wall, balanced gradient, empty center space for product"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall‑to‑floor canvas, subtle central spotlight, vibrant neon accent, warm ambient highlights, flawless polished surface, empty center space for product"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, soft central spotlight, understated neon back‑glow, minimalist high‑end finish, immaculate symmetry, empty center space for product"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall‑to‑floor surface, central spotlight with subtle neon edge, sleek minimalist polish, balanced lighting, empty center space for product"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, gentle central spotlight, vibrant neon glow, clean gradient transition, flawless polished finish, empty center space for product"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall‑to‑floor canvas, subtle central spotlight, intense neon back‑glow, balanced warm highlights, immaculate polished surface, empty center space for product"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall‑to‑floor backdrop, soft central spotlight, bright dynamic glow, warm ambient lighting, pristine polished wall, empty center space for product"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor surface, subtle central spotlight, vibrant neon highlight, balanced gradient lighting, flawless polished finish, empty center space for product"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall‑to‑floor backdrop, refined central spotlight, elegant neon back‑glow, upscale polished surface, balanced lighting, empty center space for product"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid white studio cyclorama, seamless wall-to-floor, warm white lighting, gentle atmospheric glow, soft gradient sky, central spotlight, balanced illumination, subtle shadows, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall-to-floor, warm purple illumination, uplifting soft glow, smooth gradient horizon, central spotlight, gentle shadows, quiet ambience, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid green studio cyclorama, seamless wall-to-floor, warm green light, soft atmospheric glow, muted gradient background, central spotlight, delicate shadows, calm tonality, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid green studio cyclorama, seamless wall-to-floor, warm green lighting, gentle uplifted glow, smooth tonal gradient, central spotlight, subtle shadow fall, refined mood, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid green studio cyclorama, seamless wall-to-floor, warm green illumination, soft atmospheric haze, gentle gradient transition, central spotlight, faint shadows, harmonious palette, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid yellow studio cyclorama, seamless wall-to-floor, warm yellow lighting, soft ambient glow, subtle gradient fade, central spotlight, balanced light diffusion, mild shadows, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall-to-floor, high‑contrast dark purple tones, dramatic side lighting, deep shadows, smooth backdrop surface, centered spotlight, refined edge, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean professional orange studio wall, soft linear gradient dark‑to‑light, balanced exposure, subtle side lighting, gentle shadows, seamless surface, central spotlight, quiet tonal depth, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor, dramatic black lighting, strong directional side light, deep shadows, smooth matte backdrop, central spotlight, refined contrast, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall-to-floor, high‑contrast dark purple tones, bold side lighting, pronounced shadows, smooth surface, central spotlight, subtle tonal transition, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid purple studio cyclorama, seamless wall-to-floor, dramatic dark purple lighting, sleek side illumination, soft shadows, uniform backdrop, central spotlight, elegant tonal balance, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor, deep black lighting, directional side light, strong shadows, smooth matte surface, central spotlight, quiet contrast, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid orange studio cyclorama, seamless wall-to-floor, bold orange lighting, dramatic side light, defined shadows, smooth backdrop, central spotlight, subtle gradient depth, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor, intense red lighting, strong side illumination, deep shadows, smooth surface, central spotlight, refined contrast, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "minimalist soft red backdrop, pastel flat tone, diffused ambient light, seamless surface, gentle illumination, subtle shadow feathering, central focus area, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor, dramatic red lighting, bold side light, deep shadows, smooth matte backdrop, central spotlight, balanced tonal lift, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional red studio wall, linear gradient dark‑to‑light, balanced exposure, soft side lighting, gentle shadows, seamless surface, central spotlight, quiet tonal harmony, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor, high‑contrast black lighting, directional side light, deep shadows, smooth matte backdrop, central spotlight, subtle tonal shift, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid red studio cyclorama, seamless wall-to-floor, strong red lighting, bold side illumination, pronounced shadows, smooth surface, central spotlight, refined contrast, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid black studio cyclorama, seamless wall-to-floor, dramatic black lighting, soft balanced side light, gentle shadows, smooth matte backdrop, central spotlight, comfortable tonal transition, empty center space for product placement"
+  }
+]

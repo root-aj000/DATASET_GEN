@@ -12,6 +12,7 @@ Supports:
 import os
 import json
 import time
+import threading
 from typing import Optional, Dict, Any, List, Union
 
 from config import (
@@ -122,6 +123,8 @@ class APIClient:
             Response content or None on failure
         """
         v = self.verbose or is_verbose()
+        thread_id = str(threading.current_thread().ident)[-4:]
+        print(f"[Thread {thread_id}] request send", flush=True)
         
         if v:
             prompt_preview = prompt[:100] + "..." if len(prompt) > 100 else prompt
@@ -141,6 +144,7 @@ class APIClient:
         # Try fallback if primary fails
         if content is None and API_TYPE_FALLBACK:
             self._log(f" ⟳ Trying fallback API: {API_TYPE_FALLBACK}")
+            print(f"[Thread {thread_id}] request send (fallback)", flush=True)
             if v:
                 debug(f"APIClient.call: primary API failed, trying fallback: {API_TYPE_FALLBACK}")
             if API_TYPE_FALLBACK == "responses":
@@ -207,11 +211,24 @@ class APIClient:
                 kwargs["extra_body"] = extra_body
 
             completion = self.client.chat.completions.create(**kwargs)
+            thread_id = str(threading.current_thread().ident)[-4:]
+            print(f"[Thread {thread_id}] req accept", flush=True)
 
             if STREAM:
                 return self._handle_chat_stream_sdk(completion)
             else:
                 content = completion.choices[0].message.content
+                
+                reasoning = getattr(completion.choices[0].message, "reasoning_content", None)
+                if reasoning:
+                    print(f"[Thread {thread_id}] thinking", flush=True)
+                    if self.verbose:
+                        print(f"[Thread {thread_id}] [Thinking] {reasoning}", flush=True)
+                        
+                print(f"[Thread {thread_id}] generating", flush=True)
+                if self.verbose and content:
+                    print(f"[Thread {thread_id}] [Generating] {content}", flush=True)
+                    
                 self._log_usage(completion)
                 return content
 
@@ -221,8 +238,15 @@ class APIClient:
 
     def _handle_chat_stream_sdk(self, completion) -> str:
         """Handle streaming from Chat Completions API (SDK)."""
+        thread_id = str(threading.current_thread().ident)[-4:]
         content_chunks = []
         reasoning_chunks = []
+        
+        has_printed_thinking = False
+        has_printed_generating = False
+        
+        thinking_buffer = ""
+        generating_buffer = ""
 
         for chunk in completion:
             if not getattr(chunk, "choices", None):
@@ -236,15 +260,49 @@ class APIClient:
             delta = chunk.choices[0].delta
 
             # Filter reasoning content (various field names)
+            reasoning_chunk = None
             if THINKING:
                 for field in ["reasoning_content", "thinking_content", "reasoning"]:
                     reasoning = getattr(delta, field, None)
                     if reasoning:
-                        reasoning_chunks.append(reasoning)
-                        continue
+                        reasoning_chunk = reasoning
+                        break
+
+            if reasoning_chunk:
+                if not has_printed_thinking:
+                    print(f"[Thread {thread_id}] thinking", flush=True)
+                    has_printed_thinking = True
+                
+                reasoning_chunks.append(reasoning_chunk)
+                
+                if self.verbose:
+                    thinking_buffer += reasoning_chunk
+                    if "\n" in thinking_buffer:
+                        lines = thinking_buffer.split("\n")
+                        for line in lines[:-1]:
+                            print(f"[Thread {thread_id}] [Thinking] {line}", flush=True)
+                        thinking_buffer = lines[-1]
 
             if delta.content is not None:
+                if not has_printed_generating:
+                    print(f"[Thread {thread_id}] generating", flush=True)
+                    has_printed_generating = True
+                
                 content_chunks.append(delta.content)
+                
+                if self.verbose:
+                    generating_buffer += delta.content
+                    if "\n" in generating_buffer:
+                        lines = generating_buffer.split("\n")
+                        for line in lines[:-1]:
+                            print(f"[Thread {thread_id}] [Generating] {line}", flush=True)
+                        generating_buffer = lines[-1]
+
+        if self.verbose:
+            if thinking_buffer:
+                print(f"[Thread {thread_id}] [Thinking] {thinking_buffer}", flush=True)
+            if generating_buffer:
+                print(f"[Thread {thread_id}] [Generating] {generating_buffer}", flush=True)
 
         content = "".join(content_chunks)
         self._log_reasoning(reasoning_chunks)
@@ -286,12 +344,29 @@ class APIClient:
                 self._log(f"        ✗ HTTP {r.status_code}: {r.text[:200]}")
                 return None
 
+            thread_id = str(threading.current_thread().ident)[-4:]
+            print(f"[Thread {thread_id}] req accept", flush=True)
+
             if STREAM:
                 return self._handle_chat_stream_raw(r)
             else:
                 data = r.json()
+                choice = data.get("choices", [{}])[0]
+                message = choice.get("message", {})
+                content = message.get("content", "")
+                reasoning = message.get("reasoning_content", message.get("thinking_content", message.get("reasoning", None)))
+                
+                if reasoning:
+                    print(f"[Thread {thread_id}] thinking", flush=True)
+                    if self.verbose:
+                        print(f"[Thread {thread_id}] [Thinking] {reasoning}", flush=True)
+                        
+                print(f"[Thread {thread_id}] generating", flush=True)
+                if self.verbose and content:
+                    print(f"[Thread {thread_id}] [Generating] {content}", flush=True)
+                    
                 self._log_usage_dict(data.get("usage", {}))
-                return data.get("choices", [{}])[0].get("message", {}).get("content", "")
+                return content
 
         except Exception as e:
             self._log(f"        ✗ Chat API: {e}")
@@ -299,8 +374,15 @@ class APIClient:
 
     def _handle_chat_stream_raw(self, response) -> str:
         """Handle streaming from Chat Completions API (raw)."""
+        thread_id = str(threading.current_thread().ident)[-4:]
         content_chunks = []
         reasoning_chunks = []
+        
+        has_printed_thinking = False
+        has_printed_generating = False
+        
+        thinking_buffer = ""
+        generating_buffer = ""
 
         for line in response.iter_lines():
             if not line:
@@ -318,17 +400,51 @@ class APIClient:
                 delta = choices[0].get("delta", {})
 
                 # Filter reasoning
+                reasoning_chunk = None
                 if THINKING:
                     for field in ["reasoning_content", "thinking_content", "reasoning"]:
                         if field in delta:
-                            reasoning_chunks.append(delta[field])
-                            continue
+                            reasoning_chunk = delta[field]
+                            break
+
+                if reasoning_chunk:
+                    if not has_printed_thinking:
+                        print(f"[Thread {thread_id}] thinking", flush=True)
+                        has_printed_thinking = True
+                    
+                    reasoning_chunks.append(reasoning_chunk)
+                    
+                    if self.verbose:
+                        thinking_buffer += reasoning_chunk
+                        if "\n" in thinking_buffer:
+                            lines = thinking_buffer.split("\n")
+                            for line in lines[:-1]:
+                                print(f"[Thread {thread_id}] [Thinking] {line}", flush=True)
+                            thinking_buffer = lines[-1]
 
                 content = delta.get("content")
                 if content:
+                    if not has_printed_generating:
+                        print(f"[Thread {thread_id}] generating", flush=True)
+                        has_printed_generating = True
+                    
                     content_chunks.append(content)
+                    
+                    if self.verbose:
+                        generating_buffer += content
+                        if "\n" in generating_buffer:
+                            lines = generating_buffer.split("\n")
+                            for line in lines[:-1]:
+                                print(f"[Thread {thread_id}] [Generating] {line}", flush=True)
+                            generating_buffer = lines[-1]
             except json.JSONDecodeError:
                 continue
+
+        if self.verbose:
+            if thinking_buffer:
+                print(f"[Thread {thread_id}] [Thinking] {thinking_buffer}", flush=True)
+            if generating_buffer:
+                print(f"[Thread {thread_id}] [Generating] {generating_buffer}", flush=True)
 
         self._log_reasoning(reasoning_chunks)
         return "".join(content_chunks)
@@ -377,12 +493,24 @@ class APIClient:
                 kwargs.update(extra_body)
 
             response = self.client.responses.create(**kwargs)
+            thread_id = str(threading.current_thread().ident)[-4:]
+            print(f"[Thread {thread_id}] req accept", flush=True)
 
             if STREAM:
                 return self._handle_responses_stream_sdk(response)
             else:
-                # Non-streaming responses API
-                return self._extract_responses_content(response)
+                content = self._extract_responses_content(response)
+                
+                reasoning = getattr(response, "reasoning_text", getattr(response, "reasoning", None))
+                if reasoning:
+                    print(f"[Thread {thread_id}] thinking", flush=True)
+                    if self.verbose:
+                        print(f"[Thread {thread_id}] [Thinking] {reasoning}", flush=True)
+                        
+                print(f"[Thread {thread_id}] generating", flush=True)
+                if self.verbose and content:
+                    print(f"[Thread {thread_id}] [Generating] {content}", flush=True)
+                return content
 
         except Exception as e:
             self._log(f"        ✗ Responses API: {e}")
@@ -390,36 +518,87 @@ class APIClient:
 
     def _handle_responses_stream_sdk(self, response) -> str:
         """Handle streaming from Responses API (SDK)."""
+        thread_id = str(threading.current_thread().ident)[-4:]
         content_chunks = []
         reasoning_chunks = []
         reasoning_done = False
+        
+        has_printed_thinking = False
+        has_printed_generating = False
+        
+        thinking_buffer = ""
+        generating_buffer = ""
 
         for chunk in response:
             chunk_type = getattr(chunk, "type", None)
+            delta = getattr(chunk, "delta", "")
 
             # Handle reasoning/thinking chunks
             if chunk_type == "response.reasoning_text.delta":
-                delta = getattr(chunk, "delta", "")
                 if delta:
+                    if not has_printed_thinking:
+                        print(f"[Thread {thread_id}] thinking", flush=True)
+                        has_printed_thinking = True
                     reasoning_chunks.append(delta)
+                    if self.verbose:
+                        thinking_buffer += delta
+                        if "\n" in thinking_buffer:
+                            lines = thinking_buffer.split("\n")
+                            for line in lines[:-1]:
+                                print(f"[Thread {thread_id}] [Thinking] {line}", flush=True)
+                            thinking_buffer = lines[-1]
 
             # Handle output text chunks
             elif chunk_type == "response.output_text.delta":
                 if not reasoning_done and reasoning_chunks:
                     reasoning_done = True
-                delta = getattr(chunk, "delta", "")
                 if delta:
+                    if not has_printed_generating:
+                        print(f"[Thread {thread_id}] generating", flush=True)
+                        has_printed_generating = True
                     content_chunks.append(delta)
+                    if self.verbose:
+                        generating_buffer += delta
+                        if "\n" in generating_buffer:
+                            lines = generating_buffer.split("\n")
+                            for line in lines[:-1]:
+                                print(f"[Thread {thread_id}] [Generating] {line}", flush=True)
+                            generating_buffer = lines[-1]
 
             # Handle other delta types (some models use different names)
             elif chunk_type and "delta" in chunk_type:
-                delta = getattr(chunk, "delta", "")
                 if "reasoning" in chunk_type.lower() or "thinking" in chunk_type.lower():
                     if delta:
+                        if not has_printed_thinking:
+                            print(f"[Thread {thread_id}] thinking", flush=True)
+                            has_printed_thinking = True
                         reasoning_chunks.append(delta)
+                        if self.verbose:
+                            thinking_buffer += delta
+                            if "\n" in thinking_buffer:
+                                lines = thinking_buffer.split("\n")
+                                for line in lines[:-1]:
+                                    print(f"[Thread {thread_id}] [Thinking] {line}", flush=True)
+                                thinking_buffer = lines[-1]
                 elif "output" in chunk_type.lower() or "text" in chunk_type.lower():
                     if delta:
+                        if not has_printed_generating:
+                            print(f"[Thread {thread_id}] generating", flush=True)
+                            has_printed_generating = True
                         content_chunks.append(delta)
+                        if self.verbose:
+                            generating_buffer += delta
+                            if "\n" in generating_buffer:
+                                lines = generating_buffer.split("\n")
+                                for line in lines[:-1]:
+                                    print(f"[Thread {thread_id}] [Generating] {line}", flush=True)
+                                generating_buffer = lines[-1]
+
+        if self.verbose:
+            if thinking_buffer:
+                print(f"[Thread {thread_id}] [Thinking] {thinking_buffer}", flush=True)
+            if generating_buffer:
+                print(f"[Thread {thread_id}] [Generating] {generating_buffer}", flush=True)
 
         content = "".join(content_chunks)
         self._log_reasoning(reasoning_chunks)
@@ -434,10 +613,8 @@ class APIClient:
         if hasattr(response, "output"):
             if isinstance(response.output, str):
                 return response.output
-            if hasattr(response.output, "text"):
-                return response.output.text
-        if hasattr(response, "text"):
-            return response.text
+            if hasattr(response, "text"):
+                return response.text
         if hasattr(response, "content"):
             return response.content
 
@@ -483,11 +660,25 @@ class APIClient:
                 self._log(f"        ✗ HTTP {r.status_code}: {r.text[:200]}")
                 return None
 
+            thread_id = str(threading.current_thread().ident)[-4:]
+            print(f"[Thread {thread_id}] req accept", flush=True)
+
             if STREAM:
                 return self._handle_responses_stream_raw(r)
             else:
                 data = r.json()
-                return data.get("output_text", data.get("output", data.get("text", "")))
+                content = data.get("output_text", data.get("output", data.get("text", "")))
+                reasoning = data.get("reasoning_text", data.get("reasoning", ""))
+                
+                if reasoning:
+                    print(f"[Thread {thread_id}] thinking", flush=True)
+                    if self.verbose:
+                        print(f"[Thread {thread_id}] [Thinking] {reasoning}", flush=True)
+                        
+                print(f"[Thread {thread_id}] generating", flush=True)
+                if self.verbose and content:
+                    print(f"[Thread {thread_id}] [Generating] {content}", flush=True)
+                return content
 
         except Exception as e:
             self._log(f"        ✗ Responses API: {e}")
@@ -495,8 +686,15 @@ class APIClient:
 
     def _handle_responses_stream_raw(self, response) -> str:
         """Handle streaming from Responses API (raw)."""
+        thread_id = str(threading.current_thread().ident)[-4:]
         content_chunks = []
         reasoning_chunks = []
+        
+        has_printed_thinking = False
+        has_printed_generating = False
+        
+        thinking_buffer = ""
+        generating_buffer = ""
 
         for line in response.iter_lines():
             if not line:
@@ -509,18 +707,43 @@ class APIClient:
             try:
                 obj = json.loads(d)
                 chunk_type = obj.get("type", "")
+                delta = obj.get("delta", "")
 
                 if "reasoning" in chunk_type.lower() or "thinking" in chunk_type.lower():
-                    delta = obj.get("delta", "")
                     if delta:
+                        if not has_printed_thinking:
+                            print(f"[Thread {thread_id}] thinking", flush=True)
+                            has_printed_thinking = True
                         reasoning_chunks.append(delta)
+                        if self.verbose:
+                            thinking_buffer += delta
+                            if "\n" in thinking_buffer:
+                                lines = thinking_buffer.split("\n")
+                                for line in lines[:-1]:
+                                    print(f"[Thread {thread_id}] [Thinking] {line}", flush=True)
+                                thinking_buffer = lines[-1]
                 elif "output" in chunk_type.lower() or "text" in chunk_type.lower():
-                    delta = obj.get("delta", "")
                     if delta:
+                        if not has_printed_generating:
+                            print(f"[Thread {thread_id}] generating", flush=True)
+                            has_printed_generating = True
                         content_chunks.append(delta)
+                        if self.verbose:
+                            generating_buffer += delta
+                            if "\n" in generating_buffer:
+                                lines = generating_buffer.split("\n")
+                                for line in lines[:-1]:
+                                    print(f"[Thread {thread_id}] [Generating] {line}", flush=True)
+                                generating_buffer = lines[-1]
 
             except json.JSONDecodeError:
                 continue
+
+        if self.verbose:
+            if thinking_buffer:
+                print(f"[Thread {thread_id}] [Thinking] {thinking_buffer}", flush=True)
+            if generating_buffer:
+                print(f"[Thread {thread_id}] [Generating] {generating_buffer}", flush=True)
 
         self._log_reasoning(reasoning_chunks)
         return "".join(content_chunks)

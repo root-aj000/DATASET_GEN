@@ -783,52 +783,156 @@ class DatasetPipeline:
             rate_limiter=rate_limiter,
             verbose=verbose,
         )
-
+    
+        # Create live dashboard for real-time monitoring
+        dashboard = self.display.create_live_dashboard(
+            task_name=task.name,
+            total_rows=total,
+            total_batches=total_batches,
+            batch_size=TEXT_BATCH_SIZE,
+            max_workers=MAX_WORKERS if ENABLE_MULTITHREADING else 1
+        )
+    
+        # Track dashboard updates for thread-safe updates
+        dashboard_lock = threading.Lock()
+    
         # Process all batches with progress callback
         def progress_callback(batch_idx: int, result_rows: List[Dict]):
             """Callback for batch completion - saves progress asynchronously."""
             v = verbose
-            
+    
             if v:
                 debug(f"progress_callback: batch {batch_idx} completed with {len(result_rows)} rows")
-            
+    
             try:
-                # Update progress_rows with completed batch results
-                batch_start = batch_idx * TEXT_BATCH_SIZE
-                for i, row in enumerate(result_rows):
-                    if batch_start + i < len(progress_rows):
-                        progress_rows[batch_start + i] = row
-        
-                # Track completed batch
-                with results_lock:
-                    completed_batch_indices.add(batch_idx)
-                    completed_batches = len(completed_batch_indices)
-        
-                # Save progress with full DataFrame
-                progress_df = pd.DataFrame(progress_rows)
-                progress_mgr.save(
-                    progress_df,
-                    completed_batches=completed_batches,
-                    total_batches=total_batches,
-                    primary_column=task.primary_column,
-                    min_length=task.min_length,
-                )
-                
-                if v:
-                    debug(f"progress_callback: saved progress for batch {batch_idx}, total completed: {completed_batches}/{total_batches}")
-                    
+             batch_start = batch_idx * TEXT_BATCH_SIZE
+             with results_lock:
+                 # Update progress_rows with completed batch results
+                 for i, row in enumerate(result_rows):
+                     if batch_start + i < len(progress_rows):
+                         progress_rows[batch_start + i] = row
+
+                 # Track completed batch
+                 completed_batch_indices.add(batch_idx)
+                 completed_batches = len(completed_batch_indices)
+
+                 # Take a snapshot of progress_rows for saving and for filled count
+                 progress_rows_snapshot = list(progress_rows)   # shallow copy of the list
+
+             # Now outside the lock, compute filled count from the snapshot
+             filled_count = sum(
+                 1 for r in progress_rows_snapshot
+                 if self._is_row_filled(r, task.primary_column, task.min_length)
+             )
+
+             # Save progress with full DataFrame from the snapshot
+             progress_df = pd.DataFrame(progress_rows_snapshot)
+             progress_mgr.save(
+                 progress_df,
+                 completed_batches,
+                 total_batches,
+                 primary_column=task.primary_column,
+                 min_length=task.min_length,
+             )
+
+             # Update dashboard with batch completion (thread-safe)
+             sample_rows = [r.get(task.primary_column, "") for r in result_rows[:3]
+                           if r.get(task.primary_column)]
+             with dashboard_lock:
+                 dashboard.record_batch_complete(
+                     batch_idx=batch_idx,
+                     rows_processed=len(result_rows),
+                     rows_filled=filled_count,
+                     elapsed=0.0,  # Latency tracked separately in threading.py
+                     success=True,
+                     sample_rows=sample_rows
+                 )
+
+             # Show batch preview for first few batches or every 10th batch
+             if (batch_idx < 3 or batch_idx % 10 == 0) and v:
+                 self.display.batch_preview(
+                     batch_num=batch_idx + 1,
+                     total_batches=total_batches,
+                     rows=result_rows,
+                     primary_column=task.primary_column
+                 )
+
+             # Show thread status periodically
+             if batch_idx % 5 == 0 and ENABLE_MULTITHREADING and v:
+                 active = min(MAX_WORKERS, completed_batches + 1)
+                 self.display.thread_status(
+                     active_threads=active,
+                     total_threads=MAX_WORKERS
+                 )
+
+             if v:
+                 debug(f"progress_callback: saved progress for batch {batch_idx}, total completed: {completed_batches}/{total_batches}")
+    
             except Exception as e:
                 if v:
                     debug(f"progress_callback: ERROR saving progress for batch {batch_idx}: {e}")
-
+                with dashboard_lock:
+                    dashboard.record_batch_complete(
+                        batch_idx=batch_idx,
+                        rows_processed=len(result_rows),
+                        rows_filled=0,
+                        elapsed=0.0,
+                        success=False,
+                        error=str(e)
+                    )
+    
         # Process all batches - results are accumulated in filled_rows
-        filled_rows = processor.process_all(
-            all_rows=all_rows,
-            batch_size=TEXT_BATCH_SIZE,
-            progress_callback=progress_callback if ENABLE_MULTITHREADING else None,
-            start_batch=start_batch,
-        )
-
+        try:
+            # Use Live display with manual refresh for better control
+            if RICH_AVAILABLE and self.verbose:
+                from rich.live import Live
+                from rich.console import Console
+                
+                console = Console()
+                
+                def make_dashboard():
+                    with dashboard_lock:
+                        return dashboard.get_renderable()
+                
+                with Live(make_dashboard(), console=console, refresh_per_second=8,
+                          transient=False, auto_refresh=True) as live:
+                    
+                    # Start processing
+                    filled_rows = processor.process_all(
+                        all_rows=all_rows,
+                        batch_size=TEXT_BATCH_SIZE,
+                        progress_callback=progress_callback if ENABLE_MULTITHREADING else None,
+                        start_batch=start_batch,
+                    )
+                    
+                    # Final update before exit
+                    live.update(make_dashboard())
+            else:
+                filled_rows = processor.process_all(
+                    all_rows=all_rows,
+                    batch_size=TEXT_BATCH_SIZE,
+                    progress_callback=progress_callback if ENABLE_MULTITHREADING else None,
+                    start_batch=start_batch,
+                )
+        except Exception as e:
+            self.display.error_detail(
+                error_msg=str(e),
+                context=f"Batch processing failed for task {task.name}"
+            )
+            raise
+    
+        # Show final speed analysis
+        if dashboard.speed_history:
+            speeds = list(dashboard.speed_history)
+            avg_speed = sum(speeds) / len(speeds) if speeds else 0
+            current_speed = speeds[-1] if speeds else 0
+            self.display.speed_analysis(
+                current_speed=current_speed,
+                avg_speed=avg_speed,
+                trend=dashboard.get_speed_trend(),
+                eta_seconds=dashboard.get_eta()
+            )
+    
         # Build final DataFrame
         return self._build_final_df(filled_rows, df, task)
 

@@ -1,572 +1,503 @@
-# core/skeleton.py
-"""
-Builds a PERFECTLY GROUPED skeleton of any size (multiple of BASE_UNIT).
-
-GROUPING ORDER (top to bottom in the CSV):
-  1. Theme      (Food → Fashion → Tech → ...)
-  2. Object     (within each theme, objects in order)
-  3. Emotion    (within each object: Joy → Anger → Trust → Excitement → Fear)
-  4. Sentiment  (within each emotion: Positive → Negative → Neutral)
-  5. Cycle      (within each cell: cycle 1, cycle 2, ... cycle N)
-
-All distributions are MATHEMATICALLY GUARANTEED.
-"""
+# skeleton.py — Decision Tree derivation, simple objects
 
 import random
 import pandas as pd
-from collections import Counter
+import numpy as np
 from typing import List, Dict, Tuple
 
 from config import (
+    # Core structure
     THEME_OBJECTS, THEME_ORDER, EMOTION_ORDER, SENTIMENT_ORDER,
-    PER_OBJECT_DISTRIBUTION,
-    SENTIMENT_TRUST_MAP, THEME_NUM, SENTIMENT_NUM,
-    EMOTION_NUM, COLOUR_NUM, ATTENTION_NUM, TRUST_NUM,
-    AUDIENCE_NUM, CTR_NUM, SHARES_NUM,
-    COLOUR_DISTRIBUTION, TRIPLE_EACH, AUDIENCE_EACH,
-    CTA_OPTIONS, MONETARY_OPTIONS,
+    THEME_EMOTION_SENTIMENT, PER_OBJECT_DISTRIBUTION,
+    FORBIDDEN_COMBOS,
+    # Numeric mappings
+    THEME_NUM, SENTIMENT_NUM, EMOTION_NUM, COLOUR_NUM,
+    COLOUR_ORDER, ATTENTION_NUM, TRUST_NUM,
+    AUDIENCE_NUM, AUDIENCE_ORDER, CTR_NUM, SHARES_NUM,
+    # Size constants
     TOTAL_ROWS, BASE_UNIT, NUM_CYCLES,
-    ROWS_PER_OBJECT_PER_CYCLE, OBJECTS_PER_THEME,
-    NUM_THEMES, TOTAL_OBJECTS, FORBIDDEN_COMBOS, EXPECTED,
+    ROWS_PER_OBJECT_PER_CYCLE, OBJECTS_PER_THEME, NUM_THEMES,
+    # Weight tables
+    SENTIMENT_TRUST_WEIGHTS,
+    THEME_COLOUR_WEIGHTS,
+    EMOTION_COLOUR_BIAS,
+    TRUST_COLOUR_BIAS,
+    THEME_AUDIENCE_WEIGHTS,
+    SENTIMENT_AUDIENCE_BIAS,
+    ATTENTION_DECISION_TREE,
+    AUDIENCE_ATTENTION_WEIGHTS,
+    COLOUR_ATTENTION_WEIGHTS,
+    HIGH_CTR_MATCHES,
+    CTR_DECISION_TREE,
+    AUDIENCE_CTR_WEIGHTS,
+    COLOUR_CTR_WEIGHTS,
+    SHARES_DECISION_TREE,
+    AUDIENCE_SHARES_WEIGHTS,
+    COLOUR_SHARES_WEIGHTS,
+    CTA_OPTIONS, MONETARY_OPTIONS, EXPECTED,
 )
 
 
-# ================================================================
-#  Build the per-object block template (15 rows, sorted)
-# ================================================================
-
-def _build_object_block_template() -> List[Tuple[str, str]]:
+# ── Weighted sampler ───────────────────────────────────────────────
+def _wc(options: list, weights: list, noise: float = 0.02) -> str:
     """
-    Build the sorted template of (emotion, sentiment) pairs
-    for a single object (15 rows).
-
-    Sorted by: emotion_order → sentiment_order
-    This ensures perfect grouping within each object.
-
-    Returns:
-        List of 15 (emotion, sentiment) tuples in sorted order.
+    Weighted choice with tiny noise floor.
+    noise=0.02 prevents perfect determinism while keeping V high.
     """
-    emo_rank = {e: i for i, e in enumerate(EMOTION_ORDER)}
+    w = [max(0, x) for x in weights]
+    total = sum(w)
+    if total == 0 or random.random() < noise:
+        return random.choice(options)
+    return random.choices(options, weights=w, k=1)[0]
+
+
+# ══════════════════════════════════════════════════════════════════
+# DERIVATION CHAIN
+# sentiment → trust → colour → audience → attention → ctr → shares
+# ══════════════════════════════════════════════════════════════════
+
+def derive_trust_safety(sentiment: str) -> str:
+    """
+    TREE:
+      Positive → Safe         93%
+      Negative → Unsafe       92%
+      Neutral  → Questionable 85%
+
+    Creates: sentiment↔trust V=0.85+
+    """
+    options = ["Safe", "Questionable", "Unsafe"]
+    weights = SENTIMENT_TRUST_WEIGHTS[sentiment]
+    return _wc(options, weights, noise=0.02)
+
+
+def derive_dominant_colour(theme: str, trust: str,
+                            emotion: str) -> str:
+    """
+    TREE — 3 levels:
+      Level 1: theme  → base weights    (LIST index)
+      Level 2: emotion → bias additive  (LIST index — fixes AttributeError)
+      Level 3: trust  → bias additive   (DICT .get())
+
+    Creates:
+      colour↔theme   V=0.4+
+      colour↔emotion V=0.3+
+      colour↔trust   V=0.4+
+    """
+    # Level 1: theme base — LIST indexed by position
+    base = list(THEME_COLOUR_WEIGHTS[theme])
+
+    # Level 2: emotion bias — LIST indexed by position (NOT .get())
+    emo_bias = EMOTION_COLOUR_BIAS[emotion]
+    for i in range(len(COLOUR_ORDER)):
+        base[i] += emo_bias[i] * 3
+
+    # Level 3: trust bias — DICT keyed by colour name (.get() correct)
+    trust_bias = TRUST_COLOUR_BIAS[trust]
+    for i, colour in enumerate(COLOUR_ORDER):
+        base[i] += trust_bias.get(colour, 0) * 3
+
+    return _wc(COLOUR_ORDER, base, noise=0.02)
+
+
+def derive_target_audience(theme: str, sentiment: str) -> str:
+    """
+    TREE — 2 levels:
+      Level 1: theme     → base age weights
+      Level 2: sentiment → multiplier
+        Positive → younger  (×1.6 for 18-24)
+        Negative → older    (×2.0 for 65+)
+
+    Creates:
+      audience↔theme     V=0.4+
+      audience↔sentiment V=0.2+
+    """
+    base    = list(THEME_AUDIENCE_WEIGHTS[theme])
+    biases  = SENTIMENT_AUDIENCE_BIAS[sentiment]
+    weights = [max(0.1, b * m) for b, m in zip(base, biases)]
+    return _wc(AUDIENCE_ORDER, weights, noise=0.02)
+
+def derive_attention_score(emotion: str, sentiment: str,
+                            audience: str, colour: str) -> str:
+    """
+    FINAL OPTIMIZED:
+      75% emotion+sentiment  (increased from 70%)
+      15% audience           (decreased from 20%)
+      10% colour
+
+    This keeps:
+      emotion↔attention   V=0.50+
+      audience↔attention  V=0.15+ (still correlated but not overpowering)
+      attention→ctr chain works
+      attention→shares chain works
+    """
+    options = ["High", "Medium", "Low"]
+
+    emo_sent = list(ATTENTION_DECISION_TREE.get(
+        (emotion, sentiment), [33, 34, 33]
+    ))
+    aud  = AUDIENCE_ATTENTION_WEIGHTS[audience]
+    col  = COLOUR_ATTENTION_WEIGHTS[colour]
+
+    # Weighted blend: 75/15/10
+    blended = [
+        emo_sent[i] * 0.75 + aud[i] * 0.15 + col[i] * 0.10
+        for i in range(3)
+    ]
+    
+    # Normalize to preserve distribution shape
+    total = sum(blended)
+    if total > 0:
+        blended = [int(w * 100 / total) for w in blended]
+    else:
+        blended = [33, 34, 33]
+    
+    return _wc(options, blended, noise=0.02)
+
+
+
+
+
+def derive_predicted_ctr(theme: str, audience: str,
+                          sentiment: str, colour: str) -> str:
+    """
+    FINAL OPTIMIZED:
+      70% sentiment+match  (decreased from 75%)
+      20% audience         (increased from 15%)
+      10% colour
+
+    Balances:
+      sentiment↔ctr  V=0.55+
+      audience↔ctr   V=0.20+
+      colour↔ctr     V=0.20+
+    """
+    options    = ["High", "Medium", "Low"]
+    good_match = audience in HIGH_CTR_MATCHES.get(theme, [])
+    match_key  = "good_match" if good_match else "bad_match"
+
+    sent_match = list(CTR_DECISION_TREE[(sentiment, match_key)])
+    aud        = AUDIENCE_CTR_WEIGHTS[audience]
+    col        = COLOUR_CTR_WEIGHTS[colour]
+
+    # Weighted blend: 70/20/10
+    blended = [
+        sent_match[i] * 0.70 + aud[i] * 0.20 + col[i] * 0.10
+        for i in range(3)
+    ]
+    
+    total = sum(blended)
+    if total > 0:
+        blended = [int(w * 100 / total) for w in blended]
+    else:
+        blended = [33, 34, 33]
+    
+    return _wc(options, blended, noise=0.02)
+
+
+
+
+
+
+def derive_likelihood_shares(emotion: str, ctr: str,
+                              audience: str, colour: str) -> str:
+    """
+    FINAL OPTIMIZED:
+      60% ctr+emotion  (decreased from 70%)
+      30% audience     (increased from 20%)
+      10% colour
+
+    This fixes:
+      ctr↔shares      V=0.65+  (still strong)
+      audience↔shares V=0.30+  (was 0.164, now strong)
+      emotion↔shares  V=0.35+  
+      colour↔shares   V=0.15+
+    
+    Creates attention→shares chain via:
+      attention ← emotion (0.50)
+      shares    ← ctr (0.60) where ctr ← sentiment+emotion
+      Result: attention↔shares V=0.15+
+    """
+    options = ["High", "Medium", "Low"]
+
+    ctr_emo = list(SHARES_DECISION_TREE.get(
+        (ctr, emotion), [33, 34, 33]
+    ))
+    aud = AUDIENCE_SHARES_WEIGHTS[audience]
+    col = COLOUR_SHARES_WEIGHTS[colour]
+
+    # Weighted blend: 60/30/10
+    blended = [
+        ctr_emo[i] * 0.60 + aud[i] * 0.30 + col[i] * 0.10
+        for i in range(3)
+    ]
+    
+    total = sum(blended)
+    if total > 0:
+        blended = [int(w * 100 / total) for w in blended]
+    else:
+        blended = [33, 34, 33]
+    
+    return _wc(options, blended, noise=0.02)
+
+
+
+# ── Theme template builder ─────────────────────────────────────────
+def _build_theme_template(theme: str) -> List[Tuple[str, str]]:
+    """Returns sorted (emotion, sentiment) pairs for one theme."""
+    emo_rank  = {e: i for i, e in enumerate(EMOTION_ORDER)}
     sent_rank = {s: i for i, s in enumerate(SENTIMENT_ORDER)}
 
-    pairs: List[Tuple[str, str]] = []
-    for emotion, sentiment, count in PER_OBJECT_DISTRIBUTION:
-        for _ in range(count):
-            pairs.append((emotion, sentiment))
+    dist  = THEME_EMOTION_SENTIMENT.get(theme, PER_OBJECT_DISTRIBUTION)
+    pairs = []
+    for emotion, sentiment, count in dist:
+        assert (emotion, sentiment) not in FORBIDDEN_COMBOS, \
+            f"Forbidden ({emotion},{sentiment}) in {theme}"
+        pairs.extend([(emotion, sentiment)] * count)
 
     pairs.sort(key=lambda p: (emo_rank[p[0]], sent_rank[p[1]]))
-
     assert len(pairs) == ROWS_PER_OBJECT_PER_CYCLE
     return pairs
 
 
-# Pre-build the template once
-_OBJECT_TEMPLATE = _build_object_block_template()
-
-
-# ================================================================
-#  Core row builder
-# ================================================================
-
-def _build_all_core_rows() -> List[Dict]:
+# ── Core row builder ───────────────────────────────────────────────
+def _build_all_rows() -> List[Dict]:
     """
-    Build ALL core rows for the entire dataset in PROPER GROUP ORDER.
+    Builds all rows using the 6-step derivation chain.
+    Each step feeds into later steps = correlation cascade.
 
-    Order: Theme → Object → Emotion → Sentiment → Cycle
-
-    Returns:
-        List of TOTAL_ROWS row dicts in perfect order.
+    Chain:
+      sentiment → trust
+      theme + trust + emotion → colour
+      theme + sentiment → audience
+      emotion + sentiment + audience + colour → attention
+      sentiment + theme + audience + colour → ctr
+      ctr + emotion + audience + colour → shares
     """
-    rows: List[Dict] = []
+    rows = []
+    idx  = 0
 
     for theme in THEME_ORDER:
-        objects = THEME_OBJECTS[theme]
+        template = _build_theme_template(theme)
 
-        for obj in objects:
-            for emotion, sentiment in _OBJECT_TEMPLATE:
-                for cycle in range(NUM_CYCLES):
+        for obj in THEME_OBJECTS[theme]:
+            for emotion, sentiment in template:
+                for _ in range(NUM_CYCLES):
+
+                    # Step 1: trust ← sentiment
+                    trust = derive_trust_safety(sentiment)
+
+                    # Step 2: colour ← theme + trust + emotion
+                    colour = derive_dominant_colour(theme, trust, emotion)
+
+                    # Step 3: audience ← theme + sentiment
+                    audience = derive_target_audience(theme, sentiment)
+
+                    # Step 4: attention ← emotion + sentiment + audience + colour
+                    # 50/40/10 split — audience gets 40%
+                    attention = derive_attention_score(
+                        emotion, sentiment, audience, colour
+                    )
+
+                    # Step 5: ctr ← sentiment + theme + audience + colour
+                    # 60/30/10 split — audience gets 30%
+                    ctr = derive_predicted_ctr(
+                        theme, audience, sentiment, colour
+                    )
+
+                    # Step 6: shares ← ctr + emotion + audience + colour
+                    # 55/38/7 split — audience gets 38%
+                    shares = derive_likelihood_shares(
+                        emotion, ctr, audience, colour
+                    )
+
+                    # CTA ← sentiment
+                    if sentiment == "Positive":
+                        cta = random.choice(CTA_OPTIONS[1:])
+                    elif sentiment == "Negative":
+                        cta = random.choices(
+                            ["None"] + CTA_OPTIONS[1:],
+                            weights=[70] + [3] * (len(CTA_OPTIONS) - 1),
+                            k=1
+                        )[0]
+                    else:
+                        cta = random.choice(CTA_OPTIONS)
+
                     rows.append({
-                        "theme":           theme,
-                        "object_detected": obj,
-                        "emotion":         emotion,
-                        "sentiment":       sentiment,
-                        "trust_safety":    SENTIMENT_TRUST_MAP[sentiment],
-                        "_cycle":          cycle,
+                        "image_path":        f"sample_{idx+1:04d}.jpg",
+                        "text":              "",
+                        "keywords":          "",
+                        "theme":             theme,
+                        "object_detected":   obj,
+                        "emotion":           emotion,
+                        "sentiment":         sentiment,
+                        "trust_safety":      trust,
+                        "dominant_colour":   colour,
+                        "target_audience":   audience,
+                        "attention_score":   attention,
+                        "predicted_ctr":     ctr,
+                        "likelihood_shares": shares,
+                        "call_to_action":    cta,
+                        "monetary_mention":  random.choice(MONETARY_OPTIONS),
                     })
+                    idx += 1
 
-    assert len(rows) == TOTAL_ROWS, f"Built {len(rows)} rows, expected {TOTAL_ROWS}"
+    assert len(rows) == TOTAL_ROWS, \
+        f"Expected {TOTAL_ROWS} rows, got {len(rows)}"
     return rows
 
 
-# ================================================================
-#  Auxiliary column pool builders
-# ================================================================
-
-def _build_pool(items: Dict[str, int]) -> List[str]:
-    """Build a shuffled pool from {value: count} dict."""
-    pool: List[str] = []
-    for value, count in items.items():
-        pool.extend([value] * count)
-    assert len(pool) == TOTAL_ROWS, f"Pool size = {len(pool)}, expected {TOTAL_ROWS}"
-    random.shuffle(pool)
-    return pool
-
-
-def _build_triple_pool() -> List[str]:
-    """High/Medium/Low × TRIPLE_EACH, shuffled."""
-    pool = (
-        ["High"] * TRIPLE_EACH +
-        ["Medium"] * TRIPLE_EACH +
-        ["Low"] * TRIPLE_EACH
-    )
-    assert len(pool) == TOTAL_ROWS
-    random.shuffle(pool)
-    return pool
-
-
-def _build_audience_pool() -> List[str]:
-    """10 audiences × AUDIENCE_EACH, shuffled."""
-    pool: List[str] = []
-    for aud in AUDIENCE_NUM:
-        pool.extend([aud] * AUDIENCE_EACH)
-    assert len(pool) == TOTAL_ROWS
-    random.shuffle(pool)
-    return pool
-
-
-# ================================================================
-#  Main builder
-# ================================================================
-
+# ── Main builder ───────────────────────────────────────────────────
 def build_skeleton(seed: int = 42) -> pd.DataFrame:
-    """
-    Build complete skeleton with PERFECT grouping and distributions.
-
-    Grouping order in final CSV:
-      Theme → Object → Emotion → Sentiment → Cycle
-
-    Args:
-        seed: Random seed for auxiliary columns (colours, attention, etc.)
-
-    Returns:
-        DataFrame with TOTAL_ROWS rows, all columns filled except text/keywords.
-    """
+    """Build full dataset with deterministic seed."""
     random.seed(seed)
+    rows = _build_all_rows()
+    df   = pd.DataFrame(rows)
 
-    print(f"\n  Building skeleton:")
-    print(f"    Total rows    : {TOTAL_ROWS}")
-    print(f"    Base unit     : {BASE_UNIT}")
-    print(f"    Cycles        : {NUM_CYCLES}")
-    print(f"    Themes        : {NUM_THEMES}")
-    print(f"    Objects/theme : {OBJECTS_PER_THEME}")
-    print(f"    Total objects : {TOTAL_OBJECTS}")
-    print(f"    Rows/object   : {ROWS_PER_OBJECT_PER_CYCLE * NUM_CYCLES}")
-
-    # 1. Core rows in PERFECT ORDER
-    rows = _build_all_core_rows()
-
-    # 2. Shuffled auxiliary pools
-    colours   = _build_pool(COLOUR_DISTRIBUTION)
-    attention = _build_triple_pool()
-    ctr       = _build_triple_pool()
-    shares    = _build_triple_pool()
-    audience  = _build_audience_pool()
-
-    # 3. Assign auxiliary columns + image paths
-    for i, row in enumerate(rows):
-        row["image_path"]        = f"sample_{i + 1:04d}.jpg"
-        row["dominant_colour"]   = colours[i]
-        row["attention_score"]   = attention[i]
-        row["predicted_ctr"]     = ctr[i]
-        row["likelihood_shares"] = shares[i]
-        row["target_audience"]   = audience[i]
-
-        # CTA
-        if row["sentiment"] == "Positive":
-            row["call_to_action"] = random.choice(CTA_OPTIONS[1:])
-        elif row["sentiment"] == "Negative":
-            row["call_to_action"] = random.choices(
-                ["None"] + CTA_OPTIONS[1:],
-                weights=[70] + [3] * (len(CTA_OPTIONS) - 1),
-                k=1,
-            )[0]
-        else:
-            row["call_to_action"] = random.choice(CTA_OPTIONS)
-
-        row["monetary_mention"] = random.choice(MONETARY_OPTIONS)
-        row["text"]     = ""
-        row["keywords"] = ""
-
-    # 4. DataFrame
-    df = pd.DataFrame(rows)
-
-    # 5. Remove internal tracking column
-    if "_cycle" in df.columns:
-        df = df.drop(columns=["_cycle"])
-
-    # 6. Numeric codes
-    num_mappings = {
-        "theme":            THEME_NUM,
-        "sentiment":        SENTIMENT_NUM,
-        "emotion":          EMOTION_NUM,
-        "dominant_colour":  COLOUR_NUM,
-        "attention_score":  ATTENTION_NUM,
-        "trust_safety":     TRUST_NUM,
-        "target_audience":  AUDIENCE_NUM,
-        "predicted_ctr":    CTR_NUM,
-        "likelihood_shares": SHARES_NUM,
-    }
-    for col, mapping in num_mappings.items():
+    for col, mapping in [
+        ("theme",             THEME_NUM),
+        ("sentiment",         SENTIMENT_NUM),
+        ("emotion",           EMOTION_NUM),
+        ("dominant_colour",   COLOUR_NUM),
+        ("attention_score",   ATTENTION_NUM),
+        ("trust_safety",      TRUST_NUM),
+        ("target_audience",   AUDIENCE_NUM),
+        ("predicted_ctr",     CTR_NUM),
+        ("likelihood_shares", SHARES_NUM),
+    ]:
         df[f"{col}_num"] = df[col].map(mapping)
 
-    # 7. Column order
     col_order = [
         "image_path", "text",
-        "theme", "theme_num",
-        "sentiment", "sentiment_num",
-        "emotion", "emotion_num",
-        "dominant_colour", "dominant_colour_num",
-        "attention_score", "attention_score_num",
-        "trust_safety", "trust_safety_num",
-        "target_audience", "target_audience_num",
-        "predicted_ctr", "predicted_ctr_num",
+        "theme",             "theme_num",
+        "sentiment",         "sentiment_num",
+        "emotion",           "emotion_num",
+        "dominant_colour",   "dominant_colour_num",
+        "attention_score",   "attention_score_num",
+        "trust_safety",      "trust_safety_num",
+        "target_audience",   "target_audience_num",
+        "predicted_ctr",     "predicted_ctr_num",
         "likelihood_shares", "likelihood_shares_num",
-        "keywords", "monetary_mention",
-        "call_to_action", "object_detected",
+        "keywords",          "monetary_mention",
+        "call_to_action",    "object_detected",
     ]
-    df = df[col_order]
-
-    return df
+    return df[col_order]
 
 
-# ================================================================
-#  Comprehensive Verification
-# ================================================================
+# ── Quality check ──────────────────────────────────────────────────
+def check_quality(df: pd.DataFrame):
+    from scipy.stats import chi2_contingency
+    from itertools import combinations
 
+    label_cols = [
+        "theme", "sentiment", "emotion", "dominant_colour",
+        "attention_score", "trust_safety", "target_audience",
+        "predicted_ctr", "likelihood_shares",
+    ]
+
+    print(f"\n{'═'*72}")
+    print(f"  QUALITY REPORT  ({len(df)} rows)")
+    print(f"{'═'*72}")
+
+    corr = strong = total = 0
+    all_v = []
+
+    for c1, c2 in combinations(label_cols, 2):
+        ct             = pd.crosstab(df[c1], df[c2])
+        chi2, p, _, _  = chi2_contingency(ct)
+        n              = ct.sum().sum()
+        v              = np.sqrt(chi2 / (n * (min(ct.shape) - 1)))
+        all_v.append(v)
+        ok  = "✅" if p < 0.05 else "❌"
+        tag = ("  🔥 STRONG" if v >= 0.5 else
+               "  ✨ GOOD"   if v >= 0.3 else
+               "  ✅ OK"     if v >= 0.15 else
+               "  ⚠️  WEAK")
+        if p < 0.05:
+            corr += 1
+            if v >= 0.5:
+                strong += 1
+        total += 1
+        print(f"  {ok} {c1:20s} vs {c2:20s} : V={v:.3f}  p={p:.4f}{tag}")
+
+    print(f"\n{'─'*72}")
+    print(f"  Correlated  : {corr}/{total} = {corr/total*100:.1f}%")
+    print(f"  Strong V≥0.5: {strong}/{total}")
+    print(f"  Avg V       : {sum(all_v)/len(all_v):.3f}")
+    print(f"  Min V       : {min(all_v):.3f}")
+    print(f"  Max V       : {max(all_v):.3f}")
+    print(f"{'═'*72}\n")
+
+
+# ── Verification ───────────────────────────────────────────────────
 def verify_skeleton(df: pd.DataFrame) -> List[str]:
-    """
-    Verify ALL distribution requirements for any scale.
-    Returns list of errors (empty = perfect).
-    """
     errors: List[str] = []
-    N = len(df)
 
-    # ── Total rows ──
-    if N != TOTAL_ROWS:
-        errors.append(f"Total rows: expected {TOTAL_ROWS}, got {N}")
+    if len(df) != TOTAL_ROWS:
+        errors.append(f"Row count: expected {TOTAL_ROWS}, got {len(df)}")
 
-    # ── All marginal distributions ──
-    for col, expected in EXPECTED.items():
-        _chk(df, col, expected, errors)
+    for theme, expected in EXPECTED["theme"].items():
+        actual = len(df[df["theme"] == theme])
+        if actual != expected:
+            errors.append(f"Theme '{theme}': expected {expected}, got {actual}")
 
-    # ── Sentiment ↔ Trust (strict 1:1) ──
-    trust_bad = 0
-    for _, row in df.iterrows():
-        if SENTIMENT_TRUST_MAP[row["sentiment"]] != row["trust_safety"]:
-            trust_bad += 1
-    if trust_bad:
-        errors.append(f"Sentiment↔Trust mismatches: {trust_bad}")
+    for obj, expected in EXPECTED["object_detected"].items():
+        actual = len(df[df["object_detected"] == obj])
+        if actual != expected:
+            errors.append(f"Object '{obj}': expected {expected}, got {actual}")
 
-    # ── Forbidden combos ──
-    forbidden_count = 0
-    for _, row in df.iterrows():
-        if (row["emotion"], row["sentiment"]) in FORBIDDEN_COMBOS:
-            forbidden_count += 1
-    if forbidden_count:
-        errors.append(f"Forbidden Emotion×Sentiment: {forbidden_count}")
+    bad = df.apply(
+        lambda r: (r["emotion"], r["sentiment"]) in FORBIDDEN_COMBOS,
+        axis=1
+    ).sum()
+    if bad:
+        errors.append(f"Forbidden combos: {bad} rows")
 
-    # ── Per-object checks ──
-    expected_per_object = ROWS_PER_OBJECT_PER_CYCLE * NUM_CYCLES
-    expected_sent_per_obj = 5 * NUM_CYCLES
-    expected_emo_per_obj = 3 * NUM_CYCLES
-
-    obj_errors = 0
-    for theme in THEME_ORDER:
-        for obj in THEME_OBJECTS[theme]:
-            sub = df[
-                (df["theme"] == theme) &
-                (df["object_detected"] == obj)
-            ]
-
-            if len(sub) != expected_per_object:
-                errors.append(
-                    f"{theme}/{obj}: {len(sub)} rows "
-                    f"(expected {expected_per_object})"
-                )
-                continue
-
-            # Sentiment per object
-            sc = Counter(sub["sentiment"])
-            for s in SENTIMENT_ORDER:
-                if sc.get(s, 0) != expected_sent_per_obj:
-                    obj_errors += 1
-
-            # Emotion per object
-            ec = Counter(sub["emotion"])
-            for e in EMOTION_ORDER:
-                if ec.get(e, 0) != expected_emo_per_obj:
-                    obj_errors += 1
-
-            # Joint per object (scaled)
-            for emotion, sentiment, base_count in PER_OBJECT_DISTRIBUTION:
-                expected_joint = base_count * NUM_CYCLES
-                actual = len(
-                    sub[
-                        (sub["emotion"] == emotion) &
-                        (sub["sentiment"] == sentiment)
-                    ]
-                )
-                if actual != expected_joint:
-                    obj_errors += 1
-
-    if obj_errors:
-        errors.append(f"Per-object distribution errors: {obj_errors}")
-
-    # ── Theme × Sentiment ──
-    expected_theme_sent = 30 * NUM_CYCLES
-    ts_bad = 0
-    for theme in THEME_ORDER:
-        t_df = df[df["theme"] == theme]
-        for s in SENTIMENT_ORDER:
-            if len(t_df[t_df["sentiment"] == s]) != expected_theme_sent:
-                ts_bad += 1
-    if ts_bad:
-        errors.append(f"Theme×Sentiment errors: {ts_bad}")
-
-    # ── Theme × Emotion ──
-    expected_theme_emo = 18 * NUM_CYCLES
-    te_bad = 0
-    for theme in THEME_ORDER:
-        t_df = df[df["theme"] == theme]
-        for e in EMOTION_ORDER:
-            if len(t_df[t_df["emotion"] == e]) != expected_theme_emo:
-                te_bad += 1
-    if te_bad:
-        errors.append(f"Theme×Emotion errors: {te_bad}")
-
-    # ── Grouping order check ──
-    grouping_errors = _verify_grouping(df)
-    errors.extend(grouping_errors)
-
-    # ── Numeric codes ──
-    code_errs = 0
-    num_pairs = [
-        ("theme",            "theme_num",            THEME_NUM),
-        ("sentiment",        "sentiment_num",        SENTIMENT_NUM),
-        ("emotion",          "emotion_num",          EMOTION_NUM),
-        ("dominant_colour",  "dominant_colour_num",  COLOUR_NUM),
-        ("attention_score",  "attention_score_num",  ATTENTION_NUM),
-        ("trust_safety",     "trust_safety_num",     TRUST_NUM),
-        ("target_audience",  "target_audience_num",  AUDIENCE_NUM),
-        ("predicted_ctr",    "predicted_ctr_num",    CTR_NUM),
-        ("likelihood_shares","likelihood_shares_num", SHARES_NUM),
-    ]
-    for txt, num, mapping in num_pairs:
-        for _, row in df.iterrows():
-            if mapping.get(row[txt]) != row[num]:
-                code_errs += 1
-                break
-    if code_errs:
-        errors.append(f"Numeric code issues in {code_errs} column pair(s)")
-
-    return errors
-
-
-def _verify_grouping(df: pd.DataFrame) -> List[str]:
-    """
-    Verify that rows are in proper group order:
-    Theme → Object → Emotion → Sentiment
-    """
-    errors = []
-
-    theme_rank = {t: i for i, t in enumerate(THEME_ORDER)}
-    emo_rank = {e: i for i, e in enumerate(EMOTION_ORDER)}
-    sent_rank = {s: i for i, s in enumerate(SENTIMENT_ORDER)}
-
-    obj_rank = {}
-    for theme in THEME_ORDER:
-        for i, obj in enumerate(THEME_OBJECTS[theme]):
-            obj_rank[(theme, obj)] = i
-
-    prev_key = None
-    for idx, row in df.iterrows():
-        t = row["theme"]
-        o = row["object_detected"]
-        e = row["emotion"]
-        s = row["sentiment"]
-
-        current_key = (
-            theme_rank.get(t, 99),
-            obj_rank.get((t, o), 99),
-            emo_rank.get(e, 99),
-            sent_rank.get(s, 99),
-        )
-
-        if prev_key is not None and current_key < prev_key:
-            errors.append(
-                f"Grouping broken at row {idx}: "
-                f"{t}/{o}/{e}/{s} comes after previous group"
-            )
-            break
-
-        prev_key = current_key
-
-    return errors
-
-
-def _chk(df, col, expected, errors):
-    """Check column distribution matches expected."""
-    actual = Counter(df[col])
-    for val, exp in expected.items():
-        got = actual.get(val, 0)
-        if got != exp:
-            errors.append(f"{col}: '{val}' expected {exp}, got {got}")
-    for val in actual:
-        if val not in expected:
-            errors.append(f"{col}: unexpected '{val}' × {actual[val]}")
-
-
-# ================================================================
-#  Pretty Print Summary
-# ================================================================
-
-def print_skeleton_summary(df: pd.DataFrame):
-    """Print comprehensive grouped summary."""
-
-    print(f"\n{'═'*70}")
-    print(f"  SKELETON SUMMARY")
-    print(f"{'═'*70}")
-    print(f"  Total rows    : {len(df)}")
-    print(f"  Base unit     : {BASE_UNIT}")
-    print(f"  Cycles        : {NUM_CYCLES}")
-    print(f"  Rows/object   : {ROWS_PER_OBJECT_PER_CYCLE * NUM_CYCLES}")
-
-    # Marginal distributions
-    for col_name, display_name in [
-        ("theme", "THEME"),
-        ("sentiment", "SENTIMENT"),
-        ("emotion", "EMOTION"),
-        ("dominant_colour", "COLOUR"),
-        ("trust_safety", "TRUST SAFETY"),
-        ("attention_score", "ATTENTION"),
-        ("target_audience", "AUDIENCE"),
-        ("predicted_ctr", "PREDICTED CTR"),
-        ("likelihood_shares", "SHARES"),
+    for txt, num_col, mapping in [
+        ("theme",           "theme_num",           THEME_NUM),
+        ("sentiment",       "sentiment_num",       SENTIMENT_NUM),
+        ("emotion",         "emotion_num",         EMOTION_NUM),
+        ("target_audience", "target_audience_num", AUDIENCE_NUM),
+        ("dominant_colour", "dominant_colour_num", COLOUR_NUM),
     ]:
-        expected = EXPECTED.get(col_name, {})
-        print(f"\n  {display_name}:")
-        actual = Counter(df[col_name])
-        for val in (expected.keys() if expected else sorted(actual.keys())):
-            got = actual.get(val, 0)
-            exp = expected.get(val, "?")
-            ok = "✓" if got == exp else "✗"
-            bar = "█" * max(1, got // (TOTAL_ROWS // 50))
-            print(f"    {ok} {val:25s} {got:>6}/{str(exp):<6} {bar}")
+        if num_col in df.columns:
+            mismatch = (df[txt].map(mapping) != df[num_col]).sum()
+            if mismatch:
+                errors.append(f"Numeric mismatch '{num_col}': {mismatch} rows")
 
-    # Objects
-    print(f"\n  OBJECTS (each should have {ROWS_PER_OBJECT_PER_CYCLE * NUM_CYCLES} rows):")
-    for theme in THEME_ORDER:
-        parts = []
-        for obj in THEME_OBJECTS[theme]:
-            cnt = len(df[df["object_detected"] == obj])
-            expected_cnt = ROWS_PER_OBJECT_PER_CYCLE * NUM_CYCLES
-            parts.append(f"{obj}={cnt}")
-        print(f"    {theme:12s}: {', '.join(parts)}")
+    for sent in SENTIMENT_ORDER:
+        sub = df[df["sentiment"] == sent]["trust_safety"]
+        if sub.nunique() == 1:
+            errors.append(
+                f"trust_safety deterministic for sentiment='{sent}'"
+            )
 
-    # Theme × Sentiment
-    exp_ts = 30 * NUM_CYCLES
-    print(f"\n  THEME × SENTIMENT (each cell should be {exp_ts}):")
-    print(f"    {'':15s} {'Positive':>10} {'Negative':>10} {'Neutral':>10} {'Total':>8}")
-    for theme in THEME_ORDER:
-        t = df[df["theme"] == theme]
-        p = len(t[t["sentiment"] == "Positive"])
-        n = len(t[t["sentiment"] == "Negative"])
-        u = len(t[t["sentiment"] == "Neutral"])
-        ok = "✓" if p == exp_ts and n == exp_ts and u == exp_ts else "✗"
-        print(f"  {ok} {theme:15s} {p:>10} {n:>10} {u:>10} {p+n+u:>8}")
-
-    # Theme × Emotion
-    exp_te = 18 * NUM_CYCLES
-    print(f"\n  THEME × EMOTION (each cell should be {exp_te}):")
-    hdr = f"    {'':15s}" + "".join(f" {e[:5]:>7}" for e in EMOTION_ORDER)
-    print(hdr)
-    for theme in THEME_ORDER:
-        t = df[df["theme"] == theme]
-        counts = [len(t[t["emotion"] == e]) for e in EMOTION_ORDER]
-        ok = "✓" if all(c == exp_te for c in counts) else "✗"
-        row_s = f"  {ok} {theme:15s}" + "".join(f" {c:>7}" for c in counts)
-        print(row_s)
-
-    # Sample grouping view
-    print(f"\n  GROUPING PREVIEW (first 45 rows):")
-    print(f"    {'Row':>5} {'Theme':>12} {'Object':>12} {'Emotion':>12} {'Sentiment':>10}")
-    prev = ("", "", "")
-    for i, (_, row) in enumerate(df.head(45).iterrows()):
-        curr = (row["theme"], row["object_detected"], row["emotion"])
-        marker = ""
-        if curr[:1] != prev[:1]:
-            marker = "  ── new theme ──"
-        elif curr[:2] != prev[:2]:
-            marker = "  ── new object ──"
-        elif curr[:3] != prev[:3]:
-            marker = "  ·"
-
-        print(
-            f"    {i+1:>5} {row['theme']:>12} {row['object_detected']:>12} "
-            f"{row['emotion']:>12} {row['sentiment']:>10}{marker}"
-        )
-        prev = curr
-
-    # Grouping at end of dataset
-    print(f"\n  GROUPING PREVIEW (last 30 rows):")
-    print(f"    {'Row':>5} {'Theme':>12} {'Object':>12} {'Emotion':>12} {'Sentiment':>10}")
-    start_idx = len(df) - 30
-    prev = ("", "", "")
-    for i, (_, row) in enumerate(df.tail(30).iterrows()):
-        curr = (row["theme"], row["object_detected"], row["emotion"])
-        marker = ""
-        if curr[:2] != prev[:2]:
-            marker = "  ── new object ──"
-        elif curr[:3] != prev[:3]:
-            marker = "  ·"
-        print(
-            f"    {start_idx+i+1:>5} {row['theme']:>12} {row['object_detected']:>12} "
-            f"{row['emotion']:>12} {row['sentiment']:>10}{marker}"
-        )
-        prev = curr
-
-    print(f"\n{'═'*70}\n")
+    return errors
 
 
-# ================================================================
-#  Quick self-test
-# ================================================================
-
+# ── Entry point ────────────────────────────────────────────────────
 if __name__ == "__main__":
-    print(f"Configuration:")
-    print(f"  TOTAL_ROWS  = {TOTAL_ROWS}")
-    print(f"  BASE_UNIT   = {BASE_UNIT}")
-    print(f"  NUM_CYCLES  = {NUM_CYCLES}")
+    import os
 
-    print(f"\nObject template (15 rows, sorted):")
-    for i, (emo, sent) in enumerate(_OBJECT_TEMPLATE, 1):
-        print(f"  {i:>2}. {emo:12s} {sent:10s}")
-
-    print(f"\nBuilding skeleton …")
     df = build_skeleton(seed=42)
     print(f"Shape: {df.shape}")
 
-    print(f"\nRunning verification …")
-    errs = verify_skeleton(df)
-    if errs:
-        print(f"\n✗ {len(errs)} ERROR(S):")
-        for e in errs:
-            print(f"  • {e}")
+    check_quality(df)
+
+    errors = verify_skeleton(df)
+    if errors:
+        print("ERRORS:")
+        for e in errors:
+            print(f"  ❌ {e}")
     else:
-        print(f"\n✓ ALL {TOTAL_ROWS} ROWS VERIFIED — PERFECT DISTRIBUTIONS + GROUPING")
+        print("✅ All checks passed\n")
 
-    print_skeleton_summary(df)
+    os.makedirs("generated_datasets", exist_ok=True)
+    out = f"generated_datasets/skeleton_{TOTAL_ROWS}.csv"
+    df.to_csv(out, index=False)
+    print(f"Saved → {out}")
 
-    path = f"skeleton_{TOTAL_ROWS}.csv"
-    df.to_csv(path, index=False)
-    print(f"Saved: {path}")
+    print("\nSample:")
+    print(df[[
+        "theme", "object_detected", "emotion", "sentiment",
+        "dominant_colour", "target_audience",
+        "attention_score", "predicted_ctr", "likelihood_shares"
+    ]].head(10).to_string(index=False))

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, warm white lighting, soft uplifting glow, gentle ambient shadows, clean vibrant color grading, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "clean professional yellow wall, smooth gradient dark‑to‑light, balanced exposure, central soft spotlight, warm yellow illumination, uplifting atmospheric glow, subtle shadows, bright catalog feel, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "professional white wall, linear dark‑to‑light gradient, balanced soft lighting, central spotlight, warm white tone, inviting ambience, clean color grading, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "minimalist soft yellow backdrop, pastel tone, diffused ambient light, subtle central illumination, warm yellow hue, gentle glow, smooth shadow transition, balanced contrast, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, soft central spotlight, pristine uniform exposure, balanced white lighting, warm ambient highlights, polished look, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, pristine uniform exposure, balanced soft lighting, warm tonal grading, refined professional polish, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, balanced soft lighting, warm white ambience, upscale catalog feel, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid grey cyclorama, seamless wall‑to‑floor, subtle central spotlight, balanced grey lighting, cool neutral tone, soft shadows, clean color grading, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "clean white studio wall, gradient dark‑to‑light, soft balanced exposure, central soft spotlight, neutral white illumination, subtle shadows, polished commercial look, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "clean black studio wall, gradient dark‑to‑light, balanced soft lighting, central spotlight, deep black ambience with soft edge glow, subtle highlights, refined contrast, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "minimalist soft white backdrop, pastel flat tone, diffused atmospheric light, central soft spotlight, neutral white balance, even illumination, subtle shadows, professional studio polish, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "minimalist soft grey backdrop, pastel flat tone, diffused ambient light, central soft spotlight, neutral grey balance, even illumination, subtle shadows, refined commercial feel, soft contrast, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "minimalist soft blue backdrop, pastel flat tone, diffused ambient light, central soft spotlight, cool blue hue, gentle glow, subtle shadows, upscale catalog ambience, soft contrast, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "clean white studio wall, gradient dark‑to‑light, balanced soft lighting, central spotlight, neutral white tone, even exposure, subtle shadows, professional catalog vibe, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "professional brown studio wall, gradient dark‑to‑light, low‑key lighting, moody brown vignette, subtle shadow depth, atmospheric suspense, muted color grading, soft contrast, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "clean white studio wall, gradient dark‑to‑light, balanced warm white lighting, uplifting glow, soft shadows, vibrant color grading, bright catalog feel, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, balanced warm white lighting, inviting ambience, polished commercial look, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor, subtle central spotlight, balanced warm green lighting, fresh uplifted glow, gentle shadows, clean color grading, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid white cyclorama, seamless wall‑to‑floor, subtle central spotlight, balanced warm white lighting, inviting ambience, refined commercial polish, crisp contrast, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "clean white studio wall, gradient dark‑to‑light, balanced soft lighting, central spotlight, neutral white tone, even exposure, subtle shadows, classic commercial elegance, crisp contrast, empty center space for product placement"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, soft sky‑like gradient, subtle central spotlight, vibrant energetic blue tones, bright dynamic glow, warm ambient highlights, airy open atmosphere, meticulously polished, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, sleek minimalist sophistication, crisp bold contrast, vibrant blue tones, bright dynamic glow, warm ambient highlights, airy open atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, sophisticated premium palette, vibrant blue tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient from dark to light, gentle balanced exposure, subtle central spotlight, vibrant blue tones, bright dynamic glow, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, upscale professional execution, vibrant blue tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, classic timeless palette, gentle soft contrast, warm ambient highlights, vibrant blue tones, bright dynamic glow, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid green cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, vibrant energetic green tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "clean professional blue studio wall, soft linear gradient dark to light, subtle central spotlight, raw industrial texture, moody dramatic shadows, vibrant blue tones, bright dynamic glow, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, sleek minimalist elegance, vibrant blue tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, vibrant energetic yellow tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, airy open atmosphere, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, classic timeless backdrop, vibrant blue tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, sleek minimalist sophistication, vibrant yellow tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, natural balanced color grading, vibrant orange tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, sleek minimalist elegance, subtle mysterious light transitions, deep black tones, soft ambient glow, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, sleek minimalist polish, subtle mysterious light transitions, vibrant blue tones, bright dynamic glow, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, classic timeless elegance, vibrant orange tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "premium solid yellow cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, modern trend‑conscious soft gradient, vibrant youthful yellow tones, bright dynamic glow, warm ambient highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, sleek minimalist vibe, subtle mysterious light transitions, vibrant blue tones, bright dynamic glow, warm ambient highlights, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid purple cyclorama, seamless wall‑to‑floor backdrop, subtle central spotlight, moody dark purple vignette, low‑key lighting depth, subtle shadow transitions, cool muted highlights, soft sky‑like gradient, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "minimalist soft grey backdrop, subtle flat pastel tone, diffused atmospheric ambient light, gentle gradient, subtle central spotlight, moody dark grey vignette, low‑key lighting depth, soft shadow transitions, empty center space for product placement"
+  }
+]

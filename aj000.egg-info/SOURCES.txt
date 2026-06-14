@@ -9,6 +9,7 @@ agents/base_agent.py
 agents/task_config.py
 agents/tasks/__init__.py
 agents/tasks/audience_task.py
+agents/tasks/background_prompt.py
 agents/tasks/cta_task.py
 agents/tasks/headline_task.py
 agents/tasks/img_desc_task.py

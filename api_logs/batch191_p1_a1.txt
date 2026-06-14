@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid purple cyclorama, dark purple tones, high contrast, directional side lighting, deep sharp shadows, subtle neon back‑glow, soft central spotlight, gentle gradient, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid black cyclorama, deep black tones, high contrast, directional side lighting, sharp shadows, subtle neon back‑glow, soft central spotlight, smooth gradient, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid grey cyclorama, dark grey tones, high contrast, directional side lighting, deep shadows, subtle neon back‑glow, soft central spotlight, seamless gradient, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid purple cyclorama, dramatic contrast, side lighting, bold shadows, subtle neon back‑glow, crisp central spotlight, clean gradient, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "clean professional red studio wall, linear dark‑to‑light gradient, balanced exposure, gentle side lighting, soft shadows, subtle neon back‑glow, central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid orange cyclorama, dark orange tones, high contrast, side lighting, deep shadows, subtle neon back‑glow, soft central spotlight, smooth gradient, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "clean professional orange studio wall, linear dark‑to‑light gradient, balanced exposure, side lighting, gentle shadows, central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid purple cyclorama, dramatic dark purple, high contrast, side lighting, bold shadows, subtle neon back‑glow, crisp central spotlight, clean gradient, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid orange cyclorama, vibrant orange tones, bright lighting accents, dynamic glow, soft gradient, subtle neon back‑glow, central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "premium solid yellow cyclorama, vibrant yellow tones, bright lighting accents, dynamic glow, soft gradient, subtle neon back‑glow, central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid purple cyclorama, vibrant purple tones, bright lighting accents, dynamic glow, soft gradient, subtle neon back‑glow, central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid purple cyclorama, vibrant purple tones, soft gentle contrast, balanced light transition, subtle neon back‑glow, central spotlight, smooth gradient, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid white cyclorama, vibrant white tones, bright lighting accents, dynamic glow, soft gradient, subtle neon back‑glow, central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid orange cyclorama, vibrant orange tones, bright lighting accents, dynamic glow, soft gradient, subtle neon back‑glow, central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid purple cyclorama, vibrant purple tones, bright lighting, dynamic glow, subtle mysterious light transitions, central spotlight, clean gradient, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid purple cyclorama, vibrant purple tones, bright lighting, dynamic glow, perfectly symmetric composition, central spotlight, soft gradient, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional purple studio wall, linear dark‑to‑light gradient, balanced exposure, side lighting, subtle shadows, crisp central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "clean professional purple studio wall, linear dark‑to‑light gradient, balanced exposure, side lighting, subtle shadows, crisp central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "clean professional white studio wall, linear dark‑to‑light gradient, balanced exposure, side lighting, subtle shadows, crisp central spotlight, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid yellow cyclorama, vibrant yellow tones, bright lighting accents, dynamic glow, perfectly symmetric composition, central spotlight, soft gradient, empty center space for product placement"
+  }
+]

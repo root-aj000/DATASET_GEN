@@ -231,7 +231,7 @@ class ThreadPoolBatchProcessor:
     def __init__(
         self,
         task: TaskConfig,
-        max_workers: int = 4,
+        max_workers: int = 8,
         max_retries: int = 3,
         retry_delay: float = 2.0,
         verbose: bool = False,
@@ -343,7 +343,7 @@ class ThreadPoolBatchProcessor:
         """Create immutable batches with explicit indices."""
         batches = []
         total = len(all_rows)
-        n_batches = -(-total // batch_size)  # Ceiling division
+        n_batches = -(-total // batch_size)  
         
         for i in range(n_batches):
             start = i * batch_size
@@ -352,7 +352,7 @@ class ThreadPoolBatchProcessor:
                 batch_idx=i,
                 start_idx=start,
                 end_idx=end,
-                rows=all_rows[start:end],  # Copy slice
+                rows=all_rows[start:end],  
             )
             batches.append(batch)
         
@@ -512,16 +512,16 @@ class ThreadPoolBatchProcessor:
             except Exception as e:
                 last_error = e
                 if self.verbose:
-                    debug(f"ERROR in batch {batch.batch_idx}: {e}")
+                    import traceback
+                    debug(f"ERROR in batch {batch.batch_idx}: {e}\n{traceback.format_exc()}")  # ← ADD format_exc()
                 if attempt < self.max_retries - 1:
-                    # Exponential backoff
                     wait_time = self.retry_delay * (2 ** attempt)
                     time.sleep(wait_time)
-        
-        # All retries exhausted
+                    
+        # All retries exhausted - return original batch rows to preserve skeleton data
         return BatchResult(
             batch_idx=batch.batch_idx,
-            rows=[],
+            rows=batch.rows,
             error=last_error,
             retry_count=self.max_retries,
         )

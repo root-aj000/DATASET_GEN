@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "background_prompt": "premium solid red cyclorama, seamless wall-to-floor backdrop, low‑key dark red vignette, subtle central spotlight, soft shadow gradients, ultra‑smooth matte finish, empty center space for product placement"
+  },
+  {
+    "id": 2,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor surface, low‑key dark blue vignette, gentle central illumination, muted shadow transition, refined matte texture, empty center space for product placement"
+  },
+  {
+    "id": 3,
+    "background_prompt": "premium solid grey cyclorama, seamless wall‑to‑floor backdrop, low‑key dark grey vignette, subtle central light, smooth shadow fade, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 4,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, low‑key black vignette, delicate central spotlight, soft shadow diffusion, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 5,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor background, low‑key black vignette, understated central lighting, gentle shadow gradients, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 6,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, low‑key dark red vignette, subtle central beam, muted shadows, ultra‑smooth matte surface, empty center space for product placement"
+  },
+  {
+    "id": 7,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, low‑key dark red vignette, central spot, soft shadow transition, matte texture, empty center space for product placement"
+  },
+  {
+    "id": 8,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, low‑key dark blue vignette, gentle central illumination, smooth shadow fade, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 9,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, low‑key black vignette, central spotlight, subtle shadow gradients, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 10,
+    "background_prompt": "minimalist soft grey backdrop, pastel flat tone, diffused ambient light, subtle central illumination, gentle shadow blending, smooth matte finish, empty center space for product placement"
+  },
+  {
+    "id": 11,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor surface, high‑contrast dark blue tones, directional side lighting, deep sharp shadows, refined matte texture, empty center space for product placement"
+  },
+  {
+    "id": 12,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark red tones, directional side light, crisp shadows, smooth matte finish, empty center space for product placement"
+  },
+  {
+    "id": 13,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark red tones, side lighting, sharp shadows, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 14,
+    "background_prompt": "premium solid red cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark red lighting, side illumination, deep shadows, refined matte finish, empty center space for product placement"
+  },
+  {
+    "id": 15,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark black tones, side lighting, balanced shadows, gentle matte surface, empty center space for product placement"
+  },
+  {
+    "id": 16,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark black lighting, directional side light, subtle shadow depth, matte finish, empty center space for product placement"
+  },
+  {
+    "id": 17,
+    "background_prompt": "clean professional black studio wall, soft linear gradient dark to light, balanced exposure, subtle central lighting, gentle shadow transition, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 18,
+    "background_prompt": "premium solid orange cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark orange tones, side lighting, sharp shadows, smooth matte finish, empty center space for product placement"
+  },
+  {
+    "id": 19,
+    "background_prompt": "premium solid black cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark black tones, directional side lighting, deep shadows, subtle light transitions, matte surface, empty center space for product placement"
+  },
+  {
+    "id": 20,
+    "background_prompt": "premium solid blue cyclorama, seamless wall‑to‑floor backdrop, high‑contrast dark blue tones, side lighting, pronounced shadows, refined matte texture, empty center space for product placement"
+  }
+]
